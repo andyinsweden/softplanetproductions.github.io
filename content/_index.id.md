@@ -1,10 +1,11 @@
 ---
-title: "Chord Piano dan Kursus Improvisasi | Softplanet Productions"
-description: "Cari chord piano di keyboard virtual gratis, lihat tabel akor untuk 12 nada dasar, dan belajar improvisasi piano bersama John Montgomery."
+title: "Chord Piano dan Latihan Improvisasi | Softplanet Productions"
+description: "Cari kunci piano dengan keyboard virtual gratis, pelajari susunan nada mayor dan minor, lalu coba kursus improvisasi piano online dari John Montgomery."
 images: ["/home-hero.webp"]
 focusedLanding: true
+lastmod: 2026-11-29
 ---
-Temukan tuts dan nada untuk 65 jenis chord piano. Gunakan keyboard virtual untuk mendengarkan chord atau mencari namanya dari nada yang dimainkan.
+Temukan kunci piano dan susunan nadanya dengan keyboard virtual. Mulai dari chord mayor dan minor, lalu gunakan tabel untuk melihat 65 jenis chord per nada dasar. Kamu bisa mendengarkan chord atau mencari namanya dari nada yang dimainkan.
 
 - [Pencari chord piano gratis]({{< relref "tools/chord-finder" >}})
 - [Tabel chord piano untuk 12 nada dasar]({{< relref "tools/piano-chords" >}})

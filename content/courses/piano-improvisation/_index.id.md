@@ -5,9 +5,8 @@ heroImage: /courses-hero.webp
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 curriculumFullCount: 15
 curriculumVisibleCount: 10
-title: Kursus Improvisasi Piano Online | Bermain dengan Pendengaran
-description: Belajar bermain piano dengan pendengaran, progresi chord, dan improvisasi dua tangan bersama John Montgomery.
-  Video Udemy berbahasa Inggris.
+title: "Kursus Improvisasi Piano Online | Chord dan Bermain dengan Pendengaran"
+description: "Belajar piano online dengan John Montgomery. Latih progresi chord, bermain dengan pendengaran, dan improvisasi dua tangan. Video Udemy berbahasa Inggris."
 courseLanguage: en
 heroEyebrow: KURSUS PIANO ONLINE UNTUK PEMULA DAN YANG KEMBALI BERMAIN
 heroTitle: Belajar Improvisasi Piano dan Bermain dengan Pendengaran
@@ -307,4 +306,5 @@ courseFAQ:
 - question: Di mana saya mengikuti kursus dan menonton video?
   answer: Video dan materi tersedia di Udemy. Gunakan tautan pendaftaran di halaman ini untuk melihat harga, cuplikan video,
     dan silabus lengkap. Video disampaikan dalam bahasa Inggris.
+lastmod: 2026-11-29
 ---

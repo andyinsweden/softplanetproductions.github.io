@@ -1,6 +1,7 @@
 ---
-title: "Alat Piano Gratis | Pencari dan Tabel Chord"
-description: "Temukan susunan nada, tuts, dan bunyi chord piano di keyboard virtual, atau buka tabel chord piano berdasarkan nada dasar."
+title: "Alat Piano Online Gratis | Pencari Chord dan Tabel Kunci"
+description: "Gunakan keyboard virtual untuk mencari chord dari nada atau dengarkan chord yang dipilih. Buka tabel kunci piano untuk 12 nada dasar dan 65 jenis chord."
+lastmod: 2026-11-29
 ---
 
 Gunakan alat piano gratis ini langsung di browser.

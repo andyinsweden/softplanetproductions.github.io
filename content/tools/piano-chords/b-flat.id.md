@@ -1,15 +1,18 @@
 ---
-title: "Chord piano B♭ / A♯ | Nada dan rumus interval"
-description: "Lihat nada, interval, dan tuts untuk chord piano B♭ / A♯, termasuk B♭, B♭m, B♭7, B♭maj7, B♭9, B♭13. Pilih chord untuk mendengarkan bunyinya."
+title: "Chord Piano B♭ / A♯ | Mayor, Minor, dan Letak Tuts"
+description: "Chord B♭ mayor berisi B♭ – D – F, sedangkan B♭ minor berisi B♭ – D♭ – F. Lihat 65 jenis chord untuk nada dasar B♭ / A♯ dan pilih untuk mendengarkan."
 showTableOfContents: false
 showReadingTime: false
+lastmod: 2026-11-29
 ---
 
-Pilih nada dasar untuk melihat 65 jenis chord. Tabel menunjukkan nada dan rumus interval. Pilih chord untuk mendengarkan bunyi dan melihat tuts yang dimainkan.
+Gunakan tabel ini untuk mencari chord piano dengan nada dasar **B♭ / A♯**. Pilih simbol chord untuk mendengarkan bunyinya dan melihat tutsnya pada keyboard virtual.
 
 [C]({{< relref "tools/piano-chords/c" >}}) · [C♯ / D♭]({{< relref "tools/piano-chords/c-sharp" >}}) · [D]({{< relref "tools/piano-chords/d" >}}) · [E♭ / D♯]({{< relref "tools/piano-chords/e-flat" >}}) · [E]({{< relref "tools/piano-chords/e" >}}) · [F]({{< relref "tools/piano-chords/f" >}}) · [F♯ / G♭]({{< relref "tools/piano-chords/f-sharp" >}}) · [G]({{< relref "tools/piano-chords/g" >}}) · [A♭ / G♯]({{< relref "tools/piano-chords/a-flat" >}}) · [A]({{< relref "tools/piano-chords/a" >}}) · [B♭ / A♯]({{< relref "tools/piano-chords/b-flat" >}}) · [B]({{< relref "tools/piano-chords/b" >}})
 
 ## Chord piano B♭
+
+Chord **B♭ mayor** terdiri dari **B♭ – D – F**. Untuk **B♭ minor (B♭m)**, susunan nadanya **B♭ – D♭ – F**. Chord **B♭7** berisi **B♭ – D – F – A♭**.
 
 | Chord | Nada | Rumus interval |
 | --- | --- | --- |
@@ -80,6 +83,8 @@ Pilih nada dasar untuk melihat 65 jenis chord. Tabel menunjukkan nada dan rumus 
 | [B♭7alt]({{< relref "tools/chord-finder" >}}?chord=B%E2%99%AD7alt) | B♭ – D – F♭ – F♯ – A♭ – C♭ – C♯ | 1 3 ♭5 ♯5 ♭7 ♭9 ♯9 |
 
 ## Chord piano A♯
+
+Chord **A♯ mayor** terdiri dari **A♯ – C♯♯ – E♯**. Untuk **A♯ minor (A♯m)**, susunan nadanya **A♯ – C♯ – E♯**. Chord **A♯7** berisi **A♯ – C♯♯ – E♯ – G♯**.
 
 | Chord | Nada | Rumus interval |
 | --- | --- | --- |

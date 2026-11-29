@@ -1,17 +1,22 @@
 ---
-title: "Chord Piano | Pencari Chord dan Keyboard Virtual Gratis"
-description: "Cari 65 jenis chord piano untuk setiap nada dasar. Lihat tuts, dengarkan susunan nada, coba inversi, atau cari chord dari nada yang dimainkan."
-summary: "Lihat dan dengarkan chord piano pada keyboard virtual atau masukkan nada untuk mengenali nama chord."
+title: "Pencari Chord Piano Gratis | Lihat Tuts dan Dengarkan"
+description: "Cari kunci piano dari nama chord atau dari nada yang dimainkan. Keyboard virtual menampilkan 65 jenis chord per nada dasar, inversi, dan dukungan MIDI."
+summary: "Cari kunci piano dari nama chord atau dari nada yang dimainkan. Keyboard virtual menampilkan 65 jenis chord per nada dasar, inversi, dan dukungan MIDI."
 showTableOfContents: false
 showReadingTime: false
 webApplication: true
+lastmod: 2026-11-29
 ---
 
 Pakai **pencari chord piano** ini untuk melihat nada dan tuts pada 65 jenis akor, dari C dan Cm hingga Cmaj7, Cm9, dan C13. Pilih nada dasar dan jenis chord, lalu tekan **Mainkan chord**. Kamu juga bisa mencari nama chord dari nada yang dimainkan atau diketik. Alat ini gratis dan tidak memerlukan akun.
 
 {{< chord-finder >}}
 
-**[Buka tabel chord piano untuk 12 nada dasar]({{< relref "tools/piano-chords" >}})**
+## Kunci piano dasar untuk pemula
+
+Coba mulai dengan **C mayor (C–E–G)**, **G mayor (G–B–D)**, **A minor (A–C–E)**, dan **F mayor (F–A–C)**. Mainkan bergantian sebagai progresi C–G–Am–F. Pilih **Inversi** untuk mencari susunan nada yang berdekatan agar tangan tidak perlu banyak berpindah.
+
+**[Bandingkan nada chord mayor dan minor di tabel kunci piano]({{< relref "tools/piano-chords" >}})**
 
 ## Jenis chord piano
 

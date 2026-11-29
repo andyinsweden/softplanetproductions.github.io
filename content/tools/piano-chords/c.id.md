@@ -1,15 +1,18 @@
 ---
-title: "Chord piano C | Nada dan rumus interval"
-description: "Lihat nada, interval, dan tuts untuk chord piano C, termasuk C, Cm, C7, Cmaj7, C9, C13. Pilih chord untuk mendengarkan bunyinya."
+title: "Chord Piano C | Mayor, Minor, dan Letak Tuts"
+description: "Chord C mayor berisi C – E – G, sedangkan C minor berisi C – E♭ – G. Lihat 65 jenis chord untuk nada dasar C dan pilih untuk mendengarkan."
 showTableOfContents: false
 showReadingTime: false
+lastmod: 2026-11-29
 ---
 
-Pilih nada dasar untuk melihat 65 jenis chord. Tabel menunjukkan nada dan rumus interval. Pilih chord untuk mendengarkan bunyi dan melihat tuts yang dimainkan.
+Gunakan tabel ini untuk mencari chord piano dengan nada dasar **C**. Pilih simbol chord untuk mendengarkan bunyinya dan melihat tutsnya pada keyboard virtual.
 
 [C]({{< relref "tools/piano-chords/c" >}}) · [C♯ / D♭]({{< relref "tools/piano-chords/c-sharp" >}}) · [D]({{< relref "tools/piano-chords/d" >}}) · [E♭ / D♯]({{< relref "tools/piano-chords/e-flat" >}}) · [E]({{< relref "tools/piano-chords/e" >}}) · [F]({{< relref "tools/piano-chords/f" >}}) · [F♯ / G♭]({{< relref "tools/piano-chords/f-sharp" >}}) · [G]({{< relref "tools/piano-chords/g" >}}) · [A♭ / G♯]({{< relref "tools/piano-chords/a-flat" >}}) · [A]({{< relref "tools/piano-chords/a" >}}) · [B♭ / A♯]({{< relref "tools/piano-chords/b-flat" >}}) · [B]({{< relref "tools/piano-chords/b" >}})
 
 ## Chord piano C
+
+Chord **C mayor** terdiri dari **C – E – G**. Untuk **C minor (Cm)**, susunan nadanya **C – E♭ – G**. Chord **C7** berisi **C – E – G – B♭**.
 
 | Chord | Nada | Rumus interval |
 | --- | --- | --- |

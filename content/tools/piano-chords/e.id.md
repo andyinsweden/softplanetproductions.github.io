@@ -1,15 +1,18 @@
 ---
-title: "Chord piano E | Nada dan rumus interval"
-description: "Lihat nada, interval, dan tuts untuk chord piano E, termasuk E, Em, E7, Emaj7, E9, E13. Pilih chord untuk mendengarkan bunyinya."
+title: "Chord Piano E | Mayor, Minor, dan Letak Tuts"
+description: "Chord E mayor berisi E – G♯ – B, sedangkan E minor berisi E – G – B. Lihat 65 jenis chord untuk nada dasar E dan pilih untuk mendengarkan."
 showTableOfContents: false
 showReadingTime: false
+lastmod: 2026-11-29
 ---
 
-Pilih nada dasar untuk melihat 65 jenis chord. Tabel menunjukkan nada dan rumus interval. Pilih chord untuk mendengarkan bunyi dan melihat tuts yang dimainkan.
+Gunakan tabel ini untuk mencari chord piano dengan nada dasar **E**. Pilih simbol chord untuk mendengarkan bunyinya dan melihat tutsnya pada keyboard virtual.
 
 [C]({{< relref "tools/piano-chords/c" >}}) · [C♯ / D♭]({{< relref "tools/piano-chords/c-sharp" >}}) · [D]({{< relref "tools/piano-chords/d" >}}) · [E♭ / D♯]({{< relref "tools/piano-chords/e-flat" >}}) · [E]({{< relref "tools/piano-chords/e" >}}) · [F]({{< relref "tools/piano-chords/f" >}}) · [F♯ / G♭]({{< relref "tools/piano-chords/f-sharp" >}}) · [G]({{< relref "tools/piano-chords/g" >}}) · [A♭ / G♯]({{< relref "tools/piano-chords/a-flat" >}}) · [A]({{< relref "tools/piano-chords/a" >}}) · [B♭ / A♯]({{< relref "tools/piano-chords/b-flat" >}}) · [B]({{< relref "tools/piano-chords/b" >}})
 
 ## Chord piano E
+
+Chord **E mayor** terdiri dari **E – G♯ – B**. Untuk **E minor (Em)**, susunan nadanya **E – G – B**. Chord **E7** berisi **E – G♯ – B – D**.
 
 | Chord | Nada | Rumus interval |
 | --- | --- | --- |

@@ -1,15 +1,18 @@
 ---
-title: "Chord piano B | Nada dan rumus interval"
-description: "Lihat nada, interval, dan tuts untuk chord piano B, termasuk B, Bm, B7, Bmaj7, B9, B13. Pilih chord untuk mendengarkan bunyinya."
+title: "Chord Piano B | Mayor, Minor, dan Letak Tuts"
+description: "Chord B mayor berisi B – D♯ – F♯, sedangkan B minor berisi B – D – F♯. Lihat 65 jenis chord untuk nada dasar B dan pilih untuk mendengarkan."
 showTableOfContents: false
 showReadingTime: false
+lastmod: 2026-11-29
 ---
 
-Pilih nada dasar untuk melihat 65 jenis chord. Tabel menunjukkan nada dan rumus interval. Pilih chord untuk mendengarkan bunyi dan melihat tuts yang dimainkan.
+Gunakan tabel ini untuk mencari chord piano dengan nada dasar **B**. Pilih simbol chord untuk mendengarkan bunyinya dan melihat tutsnya pada keyboard virtual.
 
 [C]({{< relref "tools/piano-chords/c" >}}) · [C♯ / D♭]({{< relref "tools/piano-chords/c-sharp" >}}) · [D]({{< relref "tools/piano-chords/d" >}}) · [E♭ / D♯]({{< relref "tools/piano-chords/e-flat" >}}) · [E]({{< relref "tools/piano-chords/e" >}}) · [F]({{< relref "tools/piano-chords/f" >}}) · [F♯ / G♭]({{< relref "tools/piano-chords/f-sharp" >}}) · [G]({{< relref "tools/piano-chords/g" >}}) · [A♭ / G♯]({{< relref "tools/piano-chords/a-flat" >}}) · [A]({{< relref "tools/piano-chords/a" >}}) · [B♭ / A♯]({{< relref "tools/piano-chords/b-flat" >}}) · [B]({{< relref "tools/piano-chords/b" >}})
 
 ## Chord piano B
+
+Chord **B mayor** terdiri dari **B – D♯ – F♯**. Untuk **B minor (Bm)**, susunan nadanya **B – D – F♯**. Chord **B7** berisi **B – D♯ – F♯ – A**.
 
 | Chord | Nada | Rumus interval |
 | --- | --- | --- |
