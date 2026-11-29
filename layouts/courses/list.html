@@ -115,12 +115,21 @@
               <h2 id="piano-free-lesson-title">{{ i18n "softplanet.practise_piano_improvisation_with_these_beginner_guides" }}</h2>
               <p>{{ i18n "softplanet.start_with_a_short_lesson_that_answers" }}</p>
               <ul class="piano-extras">
+                {{ if .Params.practiceLinks }}
+                  {{ range .Params.practiceLinks }}
+                    {{ $label := .label }}
+                    {{ with $.Site.GetPage .page }}
+                      <li><a href="{{ .RelPermalink }}">{{ $label }}</a></li>
+                    {{ end }}
+                  {{ end }}
+                {{ else }}
                 <li><a href="{{ "tutorials/how-to-learn-piano-improvisation/" | relLangURL }}">{{ i18n "softplanet.how_to_start_improvising_on_piano" }}</a> {{ i18n "softplanet.five_manageable_exercises_for_your_first_melodies" }}</li>
                 <li><a href="{{ "tutorials/piano-chord-progressions-for-beginners/" | relLangURL }}">{{ i18n "softplanet.piano_chord_progressions_for_beginners" }}</a> {{ i18n "softplanet.play_four_useful_harmonic_loops" }}</li>
                 <li><a href="{{ "tutorials/piano-improvisation-with-both-hands/" | relLangURL }}">{{ i18n "softplanet.how_to_improvise_with_both_hands" }}</a> {{ i18n "softplanet.coordinate_a_steady_bass_with_a_simple" }}</li>
                 <li><a href="{{ "tutorials/pentatonic-piano-improvisation/" | relLangURL }}">{{ i18n "softplanet.pentatonic_scale_improvisation" }}</a> {{ i18n "softplanet.make_music_with_five_notes" }}</li>
                 <li><a href="{{ "tutorials/playing-piano-by-ear-after-classical-training/" | relLangURL }}">{{ i18n "softplanet.playing_piano_by_ear_after_classical_training" }}</a> {{ i18n "softplanet.use_your_reading_skills_as_a_foundation" }}</li>
                 <li><a href="{{ "tools/daily-piano-improvisation/" | relLangURL }}">{{ i18n "softplanet.free_daily_piano_improvisation_challenge" }}</a> {{ i18n "softplanet.practise_with_a_browser_based_chord_loop" }}</li>
+                {{ end }}
               </ul>
             </section>
             {{ with .Params.studentJourney }}

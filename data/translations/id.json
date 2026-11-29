@@ -1,0 +1,27 @@
+{
+  "chord": {
+    "Use note names such as C E♭ G, octaves such as C4, or MIDI numbers 0–127.": "Gunakan nama nada seperti C E♭ G, nada dengan oktaf seperti C4, atau nomor MIDI 0–127.",
+    "One of those notes is outside the MIDI range (0–127).": "Salah satu nada di luar rentang MIDI (0–127).",
+    "Use octaves to keep the notes within the MIDI range (0–127).": "Gunakan nomor oktaf agar nada tetap dalam rentang MIDI (0–127).",
+    "Enter a chord such as Cmaj7, B♭m9 or C/E.": "Masukkan chord seperti Cmaj7, B♭m9, atau C/E.",
+    "Chord type not found. Try a symbol such as Fmaj7, G7♭9 or Dsus4.": "Jenis chord tidak ditemukan. Coba simbol seperti Fmaj7, G7♭9, atau Dsus4.",
+    "Tap the piano keys to choose notes.": "Ketuk tuts untuk memilih nada.",
+    "Choose more notes to find a chord.": "Pilih lebih banyak nada untuk mengenali chord.",
+    "Two distinct notes. Add a third to check for a chord.": "Dua nada berbeda dipilih. Tambahkan nada ketiga untuk mencari chord.",
+    "No matching chord for these notes.": "Tidak ada chord yang cocok dengan nada ini.",
+    "Also fits: ": "Nama lain yang cocok: ",
+    "Root position": "Posisi dasar",
+    "Inversion ": "Inversi ",
+    " in bass)": " sebagai bas)",
+    "Loading acoustic grand piano samples…": "Memuat sampel piano akustik…",
+    "Piano sample unavailable": "Sampel piano tidak tersedia.",
+    "Some piano samples unavailable; using nearest available recordings.": "Sebagian sampel tidak tersedia. Rekaman dengan tinggi nada terdekat akan digunakan.",
+    "Piano samples unavailable; using synthesized audio instead.": "Sampel piano tidak tersedia. Bunyi sintetis akan digunakan.",
+    "Audio playback is unavailable in this browser.": "Pemutaran audio tidak tersedia di browser ini.",
+    "Sample playback unavailable. Using synthesized audio instead.": "Rekaman tidak dapat diputar. Bunyi sintetis akan digunakan.",
+    "MIDI connected. Play a chord on your keyboard.": "MIDI terhubung. Mainkan chord di keyboard.",
+    "No MIDI input found. Connect a keyboard and check again.": "Input MIDI tidak ditemukan. Sambungkan keyboard dan periksa lagi.",
+    "Web MIDI is unavailable in this browser. Try Chrome or Edge with a connected MIDI keyboard.": "Browser ini tidak mendukung Web MIDI. Coba Chrome atau Edge dengan keyboard MIDI yang terhubung.",
+    "MIDI access was denied or is unavailable. Check your browser’s site permissions.": "Akses MIDI ditolak atau tidak tersedia. Periksa izin situs di browser."
+  }
+}

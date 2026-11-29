@@ -1,4 +1,14 @@
 {{ define "main" }}
+{{ if .Params.focusedLanding }}
+<section class="softplanet-landing">
+  <div class="softplanet-hero">
+    <div class="hero-copy">
+      <h1>{{ .Title }}</h1>
+      <div class="prose dark:prose-invert">{{ .Content }}</div>
+    </div>
+  </div>
+</section>
+{{ else }}
 <section class="softplanet-landing">
   <div class="softplanet-hero">
     <div class="hero-copy">
@@ -113,4 +123,5 @@
     </div>
   </div>
 </section>
+{{ end }}
 {{ end }}

@@ -1,0 +1,22 @@
+[[main]]
+  name = "Kursus Piano"
+  pageRef = "courses/piano-improvisation"
+  weight = 20
+
+[[main]]
+  name = "Alat Piano"
+  pageRef = "tools"
+  identifier = "tools"
+  weight = 40
+
+[[main]]
+  name = "Pencari Chord Piano"
+  pageRef = "tools/chord-finder"
+  parent = "tools"
+  weight = 41
+
+[[main]]
+  name = "Tabel Chord Piano"
+  pageRef = "tools/piano-chords"
+  parent = "tools"
+  weight = 42

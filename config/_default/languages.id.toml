@@ -1,0 +1,22 @@
+locale = "id-ID"
+label = "Bahasa Indonesia"
+direction = "ltr"
+weight = 26
+
+title = "Softplanet Productions"
+copyright = "&copy; 2026 Softplanet Productions"
+
+[params]
+  seoHreflang = "id-ID"
+  dateFormat = ":date_long"
+  mainSections = ["courses", "tools"]
+  description = "Cari chord piano, lihat tuts dan susunan nadanya, lalu belajar improvisasi piano bersama Softplanet Productions."
+
+[params.author]
+  name = "John & Andy Montgomery"
+  headline = "Musik, pendidikan, dan pertunjukan"
+  bio = "Softplanet Productions membuat materi belajar musik dan alat latihan untuk musisi."
+  links = [
+    { email = "mailto:info@softplanetproductions.co.uk" },
+    { website = "https://softplanetproductions.com/id/" },
+  ]
