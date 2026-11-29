@@ -1,7 +1,6 @@
 ---
-title: 'Softplanet Productions: zongoraimprovizáció, kották és Sibelius'
-description: Tanulj zongoraimprovizációt online leckékkel és ingyenes gyakorlatokkal. Böngéssz a zongorakották között,
-  és ismerd meg a brit iskoláknak szóló Sibelius-támogatást.
+title: "Zongoraimprovizáció, zongorakották és gyakorlás | Softplanet"
+description: "Tanulj zongorán improvizálni, próbáld ki az ingyenes akkordkeresőt, és nézz körül a szólózongora-kották között."
 images:
 - /home-hero.webp
 keywords:

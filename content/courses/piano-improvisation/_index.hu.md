@@ -1,6 +1,7 @@
 ---
-title: "Online zongoratanfolyam | Improvizáció és hallás utáni játék"
-description: "Tanulj zongoraimprovizációt, akkordokat és hallás utáni játékot. Több mint 500 tanuló. Angol nyelvű videóleckék."
+courseLanguage: "en"
+title: "Online zongoraimprovizációs tanfolyam | Játék hallás után"
+description: "Tanulj hallás után zongorázni, akkordmenetekre improvizálni és két kézzel játszani John Montgomery angol nyelvű videóival és stúdióban rögzített kíséreteivel."
 images:
 - /piano-improvisation-udemy.webp
 heroImage: /courses-hero.webp
@@ -383,22 +384,22 @@ sectionsDetailed:
   - 'Nagyobb interjúk: Építs több expressziós melódiákat'
   - 'Minor Intervals: Emotion hozzáadása a Melodies-hoz'
 courseFAQ:
-- question: Elkezdhetem ezt a kurzust zongorázás nélkül?
-  answer: Igen. A kurzus a testtartással, a jegyzet felismeréssel és a nagyon rövid zenei ötletekkel kezdődik, mielőtt
-    akkordokat, skálákat és koordinációt vezet be. Ha már játszol, a számodra leglényegesebb anyagból kezdheted.
-- question: Kell kottát olvasnom?
-  answer: Nem. A hallás és az improvizáció központi szerepet játszik. A jegyzet és a nem kötelező pontszám támogatja
-    a tanulást, ahelyett, hogy belépési követelményként működne.
+- question: Jó választás a tanfolyam azoknak a felnőtteknek, akik újrakezdenék a zongorázást?
+  answer: Igen. Otthon, a saját tempódban ismételheted át az ismert akkordokat és skálákat, és gyakorolhatod a kotta nélküli improvizációt. Kezdőként indulj az egyszerű billentyűzetgyakorlatokkal.
+- question: Hogyan tanulhatom meg a zongoraakkordokat és az akkordmeneteket?
+  answer: A tanfolyam bemutatja a dúr és moll akkordokat, fordításaikat és a gyakori akkordmeneteket. Ismételj egy menetet bal kézzel, majd játssz rá egy egyszerű dallamot jobb kézzel az adott hangnem hangjaiból. A videók és a kíséretek lépésről lépésre segítenek.
+- question: Hogyan tanulhatok meg hallás után zongorázni?
+  answer: Hallgass meg egy rövid zenei frázist, és játszd vissza a billentyűzeten. Tanuld meg felismerni a hangközöket, akkordokat és ritmusokat, majd használd őket saját dallamokhoz. A tanfolyam a hallásgyakorlatot bemutatókkal és improvizációval kapcsolja össze.
+- question: Elkezdhetem akkor is, ha még sosem zongoráztam?
+  answer: Igen. A testtartással, a hangok felismerésével és rövid zenei ötletekkel kezdesz, majd fokozatosan jönnek az akkordok, skálák és a két kéz összehangolása. Ha már játszol, válaszd a neked megfelelő leckéket.
+- question: Kell tudnom kottát olvasni?
+  answer: Nem. A hallás utáni játék és az improvizáció áll a középpontban. A kotta és az opcionális segédanyagok támogatják a tanulást.
 - question: Milyen felszerelésre van szükségem?
-  answer: Zongora vagy elektronikus billentyűzet és egy módja, hogy meghallgassa a leckéket. Hangszórók vagy fejhallgató
-    hasznos, ha gyakorolja a háttérsávok.
-- question: Milyen zenei stílust fogok felfedezni?
-  answer: A leckék közé tartoznak a pop- stílusú akkord progressziók, az alapvető blues harmónia, a lelkes és mozifilm
-    zongoraszöveg, az áramló ballad- stílusú arpeggiók és a ritmusalapú improvizáció.
-- question: Képes leszek-e háttámlával gyakorolni?
-  answer: Igen. A Studios- gyártott háttérpályák a tanítási módszer megkülönböztető részei, lehetővé téve az időzítést
-    és az eredeti zenei ötleteket egy zenei környezetben.
-- question: Hová menjek a tanfolyamra és nézzem a leckéket?
-  answer: A leckék és a tanfolyam forrásait a Udemy-n tárolja. Kövesse a beiratkozás gombot ezen az oldalon, hogy a
-    jelenlegi ár, előzetes videók és a teljes tananyag.
+  answer: Egy zongorára vagy elektronikus billentyűs hangszerre, illetve egy eszközre a videókhoz. A kíséretes gyakorláshoz jól jöhet hangszóró vagy fejhallgató.
+- question: Milyen zenei stílusokat próbálhatok ki?
+  answer: Popos akkordmeneteket, alapvető bluesharmóniákat, soul- és filmzenei hangzásokat, balladás arpeggiókat és ritmikus improvizációt.
+- question: Gyakorolhatok zenei kísérettel?
+  answer: Igen. A stúdióban rögzített kíséretekkel gyakorolhatod az időzítést, és kipróbálhatod a saját zenei ötleteidet.
+- question: Hol találom a leckéket és a tanfolyam anyagait?
+  answer: A videók és az anyagok az Udemy-n érhetők el. Az oldalon található jelentkezési gombok az aktuális árhoz, az előnézetekhez és a teljes tanmenethez vezetnek.
 ---

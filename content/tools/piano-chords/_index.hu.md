@@ -1,6 +1,6 @@
 ---
-title: "Zongoraakkord-táblázat"
-description: "Zongoraakkord-táblázat – 65 × 12 = 780. Dúr, moll, szeptim-, sus-, hozzáadott hangú, nón-, undecim-, tercdecim- és alterált akkordok."
+title: "Zongoraakkord-táblázat | Hangok és hangközök alaphang szerint"
+description: "Keress 65 akkordtípus között mind a 12 alaphanghoz. Nézd meg a hangokat és a hangközöket, majd válassz akkordot a lejátszáshoz."
 showTableOfContents: false
 showReadingTime: false
 ---

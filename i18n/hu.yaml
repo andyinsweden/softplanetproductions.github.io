@@ -20,17 +20,15 @@ softplanet:
   resources_for_musicians_amp_educators: A zenészek és oktatók erőforrásai
   whether_you_re_a_music_creator_educator: Akár zeneszerző, oktató vagy intézmény, mi biztosítjuk az eszközöket, képzést
     és támogatást, hogy sikerüljön.
-  learn_piano_improvisation: Zongoraimprovizáció
-  learn_to_play_piano_by_ear_build: Tanulj meg zongorázni fülenként, építs akkord előrehaladást, és készíts eredeti
-    dallamokat John Montgomery önjáró online kurzusával.
-  sibelius_amp_notation: Sibelius & Notation
-  standalone_and_network_licences_extra_seats_and: Az Egyesült Királyság iskolái és főiskolái számára a készenléti és
-    hálózati engedélyek, a póthelyek és a telepítési tanácsadás.
+  learn_piano_improvisation: "Tanulj zongorán improvizálni"
+  learn_to_play_piano_by_ear_build: "Tanulj hallás után zongorázni, akkordmeneteket összeállítani és saját dallamokat alkotni John Montgomery online tanfolyamán, a saját tempódban."
+  sibelius_amp_notation: "Sibelius és kottaszerkesztés"
+  standalone_and_network_licences_extra_seats_and: "Önálló és hálózati licencek, további munkaállomások és telepítési segítség az Egyesült Királyság iskoláinak és főiskoláinak."
   sibelius_site_licences: Sibelius telephely-engedélyek
-  piano_sheet_music: Zongora lemezzene
+  piano_sheet_music: "Zongorakották"
   digital_solo_arrangements_by_john_montgomery_from: A digitális szólók John Montgomery-től, a csillagcsillagtól a Queen-ig
     és Harry Styles-ig.
-  browse_piano_sheet_music: Zongora kották böngészése
+  browse_piano_sheet_music: "Zongorakották böngészése"
   trusted_by_educators: Az oktatók megbíznak benne
   solutions_used_in_schools_and_institutions_worldwide: Az iskolákban és intézményekben világszerte alkalmazott megoldások.
   quality_you_can_rely_on: Quality You can Rely On
@@ -119,8 +117,8 @@ softplanet:
   colourful_piano_improvisation_journey_discover_your_sound: 'Színes zongora improvizációs út: felfedezni a hangot,
     kezdeni egyszerű dallamok, felfedezni akkordok és harmónia, átöleli a kreatív szabadságot, és hozzon létre spontán.'
   overhead_hand_sync_footage: Felszíni kézi szinkron felvétel
-  animated_score: Animációs pontszám
-  studio_recorded_backing_tracks: A Studios- rögzített háttámlák
+  animated_score: "Animált kotta"
+  studio_recorded_backing_tracks: "Stúdióban rögzített kíséretek"
   join_the_piano_improvisation_course: Csatlakozz a zongora improvizációs tanfolyamhoz
   lecture: előadás
   lectures: előadások
@@ -129,35 +127,34 @@ softplanet:
   lesson_preview: Előzetes lecke
   interactive_keyboard_lesson_with_overhead_view_notation: Interaktív billentyűzetóra, általános kilátással, jelöléssel
     és valós idejű zenei válasszal.
-  identify_a_chord: Akkord felismerése
-  find_keys: Billentyűk keresése
-  chord_name: Akkordjel
-  show_keys: Billentyűk megjelenítése
-  inversion: Megfordítás
-  tap_the_piano_keys_to_choose_notes: A hangok kiválasztásához érintsd meg a billentyűket.
-  play_chord: ▶ Akkord lejátszása
-  play_notes_in_order: Hangok lejátszása egymás után
-  clear: Törlés
+  identify_a_chord: "Akkord felismerése"
+  find_keys: "Billentyűk keresése"
+  chord_name: "Akkord neve"
+  show_keys: "Billentyűk megjelenítése"
+  inversion: "Fordítás"
+  tap_the_piano_keys_to_choose_notes: "Érintsd meg a billentyűket a hangok kiválasztásához."
+  play_chord: "▶ Akkord lejátszása"
+  play_notes_in_order: "Hangok lejátszása egymás után"
+  clear: "Kijelölés törlése"
   acoustic_piano: 'Akusztikus zongora:'
   by_alexander_holm: by Alexander Holm (
-  selected_recordings_pitch_shifted_for_this_keyboard: ); válogatott felvételek vas- eltolódott ehhez a billentyűzethez.
-  type_notes: Írd be a hangokat
+  selected_recordings_pitch_shifted_for_this_keyboard: "). Egyes felvételek hangmagasságát a virtuális zongorához igazítottuk."
+  type_notes: "Hangok megadása"
   identify: Felismerés
-  computer_keyboard_and_midi: Számítógépes billentyűzet és MIDI
-  computer_keys: Számítógépes kulcsok
-  connect_midi: Csatlakoztassa a MIDI-t
+  computer_keyboard_and_midi: "Számítógép-billentyűzet és MIDI"
+  computer_keys: "Számítógép billentyűi"
+  connect_midi: "MIDI csatlakoztatása"
   use_z_s_x_d_c_v: A Z S X D C V G B H N J M-et az alsó oktávhoz és Q 2 W 3 E R 5 T 6 Y 7 U-t a felső oktávhoz.
-  enable_javascript_to_use_the_interactive_piano: Engedélyezze a JavaScript használatát az interaktív zongora és akkord
-    kereső.
-  interactive_piano_chord_finder: Interaktív zongora akkord kereső
-  chord_finder_mode: Akkordkereső üzemmód
+  enable_javascript_to_use_the_interactive_piano: "A virtuális zongorához és az akkordkeresőhöz engedélyezd a JavaScriptet."
+  interactive_piano_chord_finder: "Interaktív zongoraakkord-kereső"
+  chord_finder_mode: "Akkordkeresési mód"
   cmaj7_b_m9_or_c_e: Cmaj7, B♭m9 vagy C/E
-  piano_keyboard: Zongora billentyűzet
-  keyboard_octave: Billentyűzet oktávja
-  down_an_octave: Down a octave
-  up_an_octave: Fel egy oktáv
-  keyboard_appearance: Billentyűzet megjelenése
-  example_chords: Példa akkordok
+  piano_keyboard: "Zongorabillentyűzet"
+  keyboard_octave: "Billentyűzet oktávja"
+  down_an_octave: "Egy oktávval lejjebb"
+  up_an_octave: "Egy oktávval feljebb"
+  keyboard_appearance: "Billentyűzet megjelenése"
+  example_chords: "Példaakkordok"
   c_e_g_c4_e4_g4_or: C E G, C4 E4 G4 vagy 60 64 67
   search_questions_and_answers: Keresés a kérdésekben és válaszokban
   filter_by_category: Szűrés kategóriánként

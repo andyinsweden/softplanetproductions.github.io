@@ -1,4 +1,4 @@
-locale = "hu"
+locale = "hu-HU"
 label = "Magyar"
 direction = "ltr"
 weight = 22
@@ -7,7 +7,8 @@ title = "Softplanet Productions"
 copyright = "&copy; 2026 Softplanet Productions"
 
 [params]
-  dateFormat = "2006. January 2."
+  seoHreflang = "hu-HU"
+  dateFormat = ":date_long"
   mainSections = ["courses", "services", "tutorials", "piano-scores"]
   description = "Zongoraimprovizációs tanfolyamok, zongorakották, ingyenes zenei eszközök és segítség a Sibelius-licencekhez."
 

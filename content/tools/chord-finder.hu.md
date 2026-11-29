@@ -1,58 +1,72 @@
 ---
-title: "Zongoraakkordok: ingyenes interaktív akkordkereső"
-description: "Fedezz fel 65 zongoraakkord-típust. Nézd meg a billentyűket, hallgasd meg az akkordokat és gyakorold a fordításokat MIDI-vel."
-summary: "Fedezz fel 65 zongoraakkord-típust. Nézd meg a billentyűket, hallgasd meg az akkordokat és gyakorold a fordításokat MIDI-vel."
+title: "Zongoraakkord-kereső | Akkordok és hangok a billentyűzeten"
+description: "Keress 65 akkordtípus között C-dúrtól C13-ig. Nézd meg a hangokat a virtuális zongorán, hallgasd meg az akkordokat, és próbáld ki a fordításokat vagy a MIDI-t."
+summary: "Nézd meg és hallgasd meg a zongoraakkordokat, vagy ismerd fel az akkordot a hangjai alapján."
 showTableOfContents: false
 showReadingTime: false
 webApplication: true
 ---
 
-Használja ezt ingyen **Zongora akkord kereső** Ha már ismeri az akkord szimbólumot, írja be, hogy lássa a billentyűket, hallja az akkordot, és próbálja meg az inverziókat. Az eszköz fut a böngészőben anélkül, hogy fiókot.
+Ezzel az ingyenes **zongoraakkord-keresővel** 65 akkordtípus közül választhatsz, a C és Cm akkordtól a C7, Cmaj7, Cm9 és C13 akkordig. A virtuális zongora rögtön kiemeli a kiválasztott hangokat. Hallgasd meg az akkordot, vagy add meg egy ismeretlen akkord hangjait a felismeréshez. Regisztrációra nincs szükség.
 
 {{< chord-finder >}}
 
-Válaszd ki az alaphangot és az akkordot. A megfelelő billentyűk automatikusan kiemelődnek. Játszd le az akkordot az összes hang együttes meghallgatásához.
+**[Zongoraakkord-táblázatok: C · C♯ / D♭ · D · E♭ / D♯ · E · F · F♯ / G♭ · G · A♭ / G♯ · A · B♭ / A♯ · B]({{< relref "tools/piano-chords" >}})**
 
-## Zongoraakkord-típusok
+## Zongoraakkordok mind a 12 alaphanghoz
 
-Dúr, moll, kvint-, szűkített, bővített, sus, szext-, szeptim-, nón-, undecim- és tercdecimakkordok, hozzáadott hangok és alterált jazzakkordok. Perjeles akkordok és fordítások is elérhetők.
+A 12 kromatikus alaphang és a 65 akkordtípus 780 kombinációt ad. Ha az enharmonikus írásmódokat, például a C♯-et és a D♭-t külön számolod, 1105 kombinációt kapsz. A leggyakoribb akkordok szerepelnek elöl. Az akkordfordítások és a perjeles jelölések további lehetőségeket adnak a basszushang megválasztására.
 
-**C · Cm · C5 · Cdim · Caug · Csus2 · Csus4 · C6 · Cm6 · C6/9 · C7 · Cmaj7 · Cm7 · Cm(maj7) · Cm7♭5 · Cdim7 · Cadd9 · Cadd11 · Cadd13 · C9 · Cm9 · Cmaj9 · C11 · Cm11 · Cmaj11 · C13 · Cm13 · Cmaj13 · C7♭9 · C7♯9 · C7♯11 · C7alt · C/E**
-
-- C7: C–E–G–B♭
-- Cm9: C–E♭–G–B♭–D
-- C13: C–E–G–B♭–D–F–A
-
-**65 × 12 = 780** · **65 × 17 = 1,105**
-
-[Tanulj zongoraakkordokat és improvizációt]({{< relref "courses/piano-improvisation" >}})
-
-
-## Milyen akkord ez? Azonosítsa az akkordot a jegyzeteivel
-
-Válasszon **Az akkord azonosítása**, majd koppintson a zongora billentyűk vagy típusú jegyzetek, mint például **C E G**. Koppintson a kiemelt billentyűre ismét, hogy eltávolítsa. Egy adott hanghoz írjon olyan oktávokat tartalmazó megjegyzéseket, mint **E3 G3 C4**, vagy MIDI jegyzetek száma, mint például **60 64 67**.
-
-Ha oktávok nélkül gépel jegyzeteket, a kereső felmenő sorrendben adja meg őket, ahogy gépeli őket. Ha oktávokat is tartalmaz, vagy MIDI számokat ír be, a legalacsonyabb dobás határozza meg a basszust, függetlenül attól, hogy milyen sorrendben gépel.
-
-| Megjegyzések a legalacsonyabbtól a legnagyobbig | Akkord szimbólum | Mit játszol? |
+| Akkordcsalád | Példák C alaphanggal | Mire figyelj? |
 | --- | --- | --- |
-| C–E–G | C | C fő gyökérpozícióban |
-| E–G–C | C/E | C-dúr az első inverzió |
-| C–E♭–G–B♭ | Cm7 | C kisebb, hetedik |
-| G–B–D–F | G7 | G domináns hetedik |
+| Dúr és moll hármashangzat | C, Cm | Nagyterc és kisterc |
+| Kvintakkord, szűkített és bővített akkord | C5, Cdim, Caug | Nyitott kvint vagy módosított kvint |
+| Sus akkord | Csus2, Csus4, C7sus4 | A terc helyett szekund vagy kvart szól |
+| Szextakkord | C6, Cm6, C6/9 | Hozzáadott szext a szokásos szeptim nélkül |
+| Szeptimakkord | C7, Cmaj7, Cm7, Cm(maj7), Cm7♭5, Cdim7 | Domináns feszültség, dúr és moll hangzás |
+| Hozzáadott hangú akkord | Cadd9, Cmadd11, Cadd13, C7add13 | Új hang a köztes bővítések nélkül |
+| Nónakkord | C9, Cmaj9, Cm9, C9sus4 | Nónával bővített hangzás |
+| Undecimakkord | C11, Cm11, Cmaj11 | Bővítés az undecimáig |
+| Tercdecimakkord | C13, Cm13, Cmaj13, C13sus4 | Bővítés a tercdecimáig |
+| Alterált jazzakkord | C7♭9, C7♯9, C7♯11, C7♭13, C13♭9♯11, C7alt | Kromatikus színek és feszültség |
 
-A kereső felismeri az 65 akkord típusokat, a nagyobb és kisebb triádoktól a felfüggesztett, added- jegyzetig és a megváltozott akkordokig. **C–E–G–A** lehet **C6** vagy **Am7/C**. A kulcs és az akkordok körülötte segíthet kiválasztani a megfelelő nevet.
+A **C7** hangjai C–E–G–B♭, a **Cm9** hangjai C–E♭–G–B♭–D, az elméleti teljes **C13** pedig C–E–G–B♭–D–F–A. Jazz- és popkíséretben gyakran elhagynak néhány bővítő hangot. Az eszköz az akkordhoz tartozó beállított hangelrendezést mutatja.
 
-## Keresse meg a zongora akkord jegyzetek és inverziók
+A jelölések nemzetköziek. A **B** a magyar **H** hangnak, a **B♭** a magyar **B** hangnak felel meg.
 
-Válasszon **Kulcsok keresése**, majd adja meg az akkord szimbólum, mint például **Fmaj7**, **B♭m9** vagy **C/E**. A kiemelt zongora billentyűk mutatják a hang. **Akkord lejátszása** a jegyzetek együttes meghallgatása, vagy **Jegyzetek lejátszása sorrendben** külön-külön hallani őket.
+## Az interaktív akkordlista használata
 
-A feljegyzés után egy slot meghatározza a basszust. In **C/E**, az akkord C-dúr és E a legalacsonyabb megjegyzés. Használja a **Inverzió** menü, hogy lásd, hogy ugyanaz az akkord illik a kezeid alá egy másik akkord hang a basszus.
+1. Válassz egy alaphangot, például C, F♯ vagy B♭.
+2. Válassz egy akkordjelet a listából.
+3. Nézd meg a kiemelt billentyűket és a hangneveket.
+4. Játszd le az akkordot egyben vagy a hangokat egymás után.
+5. Válassz fordítást, ha másik akkordhangot szeretnél a basszusba.
 
-## Számítógépes billentyűzet vagy USB MIDI zongora használata
+## Melyik akkord ez? Felismerés a hangok alapján
 
-Aláírás: **Az akkord azonosítása**, nyitott **Számítógépes billentyűzet és MIDI** a vezérlés megtekintéséhez. Engedélyezze **Számítógépes kulcsok** a gépelési billentyűzet használatához. USB MIDI billentyűzet használatához csatlakoztassa, válassza **Csatlakoztassa a MIDI-t** egy böngészőben, amely támogatja a Web MIDI és játszani a jegyzetek együtt. Telefonon vagy táblagépen, koppintson a zongora képernyőn, vagy írja be a jegyzetek.
+Válaszd az **Akkord felismerése** módot, majd érintsd meg a billentyűket, vagy írj be hangokat, például **C E G**. Egy újabb érintés törli a kiválasztást. Oktávszámmal pontos hangfekvést is megadhatsz, például **E3 G3 C4**, vagy használhatsz MIDI-hangszámokat, például **60 64 67**.
 
-## Gyakorold az akkordokat, amiket találsz.
+Oktávszám nélkül az eszköz a beírt sorrendben, emelkedő hangmagassággal helyezi el a hangokat. Oktávszámnál vagy MIDI-hangszámnál a legmélyebb hang lesz a basszus, a beírás sorrendjétől függetlenül.
 
-Próbáld meg. **C–G–Am–F** január 1-jén [kezdő útmutató a zongora akkord progressziók]({{< relref "tutorials/piano-chord-progressions-for-beginners" >}}). Nézz fel minden akkordot, és használja a inverziós menüt, hogy megtalálja formák közel egymáshoz. Ezután gyakorolja a változó akkordok a [Napi zongora improvizációs kihívás]({{< relref "tools/daily-piano-improvisation" >}}).
+| Hangok mélytől magasig | Akkordjel | Akkord |
+| --- | --- | --- |
+| C–E–G | C | C-dúr alaphelyzetben |
+| E–G–C | C/E | C-dúr első fordításban |
+| C–E♭–G–B♭ | Cm7 | C-moll szeptimakkord |
+| G–B–D–F | G7 | G domináns szeptimakkord |
+
+A **C–E–G–A** hangok például **C6** vagy **Am7/C** akkordot is adhatnak. A hangnem és a környező akkordok segítenek választani.
+
+## Akkordhangok és fordítások keresése
+
+Válaszd a **Billentyűk keresése** módot, majd az alaphangot és az akkordot, vagy írj be egy akkordjelet, például **Fmaj7**, **B♭m9** vagy **C/E**. A kiemelt billentyűk mutatják a hangelrendezést. A perjel utáni hang a basszus. A **C/E** esetében C-dúr szól, E basszushanggal. A **Fordítás** menüben másik basszushangot is kipróbálhatsz.
+
+## Számítógép-billentyűzet vagy USB MIDI használata
+
+Az **Akkord felismerése** módban nyisd meg a számítógép-billentyűzet és MIDI beállításait. A számítógép billentyűivel is játszhatsz. USB MIDI használatához csatlakoztass egy zenei billentyűzetet, majd válaszd a **MIDI csatlakoztatása** gombot egy Web MIDI-t támogató böngészőben. Telefonon vagy táblagépen érintsd meg a virtuális billentyűket, vagy írd be a hangokat.
+
+## Gyakorolj a megtalált akkordokkal
+
+Próbáld ki a **C–G–Am–F** menetet a [kezdőknek szóló akkordmenet-útmutatóban]({{< relref "tutorials/piano-chord-progressions-for-beginners" >}}). Keress egymáshoz közeli fordításokat, majd gyakorold a váltásokat a [napi zongoraimprovizációs gyakorlattal]({{< relref "tools/daily-piano-improvisation" >}}).
+
+A [zongoraimprovizációs tanfolyam]({{< relref "courses/piano-improvisation" >}}) videóleckékkel és stúdióban rögzített kíséretekkel segít az akkordmenetek, fordítások és a hallás utáni játék elsajátításában.
