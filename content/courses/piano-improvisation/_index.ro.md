@@ -1,6 +1,7 @@
 ---
-title: "Curs online de pian | Improvizație și cântat după ureche"
-description: "Învață improvizația la pian, acordurile și cântatul după ureche. Peste 500 de cursanți. Lecții video în engleză."
+courseLanguage: "en"
+title: "Curs de improvizație la pian online | Cântă după ureche"
+description: "Învață acorduri, ritm și improvizație la pian cu John Montgomery. Lecții video în engleză și acompaniamente de studio, pentru începători și cei care reiau studiul."
 images:
 - /piano-improvisation-udemy.webp
 heroImage: /courses-hero.webp

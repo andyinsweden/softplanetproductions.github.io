@@ -17,7 +17,19 @@
   -}}
   <script type="application/ld+json">{{ $website | jsonify | safeJS }}</script>
 {{- else if or .IsPage .IsSection -}}
-  {{- if .Params.webApplication -}}
+  {{- if .Params.courseLanguage -}}
+    {{- $course := dict
+      "@context" "https://schema.org"
+      "@type" "Course"
+      "name" .Title
+      "description" .Description
+      "url" .Permalink
+      "inLanguage" .Params.courseLanguage
+      "provider" $publisher
+      "mainEntityOfPage" .Permalink
+    -}}
+    <script type="application/ld+json">{{ $course | jsonify | safeJS }}</script>
+  {{- else if .Params.webApplication -}}
     {{- $app := dict
       "@context" "https://schema.org"
       "@type" "WebApplication"

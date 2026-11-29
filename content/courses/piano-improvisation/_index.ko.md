@@ -1,6 +1,7 @@
 ---
-title: 온라인 피아노 즉흥 연주 강좌 | 귀로 듣고 피아노 치기
-description: 초보자와 다시 피아노를 시작하는 분을 위한 온라인 강좌입니다. 500명 이상의 수강생과 함께 피아노 코드, 청음과 즉흥 연주를 배워 보세요.
+courseLanguage: "en"
+title: "피아노 즉흥 연주 온라인 강좌 | 코드와 청음"
+description: "초보자와 다시 시작하는 분을 위한 피아노 강좌입니다. 코드 진행, 귀로 듣고 치는 법, 양손 즉흥 연주를 영어 영상과 반주 트랙으로 배워 보세요."
 images:
 - /piano-improvisation-udemy.webp
 heroImage: /courses-hero.webp

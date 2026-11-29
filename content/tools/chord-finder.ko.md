@@ -1,7 +1,7 @@
 ---
-title: "피아노 코드표와 코드 찾기 | 무료 대화형 피아노"
-description: "12개 근음의 피아노 코드 65종을 확인하세요. 가상 건반과 소리로 메이저, 마이너, 7th, 9th, 13th 코드와 전위를 익히고 MIDI로 코드를 찾을 수 있습니다."
-summary: "근음별로 65가지 피아노 코드를 찾아보세요. 가상 건반에서 구성음을 보고 코드를 듣거나, 연주한 음으로 코드 이름을 알아낼 수 있습니다."
+title: "피아노 코드 찾기 | 건반으로 구성음 확인·재생"
+description: "Cmaj7, Cm9, C13 등 65가지 코드의 구성음을 가상 피아노에서 보고 들으세요. 건반을 눌러 코드 이름을 찾고 전위와 MIDI도 사용할 수 있습니다."
+summary: "Cmaj7, Cm9, C13 등 65가지 코드의 구성음을 가상 피아노에서 보고 들으세요. 건반을 눌러 코드 이름을 찾고 전위와 MIDI도 사용할 수 있습니다."
 showTableOfContents: false
 showReadingTime: false
 webApplication: true

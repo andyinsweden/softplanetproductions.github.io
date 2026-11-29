@@ -1,6 +1,6 @@
 ---
-title: "Improvizație zilnică la pian | Exercițiu gratuit cu acompaniament"
-description: "Improvizează la pian cu o progresie de acorduri nouă în fiecare zi. Alege măsura și tempoul, ascultă acompaniamentul și urmărește în browser zilele de studiu."
+title: "Exerciții de improvizație la pian | Acompaniament gratuit"
+description: "Exersează câte cinci minute la pian, cu acorduri și idei noi zilnic. Alege măsura și tempoul și cântă cu acompaniament de pian electric, bas și tobe."
 webApplication: true
 images:
   - "/piano-improvisation-overhead.webp"

@@ -1,6 +1,6 @@
 ---
-title: "Tabel de acorduri la pian"
-description: "Tabel de acorduri la pian – 65 × 12 = 780. Acorduri majore, minore, de septimă, sus, cu note adăugate, de nonă, undecimă, terțdecimă și alterate."
+title: "Tabel de acorduri la pian | Note și intervale"
+description: "Alege nota fundamentală și vezi 65 de tipuri de acorduri la pian, cu note și intervale. Apasă un acord pentru a-l auzi și a vedea clapele."
 showTableOfContents: false
 showReadingTime: false
 ---

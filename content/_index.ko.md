@@ -1,6 +1,6 @@
 ---
-title: "Softplanet Productions | 피아노 즉흥 연주, 악보와 음악 교육"
-description: "피아노 즉흥 연주 강좌, 무료 피아노 도구, 독주 악보를 만나보세요. 영국 학교를 위한 Sibelius 라이선스도 안내합니다."
+title: "피아노 즉흥 연주 강좌·악보·무료 도구 | Softplanet Productions"
+description: "온라인 피아노 즉흥 연주 강좌와 무료 코드 찾기로 연습해 보세요. 피아노 독주 악보와 영국 학교용 Sibelius 라이선스도 안내합니다."
 images:
   - "/home-hero.webp"
 keywords:

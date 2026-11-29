@@ -21,6 +21,8 @@ Cântă pe claviatura interactivă pentru a identifica un acord sau scrie numele
 
 **[Deschide instrumentul gratuit de căutare a acordurilor](/ro/tools/chord-finder/)**
 
+**[Vezi tabelele de acorduri la pian pentru fiecare notă fundamentală]({{< relref "tools/piano-chords" >}})**
+
 Pentru a aprofunda, vezi [cursul de improvizație la pian al lui John Montgomery](/ro/courses/piano-improvisation/), cu demonstrații filmate de sus, partituri animate și acompaniamente înregistrate în studio.
 
 *Vom adăuga aici și alte instrumente pe măsură ce devin disponibile.*

@@ -1,7 +1,6 @@
 ---
-title: 'Softplanet Productions: improvizație la pian, partituri și Sibelius'
-description: Învață să improvizezi la pian cu lecții online și exerciții gratuite. Descoperă partituri și servicii de
-  licențiere Sibelius pentru școlile britanice.
+title: "Improvizație la pian și partituri | Softplanet Productions"
+description: "Învață improvizație la pian cu un curs online și instrumente gratuite. Descoperă partituri pentru pian solo și licențe Sibelius pentru școli din Regatul Unit."
 images:
 - /home-hero.webp
 keywords:

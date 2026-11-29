@@ -1,7 +1,7 @@
 ---
-title: "Acorduri la pian | Tabel și căutare interactivă gratuită"
-description: "Găsește 65 de tipuri de acorduri la pian pentru fiecare notă fundamentală. Vezi clapele, ascultă acordurile și explorează răsturnările și intrarea MIDI."
-summary: "Alege nota fundamentală și unul dintre cele 65 de tipuri de acorduri. Vezi și ascultă notele pe pianul virtual sau identifică un acord după notele lui."
+title: "Caută și ascultă acorduri la pian | Claviatură virtuală"
+description: "Alege dintre 65 de tipuri de acorduri la pian, de la Cm la C13. Vezi clapele, ascultă acordul sau găsește-l după note. Include răsturnări și MIDI."
+summary: "Alege dintre 65 de tipuri de acorduri la pian, de la Cm la C13. Vezi clapele, ascultă acordul sau găsește-l după note. Include răsturnări și MIDI."
 showTableOfContents: false
 showReadingTime: false
 webApplication: true

@@ -7,6 +7,7 @@ title = "Softplanet Productions"
 copyright = "&copy; 2026 Softplanet Productions"
 
 [params]
+  seoHreflang = "ko-KR"
   dateFormat = ":date_long"
   mainSections = ["courses", "services", "tutorials", "piano-scores"]
   description = "피아노 즉흥 연주 강좌, 무료 피아노 코드 찾기, 피아노 독주 악보와 영국 학교를 위한 Sibelius 라이선스 안내를 만나보세요."

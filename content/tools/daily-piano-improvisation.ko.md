@@ -1,6 +1,6 @@
 ---
-title: "매일 피아노 즉흥 연주 챌린지 | 무료 연습 도구"
-description: "매일 새로운 피아노 즉흥 연주에 도전하세요. 코드 진행 반주에 맞춰 연주하고 템포를 조절하며, 브라우저에 연습 기록을 남길 수 있습니다."
+title: "피아노 즉흥 연주 연습 | 매일 무료 반주"
+description: "5분씩 피아노 즉흥 연주를 연습하세요. 매일 새 코드 진행, 일렉트릭 피아노와 베이스·드럼 반주, 5가지 박자와 조절 가능한 템포를 제공합니다."
 webApplication: true
 images:
   - "/piano-improvisation-overhead.webp"
