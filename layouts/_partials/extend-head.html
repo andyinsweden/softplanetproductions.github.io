@@ -28,3 +28,7 @@
     <script id="softplanet-tool-messages" type="application/json">{{ index . $group | jsonify | safeJS }}</script>
   {{ end }}
 {{ end }}
+
+{{/* Optional analytics: load the container only after explicit consent. */}}
+{{ $analytics := resources.Get "js/softplanet-analytics.js" | minify | fingerprint }}
+<script defer src="{{ $analytics.RelPermalink }}" integrity="{{ $analytics.Data.Integrity }}" crossorigin="anonymous"></script>
