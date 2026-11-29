@@ -1,0 +1,21 @@
+locale = "fa"
+label = "فارسی"
+direction = "rtl"
+weight = 27
+
+title = "Softplanet Productions"
+copyright = "&copy; 2026 Softplanet Productions"
+
+[params]
+  dateFormat = ":date_long"
+  mainSections = ["courses", "services", "tutorials", "piano-scores"]
+  description = "جدول آکورد پیانو، پیانوی مجازی رایگان و دورهٔ آنلاین آموزش بداهه‌نوازی پیانو."
+
+[params.author]
+  name = "John & Andy Montgomery"
+  headline = "موسیقی، آموزش و اجرا"
+  bio = "سافت‌پلنت ابزار تمرین و منابع آموزش موسیقی برای نوازندگان تهیه می‌کند."
+  links = [
+    { email = "mailto:info@softplanetproductions.co.uk" },
+    { website = "https://softplanetproductions.com/fa/" },
+  ]

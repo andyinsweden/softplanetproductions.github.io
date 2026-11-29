@@ -1,0 +1,207 @@
+article:
+  anchor_label: رفتن به این بخش
+  date: '{{ .Date }}'
+  date_updated: 'به‌روزرسانی: {{ .Date }}'
+  draft: پیش‌نویس
+  edit_title: ویرایش محتوا
+  reading_time:
+    one: '{{ .Count }} دقیقه'
+    other: '{{ .Count }} دقیقه'
+  reading_time_title: زمان مطالعه
+  table_of_contents: فهرست مطالب
+  word_count:
+    one: '{{ .Count }} واژه'
+    other: '{{ .Count }} واژه'
+author:
+  byline_title: نویسنده
+code:
+  copy: کپی
+  copied: کپی شد
+error:
+  404_title: صفحه پیدا نشد
+  404_error: خطای ۴۰۴
+  404_description: صفحهٔ درخواستی در دسترس نیست.
+footer:
+  dark_appearance: نمایش تیره
+  light_appearance: نمایش روشن
+  powered_by: ساخته‌شده با {{ .Hugo }} و {{ .Congo }}
+list:
+  externalurl_title: پیوند به وب‌سایت دیگر
+  no_articles: ''
+nav:
+  scroll_to_top_title: بازگشت به بالا
+  skip_to_main: رفتن به محتوای اصلی
+search:
+  open_button_title: جست‌وجو (/)
+  close_button_title: بستن (Esc)
+  input_placeholder: جست‌وجو
+sharing:
+  email: ارسال با ایمیل
+  facebook: اشتراک‌گذاری در فیسبوک
+  linkedin: اشتراک‌گذاری در لینکدین
+  mastodon: ارسال به ماستودون
+  pinterest: ذخیره در پینترست
+  reddit: ارسال به ردیت
+  twitter: ارسال به توییتر
+  threads: ارسال به تردز
+  telegram: اشتراک‌گذاری در تلگرام
+  line: اشتراک‌گذاری در لاین
+  weibo: اشتراک‌گذاری در ویبو
+  x-twitter: ارسال به ایکس
+  xing: اشتراک‌گذاری در زینگ
+shortcode:
+  recent_articles: تازه‌ها
+softplanet:
+  rss_title: '{{ .Title }} در {{ .Site }}'
+  rss_summary: تازه‌های {{ .Site }}
+  rss_section_summary: تازه‌های بخش {{ .Title }} در {{ .Site }}
+  home_authors: جان و اندی مونتگومری
+  home_piano_course: دورهٔ بداهه‌نوازی پیانو
+  home_services_label: خدمات ما
+  home_explore_piano_course: مشاهدهٔ دورهٔ پیانو
+  music_courses: دوره‌های موسیقی،
+  piano_scores: نت‌های پیانو
+  amp_sibelius_support: و پشتیبانی سیبلیوس
+  create_piano_lessons_sheet_music_and_tools: درس‌های پیانو، پارتیتور و ابزارهای موسیقی تهیه می‌کنند و در زمینهٔ مجوز سیبلیوس به مدارس بریتانیا کمک می‌کنند.
+  browse_music_courses: مشاهدهٔ دوره‌های موسیقی
+  expert_training: آموزش توسط متخصصان
+  creative_inspiration: ایده‌هایی برای ساخت موسیقی
+  professional_solutions: خدمات حرفه‌ای
+  resources_for_musicians_amp_educators: منابعی برای نوازندگان و مدرسان
+  whether_you_re_a_music_creator_educator: ابزار، آموزش و پشتیبانی برای نوازندگان، مدرسان و مراکز آموزشی.
+  learn_piano_improvisation: آموزش بداهه‌نوازی پیانو
+  learn_to_play_piano_by_ear_build: نوازندگی با گوش، ساخت توالی آکورد و خلق ملودی را در دورهٔ آنلاین جان مونتگومری تمرین کنید.
+  sibelius_amp_notation: سیبلیوس و نت‌نویسی
+  standalone_and_network_licences_extra_seats_and: مجوزهای مستقل و شبکه، ظرفیت بیشتر و راهنمای نصب برای مدارس و کالج‌های بریتانیا.
+  sibelius_site_licences: مجوز سیبلیوس برای مراکز آموزشی
+  piano_sheet_music: نت‌های پیانو
+  digital_solo_arrangements_by_john_montgomery_from: تنظیم‌های دیجیتال جان مونتگومری برای پیانوی سولو، از میان‌ستاره‌ای تا کوئین و هری استایلز.
+  browse_piano_sheet_music: مشاهدهٔ نت‌های پیانو
+  trusted_by_educators: مورد اعتماد مدرسان
+  solutions_used_in_schools_and_institutions_worldwide: مدارس و مراکز آموزشی در نقاط مختلف جهان از این خدمات استفاده می‌کنند.
+  quality_you_can_rely_on: کیفیت قابل‌اعتماد
+  professional_tools_and_training_from_industry_experts: ابزار و آموزش از متخصصان موسیقی.
+  global_community: جامعهٔ بین‌المللی
+  join_a_community_of_creators_and_lifelong: به نوازندگانی بپیوندید که می‌سازند و به یادگیری ادامه می‌دهند.
+  built_for_creators: برای سازندگان موسیقی
+  everything_you_need_to_create_and_grow: منابعی برای یادگیری و ساخت موسیقی.
+  get_10_off_this_course_on_udemy: دریافت ۲۵٪ تخفیف دوره در یودمی
+  explore_the_course_lessons: مشاهدهٔ درس‌ها
+  save_10_on_the_piano_improvisation_course: ۲۵٪ تخفیف دورهٔ بداهه‌نوازی پیانو
+  see_the_hands_hear_the_notes_and: دست‌ها را ببینید، صدا را بشنوید و نت‌ها را دنبال کنید.
+  watch_the_free_course_preview_on_udemy: پیش‌نمایش رایگان دوره در یودمی
+  learn_to_create_not_just_repeat: ساخت ملودی‌های خودتان
+  why_this_piano_improvisation_course_is_different: شیوهٔ آموزش بداهه‌نوازی در این دوره
+  there_is_a_difference_between_learning_a: جان مثال‌های عملی را با نظریهٔ لازم ترکیب می‌کند تا بتوانید وقتی از روی نت نمی‌نوازید، خودتان روی کلاویه تصمیم بگیرید.
+  try_improvising_right_now: همین حالا بداهه‌نوازی کنید
+  how_to_improvise_on_piano_a_simple: بداهه‌نوازی پیانو برای مبتدیان
+  you_do_not_need_a_complex_piece: این تمرین را روی پیانو یا کیبورد امتحان کنید. جابه‌جا کردن چند نت یا تغییر ریتم می‌تواند ملودی تازه‌ای بسازد.
+  step_1: مرحلهٔ ۱
+  choose_a_few_notes: چند نت انتخاب کنید
+  find_middle_c_and_play_c_d: دوِ وسط را پیدا کنید و با دست راست دو، ر، می و سل بزنید. ضرب را ثابت نگه دارید.
+  step_2: مرحلهٔ ۲
+  give_it_a_foundation: یک نت بم اضافه کنید
+  play_a_lower_c_with_your_left: با دست چپ در ابتدای هر جمله یک دو بم بزنید تا پایهٔ ملودی باشد.
+  step_3: مرحلهٔ ۳
+  change_the_melody: ملودی را تغییر دهید
+  rearrange_the_four_right_hand_notes_vary: ترتیب چهار نت و ریتم را عوض کنید و گاهی مکث کنید. یک جملهٔ دلخواه را تکرار کنید و با جمله‌ای تازه به آن پاسخ دهید.
+  that_is_the_starting_point_of_piano: گوش دهید، امتحان کنید و ایده را گسترش دهید. جان در دورهٔ کامل نشان می‌دهد چگونه با آکوردها، میزان‌های مختلف، الگوهای دو دست
+    و قطعه‌های همراهی این کار را ادامه دهید.
+  free_lessons_to_try_before_you_enrol: تمرین‌های رایگان پیش از ثبت‌نام
+  practise_piano_improvisation_with_these_beginner_guides: راهنماهای بداهه‌نوازی برای مبتدیان
+  start_with_a_short_lesson_that_answers: از تمرینی شروع کنید که به سؤال فعلی شما پاسخ می‌دهد. دوره آکورد، ریتم، ملودی و استقلال دو دست را به‌ترتیب پوشش می‌دهد.
+  how_to_start_improvising_on_piano: شروع بداهه‌نوازی پیانو
+  five_manageable_exercises_for_your_first_melodies: — پنج تمرین برای اولین ملودی‌ها.
+  piano_chord_progressions_for_beginners: توالی آکوردهای پیانو برای مبتدیان
+  play_four_useful_harmonic_loops: — چهار توالی قابل‌تکرار.
+  how_to_improvise_with_both_hands: بداهه‌نوازی با دو دست
+  coordinate_a_steady_bass_with_a_simple: — نت بم ثابت همراه یک ملودی ساده.
+  pentatonic_scale_improvisation: بداهه‌نوازی با گام پنج‌صدایی
+  make_music_with_five_notes: — ساخت موسیقی با پنج نت.
+  playing_piano_by_ear_after_classical_training: نوازندگی با گوش بعد از آموزش کلاسیک
+  use_your_reading_skills_as_a_foundation: — از مهارت نت‌خوانی برای نواختن خلاقانه استفاده کنید.
+  free_daily_piano_improvisation_challenge: تمرین رایگان روزانهٔ بداهه‌نوازی
+  practise_with_a_browser_based_chord_loop: — تمرین با آکورد و ریتم در مرورگر.
+  a_clear_path_from_your_first_note: از اولین نت شروع کنید
+  what_will_you_be_able_to_play: چه چیزی می‌توانید بنوازید؟
+  discover_your_sound_and_develop_simple_musical: ایده‌های ساده را به بداهه‌نوازی تبدیل کنید. برای دیدن تصویر در اندازهٔ کامل، آن را انتخاب کنید.
+  a_substantial_practical_learning_programme: برنامهٔ عملی یادگیری
+  explore_the_piano_improvisation_course_curriculum: سرفصل دورهٔ بداهه‌نوازی پیانو
+  with_15_sections_and_110_lectures_on: دورهٔ یودمی ۱۵ بخش و ۱۱۰ درس دارد. هر بخش زیر را باز کنید تا موضوع و تمرین‌های آن را ببینید.
+  your_goal: هدف تمرین
+  skills_covered: مهارت‌ها
+  lesson_programme: فهرست درس‌ها
+  view_the_current_full_syllabus_preview_videos: مشاهدهٔ سرفصل کامل، پیش‌نمایش و ثبت‌نام در یودمی
+  ready_to_make_music_of_your_own: آماده‌اید موسیقی خودتان را بسازید؟
+  find_your_own_way_around_the_keyboard: با نمایش عملی روی کلاویه‌ها همراه جان مونتگومری تمرین کنید.
+  see_the_course_on_udemy: مشاهدهٔ دوره در یودمی
+  everything_works_together: منابع تمرین
+  what_is_included_in_the_course: چه چیزهایی در دوره هست؟
+  learn_at_your_own_pace: با سرعت خودتان یاد بگیرید
+  who_is_this_piano_course_for: این دوره برای چه کسانی است؟
+  whether_you_are_taking_your_first_steps: اگر تازه شروع کرده‌اید یا از روی نت می‌نوازید، این دوره به تمرین بداهه‌نوازی کمک می‌کند.
+  good_to_know_before_you_enrol: پیش از ثبت‌نام
+  piano_improvisation_course_frequently_asked_questions: سؤالات متداول دورهٔ بداهه‌نوازی پیانو
+  udemy_course_offer: پیشنهاد دوره در یودمی
+  course_at_a_glance: دوره در یک نگاه
+  open_the_free_piano_course_preview_on: باز کردن پیش‌نمایش رایگان دوره در یودمی
+  preview_of_john_montgomery_s_piano_improvisation: پیش‌نمایش درس جان مونتگومری با نمای کلاویه‌ها از بالا و نت‌نویسی
+  open_the_piano_improvisation_creative_journey_illustration: باز کردن تصویر مسیر یادگیری بداهه‌نوازی در اندازهٔ کامل
+  colourful_piano_improvisation_journey_discover_your_sound: تصویر مراحل بداهه‌نوازی، از ملودی ساده تا استفاده از آکورد و ساخت موسیقی.
+  overhead_hand_sync_footage: نمای دست‌ها از بالا
+  animated_score: نت‌نویسی متحرک
+  studio_recorded_backing_tracks: قطعه‌های همراهی استودیویی
+  join_the_piano_improvisation_course: ثبت‌نام دورهٔ بداهه‌نوازی پیانو
+  lecture: درس
+  lectures: درس
+  the_course_videos_on_udemy_are_taught: ویدئوهای دوره در یودمی به زبان انگلیسی هستند.
+  enroll_in_the_course_on_udemy: ثبت‌نام در یودمی
+  lesson_preview: پیش‌نمایش درس
+  interactive_keyboard_lesson_with_overhead_view_notation: تمرین تعاملی با نمای کلاویه از بالا، نت‌نویسی و صدای لحظه‌ای.
+  identify_a_chord: تشخیص آکورد
+  find_keys: پیدا کردن کلاویه‌ها
+  chord_name: نام آکورد
+  show_keys: نمایش کلاویه‌ها
+  inversion: معکوس
+  tap_the_piano_keys_to_choose_notes: برای انتخاب نت‌ها روی کلاویه‌ها بزنید.
+  play_chord: ▶ پخش آکورد
+  play_notes_in_order: پخش نت‌ها به‌ترتیب
+  clear: پاک کردن انتخاب
+  acoustic_piano: پیانوی آکوستیک
+  by_alexander_holm: اثر الکساندر هولم (
+  selected_recordings_pitch_shifted_for_this_keyboard: ). زیر و بمی برخی ضبط‌ها برای این پیانوی مجازی تنظیم شده است.
+  type_notes: وارد کردن نت‌ها
+  identify: تشخیص
+  computer_keyboard_and_midi: صفحه‌کلید رایانه و MIDI
+  computer_keys: کلیدهای رایانه
+  connect_midi: اتصال MIDI
+  use_z_s_x_d_c_v: برای اکتاو پایین از Z S X D C V G B H N J M و برای اکتاو بالا از Q 2 W 3 E R 5 T 6 Y 7 U استفاده کنید.
+  enable_javascript_to_use_the_interactive_piano: برای استفاده از پیانوی مجازی و آکوردیاب، جاوااسکریپت را فعال کنید.
+  interactive_piano_chord_finder: آکوردیاب تعاملی پیانو
+  chord_finder_mode: حالت آکوردیاب
+  cmaj7_b_m9_or_c_e: Cmaj7، B♭m9 یا C/E
+  piano_keyboard: کلاویه‌های پیانو
+  keyboard_octave: اکتاو پیانو
+  down_an_octave: یک اکتاو پایین‌تر
+  up_an_octave: یک اکتاو بالاتر
+  keyboard_appearance: نمای کلاویه‌ها
+  example_chords: نمونهٔ آکوردها
+  c_e_g_c4_e4_g4_or: C E G یا C4 E4 G4 یا 60 64 67
+  search_questions_and_answers: جست‌وجو در سؤال‌ها و پاسخ‌ها
+  filter_by_category: فیلتر بر اساس دسته
+  all_categories: همهٔ دسته‌ها
+  sound_and_playback: صدا و پخش
+  midi_and_note_input: ورودی نت و MIDI
+  notation_voices_and_rhythm: نت‌نویسی، صداها و ریتم
+  score_layout_and_spacing: چیدمان و فاصله‌گذاری پارتیتور
+  parts_printing_and_exporting: پارت‌ها، چاپ و خروجی
+  saving_recovery_and_performance: ذخیره، بازیابی و عملکرد
+  main_navigation: منوی اصلی
+  toggle_navigation_menu: باز یا بسته کردن منوی اصلی
+  close_menu: بستن منو
+  language: زبان
+  home_free_practice: تمرین رایگان پیانو
+  home_find_chord: آکورد را از روی نت‌ها پیدا کنید
+  home_daily_practice: با تمرین روزانه بداهه بنوازید
+  home_practice_or: یا با این‌ها شروع کنید
+  home_five_exercises: پنج تمرین برای مبتدیان

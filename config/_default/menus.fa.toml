@@ -1,0 +1,53 @@
+[[main]]
+  name = "دورهٔ پیانو"
+  pageRef = "courses/piano-improvisation"
+  weight = 20
+
+[[main]]
+  name = "ابزارهای پیانو"
+  pageRef = "tools"
+  identifier = "tools"
+  weight = 40
+
+[[main]]
+  name = "آکوردیاب پیانو"
+  pageRef = "tools/chord-finder"
+  parent = "tools"
+  weight = 41
+
+[[main]]
+  name = "جدول آکوردهای پیانو"
+  pageRef = "tools/piano-chords"
+  parent = "tools"
+  weight = 42
+
+[[main]]
+  name = "تمرین روزانهٔ بداهه‌نوازی"
+  pageRef = "tools/daily-piano-improvisation"
+  parent = "tools"
+  weight = 43
+
+[[main]]
+  name = "راهنماها"
+  pageRef = "tutorials"
+  weight = 50
+
+[[main]]
+  name = "نت‌های پیانو"
+  pageRef = "piano-scores"
+  weight = 55
+
+[[main]]
+  name = "خدمات موسیقی"
+  pageRef = "services"
+  weight = 60
+
+[[main]]
+  name = "دربارهٔ ما"
+  pageRef = "about"
+  weight = 65
+
+[[main]]
+  name = "تماس"
+  pageRef = "contact"
+  weight = 70

@@ -101,7 +101,7 @@
   min-height: 5.1rem;
   margin: .65rem 0;
   padding: .65rem .8rem;
-  border-left: 3px solid #6a93f0;
+  border-inline-start: 3px solid #6a93f0;
   background: rgb(108 145 218 / 14%);
   overflow-wrap: anywhere;
 }
@@ -117,3 +117,19 @@
 .sp-chord__roots, .sp-chord__qualities { display:grid; gap:.35rem; grid-template-columns:repeat(auto-fit,minmax(3.2rem,1fr)); }
 .sp-chord__qualities { grid-template-columns:repeat(auto-fit,minmax(5.1rem,1fr)); max-height:15rem; overflow-y:auto; padding:.2rem; }
 .sp-chord__roots button, .sp-chord__qualities button { padding:.35rem .2rem; font-size:.87rem; white-space:nowrap; }
+
+
+/* Pitch increases from left to right even when the surrounding page is RTL. */
+.sp-chord__keyboard,
+.sp-chord__roots,
+.sp-chord__qualities,
+.sp-chord__examples,
+.sp-chord__settings [data-range],
+.sp-chord [data-notes],
+.sp-chord input {
+  direction: ltr;
+}
+
+.sp-chord__settings [aria-label]:has([data-octave]) {
+  direction: ltr;
+}
