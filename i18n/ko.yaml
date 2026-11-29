@@ -1,0 +1,155 @@
+list:
+  no_articles: ''
+softplanet:
+  rss_title: '{{ .Site }}의 {{ .Title }}'
+  rss_summary: '{{ .Site }}의 최신 콘텐츠'
+  rss_section_summary: '{{ .Site }}의 {{ .Title }} 최신 콘텐츠'
+  home_authors: John과 Andy Montgomery
+  home_piano_course: 피아노 즉흥 연주 강좌
+  home_services_label: 주요 서비스
+  home_explore_piano_course: 피아노 강좌 둘러보기
+  music_courses: 음악 강좌,
+  piano_scores: 피아노 악보
+  amp_sibelius_support: 및 Sibelius 지원
+  create_piano_lessons_sheet_music_and_tools: 피아노 강좌, 악보, 음악 도구를 만들고 영국 학교에 Sibelius 라이선스 지원을 제공합니다.
+  browse_music_courses: 음악 강좌 둘러보기
+  expert_training: 전문가 교육
+  creative_inspiration: 창작을 위한 아이디어
+  professional_solutions: 전문 서비스
+  resources_for_musicians_amp_educators: 음악가와 교육자를 위한 자료
+  whether_you_re_a_music_creator_educator: 창작자, 교육자, 기관에 필요한 음악 도구와 교육, 기술 지원을 제공합니다.
+  learn_piano_improvisation: 피아노 즉흥 연주 배우기
+  learn_to_play_piano_by_ear_build: John Montgomery의 온라인 강좌를 원하는 속도로 들으며 귀로 듣고 피아노를 치는 법, 코드 진행과 멜로디를 만드는 법을 배워 보세요.
+  sibelius_amp_notation: Sibelius와 악보 제작
+  standalone_and_network_licences_extra_seats_and: 영국 학교와 대학을 위한 독립형·네트워크 라이선스, 사용 권한 추가 및 설치 상담을 제공합니다.
+  sibelius_site_licences: Sibelius 기관용 라이선스
+  piano_sheet_music: 피아노 악보
+  digital_solo_arrangements_by_john_montgomery_from: 인터스텔라부터 Queen과 Harry Styles까지, John Montgomery가 편곡한 디지털 피아노 독주 악보를 만나보세요.
+  browse_piano_sheet_music: 피아노 악보 둘러보기
+  trusted_by_educators: 교육자들이 신뢰하는 서비스
+  solutions_used_in_schools_and_institutions_worldwide: 전 세계 학교와 교육 기관에서 사용합니다.
+  quality_you_can_rely_on: 믿을 수 있는 품질
+  professional_tools_and_training_from_industry_experts: 음악 분야 전문가가 만든 도구와 교육 자료를 제공합니다.
+  global_community: 세계 각지의 음악 커뮤니티
+  join_a_community_of_creators_and_lifelong: 음악을 만들고 꾸준히 배우는 사람들과 함께하세요.
+  built_for_creators: 음악 창작자를 위한 자료
+  everything_you_need_to_create_and_grow: 창작과 실력 향상에 필요한 자료를 만나보세요.
+  get_10_off_this_course_on_udemy: Udemy에서 이 강좌 25% 할인받기
+  explore_the_course_lessons: 강의 내용 둘러보기
+  save_10_on_the_piano_improvisation_course: 피아노 즉흥 연주 강좌 25% 할인
+  see_the_hands_hear_the_notes_and: 손의 움직임을 보면서 연주를 듣고 악보를 따라가 보세요.
+  watch_the_free_course_preview_on_udemy: Udemy 무료 미리보기 영상 보기
+  learn_to_create_not_just_repeat: 직접 멜로디를 만드는 법을 배워 보세요
+  why_this_piano_improvisation_course_is_different: 이 피아노 즉흥 연주 강좌의 특징
+  there_is_a_difference_between_learning_a: 곡을 익히는 것과 악보 없이 무엇을 연주할지 아는 것은 다릅니다. John의 강의는 따라 하기 쉬운 시범과 필요한 음악 이론을 함께 다뤄, 건반 위에서 스스로 음을 고를 수 있도록 돕습니다.
+  try_improvising_right_now: 지금 즉흥 연주해 보세요
+  how_to_improvise_on_piano_a_simple: 피아노 즉흥 연주 시작하기 — 쉬운 초보자 연습
+  you_do_not_need_a_complex_piece: 피아노나 키보드로 이 짧은 연습을 해 보세요. 음의 순서나 리듬을 조금만 바꿔도 나만의 멜로디를 만들 수 있습니다.
+  step_1: 1단계
+  choose_a_few_notes: 몇 가지 음 고르기
+  find_middle_c_and_play_c_d: 가운데 도(C)를 찾아 오른손으로 C, D, E, G를 쳐 보세요. 편안하고 일정한 박자를 유지하세요.
+  step_2: 2단계
+  give_it_a_foundation: 왼손으로 받쳐 주기
+  play_a_lower_c_with_your_left: 짧은 프레이즈를 시작할 때마다 왼손으로 낮은 C음을 눌러 멜로디를 받쳐 주세요.
+  step_3: 3단계
+  change_the_melody: 멜로디 바꾸기
+  rearrange_the_four_right_hand_notes_vary: 오른손 네 음의 순서와 리듬을 바꾸고 가끔 쉬어 보세요. 마음에 드는 가락을 반복한 뒤 새 가락으로 답해 보세요.
+  that_is_the_starting_point_of_piano: 듣고, 실험하고, 떠오른 가락을 발전시키는 것이 피아노 즉흥 연주의 출발점입니다. 전체 강좌에서 John Montgomery는 코드, 여러 박자, 양손 패턴, 반주 트랙으로 이 방법을 확장하는 법을 보여 줍니다.
+  free_lessons_to_try_before_you_enrol: 수강 전에 해 볼 수 있는 무료 레슨
+  practise_piano_improvisation_with_these_beginner_guides: 초보자 가이드로 피아노 즉흥 연주 연습하기
+  start_with_a_short_lesson_that_answers: 궁금한 주제의 짧은 레슨부터 시작하세요. 강좌에서는 코드와 리듬, 멜로디, 양손을 독립적으로 움직이는 법을 순서대로 배울 수 있습니다.
+  how_to_start_improvising_on_piano: 피아노 즉흥 연주 시작하기
+  five_manageable_exercises_for_your_first_melodies: — 첫 멜로디를 만드는 쉬운 연습 다섯 가지
+  piano_chord_progressions_for_beginners: 초보자를 위한 피아노 코드 진행
+  play_four_useful_harmonic_loops: — 실용적인 코드 진행 반복 패턴 네 가지
+  how_to_improvise_with_both_hands: 양손으로 즉흥 연주하기
+  coordinate_a_steady_bass_with_a_simple: — 일정한 베이스에 간단한 멜로디 얹기
+  pentatonic_scale_improvisation: 펜타토닉 음계로 즉흥 연주하기
+  make_music_with_five_notes: — 다섯 음으로 음악 만들기
+  playing_piano_by_ear_after_classical_training: 클래식 피아노를 배운 뒤 귀로 듣고 연주하기
+  use_your_reading_skills_as_a_foundation: — 악보 읽기 실력을 바탕으로 즉흥 연주하기
+  free_daily_piano_improvisation_challenge: 무료 매일 피아노 즉흥 연주 챌린지
+  practise_with_a_browser_based_chord_loop: — 브라우저에서 코드 진행과 드럼 리듬에 맞춰 연습하기
+  a_clear_path_from_your_first_note: 첫 음부터 차근차근
+  what_will_you_be_able_to_play: 어떤 연주를 할 수 있게 되나요?
+  discover_your_sound_and_develop_simple_musical: 자신에게 어울리는 소리를 찾고 간단한 아이디어를 표현력 있는 피아노 즉흥 연주로 발전시켜 보세요. 그림을 선택하면 크게 볼 수 있습니다.
+  a_substantial_practical_learning_programme: 실습 중심의 단계별 강의
+  explore_the_piano_improvisation_course_curriculum: 피아노 즉흥 연주 강좌의 커리큘럼
+  with_15_sections_and_110_lectures_on: Udemy 강좌는 15개 섹션과 110개 강의로 구성됩니다. 아래 섹션을 열어 세부 주제와 연습 방법, 익힐 수 있는 기술을 확인해 보세요.
+  your_goal: 학습 목표
+  skills_covered: 배우는 기술
+  lesson_programme: 강의 목록
+  view_the_current_full_syllabus_preview_videos: Udemy에서 최신 전체 커리큘럼, 미리보기 영상 및 수강 옵션 확인하기
+  ready_to_make_music_of_your_own: 나만의 음악을 만들어 볼까요?
+  find_your_own_way_around_the_keyboard: John Montgomery의 실습 영상 강좌로 건반 위에서 자유롭게 연주하는 법을 익혀 보세요.
+  see_the_course_on_udemy: Udemy에서 강좌 보기
+  everything_works_together: 함께 활용할 수 있는 학습 자료
+  what_is_included_in_the_course: 강좌에 무엇이 포함되나요?
+  learn_at_your_own_pace: 나만의 속도로 배우기
+  who_is_this_piano_course_for: 이 피아노 강좌는 누구에게 적합한가요?
+  whether_you_are_taking_your_first_steps: 피아노를 처음 배우는 분도 악보를 보고 연주해 온 분도 즉흥 연주 실력을 키울 수 있습니다.
+  good_to_know_before_you_enrol: 수강 전에 알아두면 좋은 점
+  piano_improvisation_course_frequently_asked_questions: 피아노 즉흥 연주 강좌에 대한 자주 묻는 질문
+  udemy_course_offer: Udemy 강좌 할인
+  course_at_a_glance: 강좌 한눈에 보기
+  open_the_free_piano_course_preview_on: Udemy에서 무료 피아노 강좌 미리보기 열기
+  preview_of_john_montgomery_s_piano_improvisation: 건반을 위에서 촬영한 영상과 악보를 함께 보여 주는 John Montgomery의 피아노 즉흥 연주 강좌 미리보기
+  open_the_piano_improvisation_creative_journey_illustration: 피아노 즉흥 연주 학습 과정 그림 크게 보기
+  colourful_piano_improvisation_journey_discover_your_sound: 피아노 즉흥 연주의 학습 과정. 간단한 멜로디에서 출발해 코드와 화성을 익히고, 자유롭게 음악을 만들어 갑니다.
+  overhead_hand_sync_footage: 손의 움직임을 위에서 촬영한 영상
+  animated_score: 애니메이션 악보
+  studio_recorded_backing_tracks: 스튜디오에서 녹음한 반주 트랙
+  join_the_piano_improvisation_course: 피아노 즉흥 연주 강좌 수강하기
+  lecture: 강의
+  lectures: 강의
+  the_course_videos_on_udemy_are_taught: Udemy 강의 영상은 영어로 진행됩니다.
+  enroll_in_the_course_on_udemy: Udemy에서 강좌 수강 신청하기
+  lesson_preview: 강의 미리보기
+  interactive_keyboard_lesson_with_overhead_view_notation: 위에서 본 건반, 악보, 실시간으로 반응하는 소리를 활용하는 대화형 건반 레슨.
+  identify_a_chord: 코드 알아내기
+  find_keys: 건반 찾기
+  chord_name: 코드 이름
+  show_keys: 건반 표시
+  inversion: 전위
+  tap_the_piano_keys_to_choose_notes: 피아노 건반을 눌러 음을 선택하세요.
+  play_chord: ▶ 코드 재생
+  play_notes_in_order: 구성음 차례대로 재생
+  clear: 초기화
+  acoustic_piano: 어쿠스틱 피아노
+  by_alexander_holm: Alexander Holm 제작 (
+  selected_recordings_pitch_shifted_for_this_keyboard: ). 이 건반에 맞춰 일부 녹음의 음높이를 조정했습니다.
+  type_notes: 음 이름 입력
+  identify: 코드 확인
+  computer_keyboard_and_midi: 컴퓨터 키보드와 MIDI
+  computer_keys: 컴퓨터 키보드
+  connect_midi: MIDI 연결
+  use_z_s_x_d_c_v: 낮은 옥타브는 Z S X D C V G B H N J M, 높은 옥타브는 Q 2 W 3 E R 5 T 6 Y 7 U 키를 사용하세요.
+  enable_javascript_to_use_the_interactive_piano: 대화형 피아노와 코드 찾기를 사용하려면 JavaScript를 활성화하세요.
+  interactive_piano_chord_finder: 대화형 피아노 코드 찾기
+  chord_finder_mode: 코드 찾기 모드
+  cmaj7_b_m9_or_c_e: Cmaj7, B♭m9 또는 C/E
+  piano_keyboard: 피아노 건반
+  keyboard_octave: 건반 옥타브
+  down_an_octave: 한 옥타브 내리기
+  up_an_octave: 한 옥타브 올리기
+  keyboard_appearance: 건반 표시 방식
+  example_chords: 코드 예시
+  c_e_g_c4_e4_g4_or: C E G, C4 E4 G4 또는 60 64 67
+  search_questions_and_answers: 질문과 답변 검색
+  filter_by_category: 분류별로 보기
+  all_categories: 모든 분류
+  sound_and_playback: 소리와 재생
+  midi_and_note_input: MIDI와 음표 입력
+  notation_voices_and_rhythm: 기보법, 성부 및 리듬
+  score_layout_and_spacing: 악보 레이아웃과 간격
+  parts_printing_and_exporting: 파트보, 인쇄 및 내보내기
+  saving_recovery_and_performance: 저장, 복구 및 성능
+  main_navigation: 주 메뉴
+  toggle_navigation_menu: 탐색 메뉴 열기 또는 닫기
+  close_menu: 메뉴 닫기
+  language: 언어
+  home_free_practice: 피아노 무료 연습 자료
+  home_find_chord: 구성음으로 코드 찾기
+  home_daily_practice: 매일 새로운 반주로 즉흥 연주하기
+  home_practice_or: 또는
+  home_five_exercises: 초보자용 즉흥 연주 연습 다섯 가지
