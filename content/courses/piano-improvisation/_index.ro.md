@@ -379,22 +379,22 @@ sectionsDetailed:
   - 'Intervale majore: Construiţi mai multe melodii expresive'
   - 'Intervale minore: Adăugați emoție la Melodiile voastre'
 courseFAQ:
-- question: Pot începe acest curs fără să cânt la pian înainte?
-  answer: Da. Cursul începe cu postura, recunoaşterea notelor şi ideile muzicale foarte scurte înainte de a introduce
-    acorduri, scale şi coordonare. Dacă jucaţi deja, puteţi începe din materialul cel mai relevant pentru voi.
-- question: Trebuie să citesc partituri?
-  answer: Nu. Redarea de ureche și improvizație sunt centrale. Notation și resurse punctaj opțional vă sprijină învățarea,
-    mai degrabă decât acționează ca o cerință de intrare.
+- question: Este cursul potrivit pentru adulții care revin la pian?
+  answer: Da. Poți parcurge lecțiile acasă, în ritmul tău, poți reveni la acorduri și game cunoscute și poți căpăta încredere să improvizezi fără partitură. Dacă ești începător, pornește de la exercițiile introductive la claviatură.
+- question: Cum învăț acordurile și progresiile de acorduri la pian?
+  answer: Cursul prezintă acorduri majore și minore, răsturnări și progresii pe care le poți exersa. Repetă o progresie cu mâna stângă și încearcă o melodie simplă cu dreapta, folosind note din tonalitate. Lecțiile video și acompaniamentele te ajută să progresezi treptat.
+- question: Cum învăț să cânt la pian după ureche?
+  answer: Ascultă o frază scurtă și repet-o la pian. Învață treptat să recunoști intervale, acorduri și ritmuri, apoi folosește-le ca să compui propriile melodii. Cursul combină exercițiile de ascultare, demonstrațiile și improvizația la claviatură.
+- question: Pot începe cursul dacă nu am mai cântat la pian?
+  answer: Da. Începi cu postura, recunoașterea notelor și fraze muzicale scurte, apoi treci la acorduri, game și coordonare. Dacă deja cânți, poți începe cu lecțiile cele mai relevante pentru tine.
+- question: Trebuie să știu să citesc partituri?
+  answer: Nu. Cântatul după ureche și improvizația sunt în centrul cursului. Notația și partiturile opționale te ajută pe parcurs.
 - question: De ce echipament am nevoie?
-  answer: Un pian sau o tastatură electronică și o modalitate de a asculta lecțiile. Vorbitorii sau căștile sunt utile
-    atunci când practică cu piese de suport.
+  answer: Ai nevoie de un pian sau de o claviatură electronică și de un dispozitiv pe care să urmărești lecțiile. Boxele sau căștile sunt utile când exersezi cu acompaniamente.
 - question: Ce stiluri muzicale voi explora?
-  answer: Lecțiile includ progresia corzilor în stil pop, armonia blues-ului de bază, textura pianului soulful și cinematic,
-    arpeggios în stil balad și improvizația bazată pe ritm.
-- question: Voi putea exersa cu piese de sprijin?
-  answer: Da. Urmele de suport produse de studio sunt o parte distinctivă a metodei de predare, permițându-vă să practice
-    calendarul și idei muzicale originale într-un cadru muzical.
-- question: Unde să mă duc la curs şi să mă uit la lecţii?
-  answer: Lecțiile și resursele de curs sunt găzduite pe Udemy. Urmăriți orice buton de înscriere de pe această pagină
-    pentru a vedea prețul curent, videoclipuri previzualizare și curriculum complet acolo.
+  answer: Lecțiile acoperă progresii de acorduri pop, armonie de blues, sonorități inspirate de soul și de muzica de film, arpegii de baladă și improvizație ritmică.
+- question: Pot exersa cu acompaniamente?
+  answer: Da. Acompaniamentele realizate în studio te ajută să exersezi ritmul și să încerci idei muzicale originale într-un context muzical.
+- question: Unde găsesc cursul și lecțiile?
+  answer: Lecțiile și materialele sunt pe Udemy. Folosește un buton de înscriere de pe această pagină pentru a vedea prețul actual, fragmentele video și programa completă.
 ---

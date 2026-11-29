@@ -1,27 +1,26 @@
 ---
-title: Instrumente online gratuite pentru pian
-description: Identifică acorduri după note, ascultă-le sau exersează improvizația la pian cu un acompaniament nou în
-  fiecare zi.
+title: "Instrumente online gratuite pentru pian"
+description: "Identifică acorduri la pian după note, ascultă-le sau exersează improvizația cu un acompaniament diferit în fiecare zi."
 ---
 
-Bine aţi venit la **Softplanet Music Lab** Instrumente practice, bazate pe browser pentru a vă ajuta să faceți muzică mai des. Totul aici funcționează pe telefon, tabletă sau calculator, fără un download sau cont.
+**Softplanet Music Lab** îți oferă instrumente pentru a exersa la pian direct în browser, pe telefon, tabletă sau calculator. Nu ai nevoie de cont sau de descărcări.
 
-## Începeţi cu cinci minute de improvizare.
+## Începe cu cinci minute de improvizație
 
-### [Provocarea zilnică de improvizație pian](/ro/tools/daily-piano-improvisation/)
+### [Provocarea zilnică de improvizație la pian](/ro/tools/daily-piano-improvisation/)
 
-Obțineți un exercițiu muzical proaspăt în fiecare zi. Vedeți o progresie ușor de urmat a coardei într-o altă cheie, auziți o simplă practică acompaniament, ajustați tempo-ul și marcați sesiunea completă. Istoria practică rămâne în propriul browser.
+Primești zilnic un exercițiu muzical nou. Ascultă o progresie de acorduri într-o altă tonalitate, ajustează tempoul acompaniamentului și marchează exercițiul ca terminat. Istoricul rămâne în browserul tău.
 
-Acesta este un loc bun pentru a începe dacă sunteți de învățare pentru a improviza, poate juca deja muzică scrisă, dar doresc să creeze propria ta, sau pur și simplu doriți o scurtă creativă warm-up înainte de o sesiune de practică mai lungă.
+Folosește provocarea ca să înveți să improvizezi, să compui propriile melodii dacă deja cânți după partituri sau să te încălzești înaintea unei sesiuni mai lungi.
 
-**[Deschide proba pian liber de azi](/ro/tools/daily-piano-improvisation/)**
+**[Încearcă exercițiul gratuit de azi](/ro/tools/daily-piano-improvisation/)**
 
-### [Piano Chord Finder](/ro/tools/chord-finder/)
+### [Caută acorduri la pian](/ro/tools/chord-finder/)
 
-Joacă o coardă pe tastatura interactivă pentru a o identifica, sau introduce un nume de coardă pentru a vedea și auzi notele sale. Încercați diferite inversări, note de tip, sau conectați o tastatură MIDI într-un browser sprijinit.
+Cântă pe claviatura interactivă pentru a identifica un acord sau scrie numele lui pentru a vedea și asculta notele. Încearcă răsturnări, introdu notele sau conectează o claviatură MIDI într-un browser compatibil.
 
-**[Deschideţi pianul gratuit care găseşte coarda](/ro/tools/chord-finder/)**
+**[Deschide instrumentul gratuit de căutare a acordurilor](/ro/tools/chord-finder/)**
 
-Doriți să mergeți mai adânc? Explorați [Cursul structurat de improvizare a pianului lui John Montgomery](/ro/courses/piano-improvisation/) pentru demonstrații aeriene, scoruri animate și piese de suport înregistrate în studio.
+Pentru a aprofunda, vezi [cursul de improvizație la pian al lui John Montgomery](/ro/courses/piano-improvisation/), cu demonstrații filmate de sus, partituri animate și acompaniamente înregistrate în studio.
 
-*Mai multe instrumente muzicale interactive sunt în dezvoltare. Această pagină va fi actualizată pe măsură ce sunt lansate.*
+*Vom adăuga aici și alte instrumente pe măsură ce devin disponibile.*
