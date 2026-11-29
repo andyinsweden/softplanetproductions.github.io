@@ -1,6 +1,6 @@
 ---
-title: "Tägliche Klavierimprovisation: kostenlos online üben"
-description: "Erfinde jeden Tag eine neue Melodie zu Akkorden mit E-Piano, Bass und Schlagzeug. Wähle die Taktart und passe das Tempo im Browser an."
+title: "Klavierimprovisation üben | Kostenlose tägliche Begleitung"
+description: "Improvisiere fünf Minuten täglich zu neuen Akkordfolgen. Wähle Taktart und Tempo und spiele zur Begleitung mit E-Piano, Bass und Schlagzeug."
 webApplication: true
 images:
 - /piano-improvisation-overhead.webp

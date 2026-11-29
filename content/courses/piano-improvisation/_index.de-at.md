@@ -1,6 +1,7 @@
 ---
-title: "Online-Klavierkurs | Improvisieren und nach Gehör spielen"
-description: "Lerne Klavierimprovisation, Akkorde und Spielen nach Gehör. Über 500 Teilnehmende. Englische Videolektionen im eigenen Tempo."
+courseLanguage: "en"
+title: "Klavierimprovisation lernen | Online-Klavierkurs"
+description: "Lerne mit John Montgomery, nach Gehör zu spielen, Akkordfolgen zu nutzen und mit beiden Händen zu improvisieren. Englische Videolektionen mit Studio-Begleitung."
 images:
 - /piano-improvisation-udemy.webp
 heroImage: /courses-hero.webp
@@ -379,6 +380,12 @@ sectionsDetailed:
   - 'Wichtige Intervalle: Mehr Expressive Melodien bauen'
   - 'Kleine Intervalle: Ergänzen Sie Ihre Melodien mit Emotionen'
 courseFAQ:
+- question: Eignet sich der Online-Kurs für Erwachsene, die wieder Klavier spielen möchten?
+  answer: Ja. Du kannst die Lektionen zu Hause im eigenen Tempo durcharbeiten, vertraute Akkorde und Tonleitern wiederholen und Sicherheit beim Improvisieren ohne Noten gewinnen. Wenn du ganz neu beginnst, starte mit den einfachen Übungen an der Klaviatur.
+- question: Wie lerne ich Klavierakkorde und Akkordfolgen?
+  answer: Der Kurs führt in Dur- und Mollakkorde, Umkehrungen und gebräuchliche Akkordfolgen ein. Wiederhole eine Folge mit der linken Hand und probiere rechts eine einfache Melodie mit Tönen aus der Tonart. Die Videos und Begleittracks helfen dir dabei.
+- question: Wie lernt man, nach Gehör Klavier zu spielen?
+  answer: Höre eine kurze musikalische Phrase und spiele sie nach. Übe dann, Intervalle, Akkorde und rhythmische Muster zu erkennen, und nutze sie für eigene Melodien. Der Kurs verbindet Hörübungen, Videodemonstrationen und praktisches Improvisieren.
 - question: Kann ich ohne Klaviererfahrung anfangen?
   answer: Ja. Du beginnst mit Haltung, Orientierung auf der Klaviatur und kurzen musikalischen Ideen. Akkorde, Tonleitern
     und die Koordination beider Hände kommen Schritt für Schritt dazu.

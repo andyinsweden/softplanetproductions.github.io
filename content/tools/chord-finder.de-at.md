@@ -1,7 +1,7 @@
 ---
-title: "Klavierakkorde: kostenloser Akkordfinder mit Klang"
-description: "Entdecke 65 Akkordtypen für alle Grundtöne. Klaviertasten anzeigen, Akkorde anhören, Umkehrungen üben und MIDI nutzen."
-summary: "Entdecke 65 Akkordtypen für alle Grundtöne. Klaviertasten anzeigen, Akkorde anhören, Umkehrungen üben und MIDI nutzen."
+title: "Klavier-Akkordfinder | Akkorde finden und anhören"
+description: "Wähle aus 65 Akkordtypen vom Dur-Dreiklang bis C13. Finde die passenden Klaviertasten, höre den Akkord und probiere Umkehrungen oder MIDI aus."
+summary: "Wähle aus 65 Akkordtypen vom Dur-Dreiklang bis C13. Finde die passenden Klaviertasten, höre den Akkord und probiere Umkehrungen oder MIDI aus."
 showTableOfContents: false
 showReadingTime: false
 webApplication: true
@@ -17,7 +17,9 @@ Wähle Grundton und Akkord. Die passenden Klaviertasten leuchten automatisch auf
 
 ## Klavierakkorde und Akkordtypen
 
-Dur und Moll; Quintakkorde, verminderte und übermässige Akkorde; Vorhaltsakkorde; Sext-, Sept-, Nonen-, Undezim- und Tredezimakkorde; Akkorde mit Zusatztönen und alterierte Jazzakkorde. Auch Slash-Akkorde und Umkehrungen sind verfügbar.
+Dur und Moll; Quintakkorde, verminderte und übermäßige Akkorde; Vorhaltsakkorde; Sext-, Sept-, Nonen-, Undezim- und Tredezimakkorde; Akkorde mit Zusatztönen und alterierte Jazzakkorde. Auch Slash-Akkorde und Umkehrungen sind verfügbar.
+
+Die Akkordsymbole verwenden die internationale Schreibweise. **B** entspricht dem im deutschsprachigen Raum üblichen **H**, **B♭** dem deutschen **B**.
 
 **C · Cm · C5 · Cdim · Caug · Csus2 · Csus4 · C6 · Cm6 · C6/9 · C7 · Cmaj7 · Cm7 · Cm(maj7) · Cm7♭5 · Cdim7 · Cadd9 · Cadd11 · Cadd13 · C9 · Cm9 · Cmaj9 · C11 · Cm11 · Cmaj11 · C13 · Cm13 · Cmaj13 · C7♭9 · C7♯9 · C7♯11 · C7alt · C/E**
 
@@ -25,7 +27,7 @@ Dur und Moll; Quintakkorde, verminderte und übermässige Akkorde; Vorhaltsakkor
 - Cm9: C–E♭–G–B♭–D
 - C13: C–E–G–B♭–D–F–A
 
-**65 × 12 = 780** · **65 × 17 = 1,105**
+Über die zwölf chromatischen Grundtöne ergeben sich **780 Kombinationen**. Zählt man enharmonische Schreibweisen wie C♯ und D♭ getrennt, sind es **1.105**.
 
 [Klavierakkorde und Improvisation lernen]({{< relref "courses/piano-improvisation" >}})
 

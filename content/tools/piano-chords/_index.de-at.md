@@ -1,6 +1,6 @@
 ---
-title: "Klavierakkord-Tabelle"
-description: "Klavierakkord-Tabelle – 65 × 12 = 780. Dur, Moll, Septakkorde, Vorhalte, Zusatztöne, Nonen, Undezimen, Tredezimen und alterierte Akkorde."
+title: "Klavierakkord-Tabelle | Töne und Intervalle nach Grundton"
+description: "Schlage Klavierakkorde von C bis H nach. Die Tabellen zeigen 65 Akkordtypen je Grundton mit Tönen und Intervallen. Höre jeden Akkord am virtuellen Klavier."
 showTableOfContents: false
 showReadingTime: false
 ---

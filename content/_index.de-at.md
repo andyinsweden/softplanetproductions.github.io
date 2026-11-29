@@ -1,6 +1,6 @@
 ---
-title: "Softplanet Productions | Klavierkurse und Noten für Österreich"
-description: "Online-Kurse zur Klavierimprovisation, Klaviernoten und kostenlose Übungen für Pianistinnen und Pianisten in Österreich. Beratung zu Sibelius-Lizenzen für britische Schulen."
+title: "Klavierkurse und Klaviernoten für Österreich | Softplanet"
+description: "Klavierimprovisation online lernen, kostenlos mit dem Akkordfinder üben und Noten für Klavier solo entdecken. Deutschsprachige Übungen für Österreich."
 images:
 - /home-hero.webp
 keywords:

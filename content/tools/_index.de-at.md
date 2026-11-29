@@ -17,6 +17,8 @@ Tippe Töne auf der Klaviatur an, um einen Akkord zu bestimmen, oder gib ein Akk
 
 **[Kostenlosen Akkordfinder öffnen](/de-at/tools/chord-finder/)**
 
+**[Klavierakkord-Tabellen nach Grundton ansehen]({{< relref "tools/piano-chords" >}})**
+
 Mit dem [Klavierimprovisationskurs von John Montgomery](/de-at/courses/piano-improvisation/) kannst du mit animierten Noten, Videovorführungen und Studio-Begleittracks weiterüben.
 
 *Weitere interaktive Musiktools sind in Arbeit.*
