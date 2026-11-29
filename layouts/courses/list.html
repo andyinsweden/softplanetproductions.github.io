@@ -91,6 +91,24 @@
             </div>
 
 
+            <section class="piano-selling-section" aria-labelledby="piano-preview-gallery-title">
+              {{ if eq .Language.Lang "en" }}
+                <h2 id="piano-preview-gallery-title">Experience the Piano Improvisation Course</h2>
+                <p>Watch three real lessons from John Montgomery’s online piano course. See the teaching approach before you enrol.</p>
+              {{ else }}
+                <h2 id="piano-preview-gallery-title">{{ i18n "softplanet.watch_the_free_course_preview_on_udemy" }}</h2>
+              {{ end }}
+              <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1rem;">
+                {{ range $index, $id := slice "skZvrg0BqJI" "XEaGDnQYpZM" "dblUHKjL1rc" }}
+                  <div>
+                    <iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="John Montgomery – Piano improvisation preview {{ add $index 1 }}" loading="lazy" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:0.5rem;display:block;" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                  </div>
+                {{ end }}
+              </div>
+              <div style="margin-top:1.5rem;text-align:center;">
+                <a class="piano-btn piano-btn--primary" href="{{ $couponURL }}" target="_blank" rel="noopener" style="background:#fbbf24;color:#211500;">{{ i18n "softplanet.get_10_off_this_course_on_udemy" }}</a>
+              </div>
+            </section>
             {{ with .Params.audience }}
               <section class="piano-selling-section" aria-labelledby="audience-title">
                 <p class="piano-section-kicker">{{ i18n "softplanet.learn_at_your_own_pace" }}</p>
@@ -248,9 +266,8 @@
               </div>
               <p>{{ i18n "softplanet.that_is_the_starting_point_of_piano" }}</p>
             </section>
-            <section class="piano-selling-section" aria-labelledby="piano-free-lesson-title">
-              <p class="piano-section-kicker">{{ i18n "softplanet.free_lessons_to_try_before_you_enrol" }}</p>
-              <h2 id="piano-free-lesson-title">{{ i18n "softplanet.practise_piano_improvisation_with_these_beginner_guides" }}</h2>
+            <details class="piano-selling-section piano-faq" aria-labelledby="piano-free-lesson-title">
+              <summary id="piano-free-lesson-title">{{ if eq .Language.Lang "en" }}Explore additional piano improvisation resources{{ else }}{{ i18n "softplanet.practise_piano_improvisation_with_these_beginner_guides" }}{{ end }}</summary>
               <p>{{ i18n "softplanet.start_with_a_short_lesson_that_answers" }}</p>
               <ul class="piano-extras">
                 {{ if .Params.practiceLinks }}
@@ -269,6 +286,10 @@
                 <li><a href="{{ "tools/daily-piano-improvisation/" | relLangURL }}">{{ i18n "softplanet.free_daily_piano_improvisation_challenge" }}</a> {{ i18n "softplanet.practise_with_a_browser_based_chord_loop" }}</li>
                 {{ end }}
               </ul>
+            </details>
+            <section class="piano-inline-cta" aria-label="{{ i18n "softplanet.join_the_piano_improvisation_course" }}">
+              <div><h3>{{ i18n "softplanet.ready_to_make_music_of_your_own" }}</h3><p>{{ i18n "softplanet.find_your_own_way_around_the_keyboard" }}</p></div>
+              <a class="piano-btn piano-btn--primary" href="{{ $couponURL }}" target="_blank" rel="noopener" style="background:#fbbf24;color:#211500;">{{ i18n "softplanet.get_10_off_this_course_on_udemy" }}</a>
             </section>
           </div>
         </div>
