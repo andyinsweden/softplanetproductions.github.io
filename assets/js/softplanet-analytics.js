@@ -1,7 +1,7 @@
 (function () {
   "use strict";
   const key = "softplanet_analytics_consent_v1";
-  const id = "GTM-KGGRQXSF";
+  const id = "GTM-TBPSGRW9";
   let choice = null;
   try { choice = localStorage.getItem(key); } catch (_) {}
   let loaded = false;
