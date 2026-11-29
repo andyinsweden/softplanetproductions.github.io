@@ -1,4 +1,4 @@
-locale = "el"
+locale = "el-GR"
 label = "Ελληνικά"
 direction = "ltr"
 weight = 21
@@ -7,7 +7,7 @@ title = "Softplanet Productions"
 copyright = "&copy; 2026 Softplanet Productions"
 
 [params]
-  dateFormat = "2 January 2006"
+  dateFormat = ":date_long"
   mainSections = ["courses", "services", "tutorials", "piano-scores"]
   description = "Μαθήματα αυτοσχεδιασμού στο πιάνο, παρτιτούρες, δωρεάν μουσικά εργαλεία και υποστήριξη για άδειες Sibelius."
 
