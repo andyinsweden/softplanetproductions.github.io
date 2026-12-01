@@ -1,0 +1,22 @@
+{{- $style := resources.Get "css/scale-finder.css" | minify | fingerprint -}}
+{{- $script := resources.Get "js/scale-finder.js" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+<div id="sp-scale-finder" aria-label="Interactive piano scale finder">
+  <h2 data-name>C Major</h2>
+  <div class="sp-scale-controls">
+    <label>Root note<select data-root></select></label>
+    <label>Scale<select data-scale></select></label>
+    <label>Octaves<select data-octave><option value="1">One octave</option><option value="2">Two octaves</option></select></label>
+    <label>Playback<select data-direction><option value="up">Ascending</option><option value="down">Descending</option><option value="both">Up and down</option></select></label>
+  </div>
+  <p><strong>Notes:</strong> <span data-notes></span></p>
+  <p><strong>Interval pattern:</strong> <span data-steps></span> (W = whole step, H = half step)</p>
+  <div class="sp-scale-scroll"><div class="sp-scale-keyboard" data-keyboard role="group" aria-label="Playable piano keyboard"></div></div>
+  <label>Tempo: <span data-bpm>100</span> BPM<input data-tempo type="range" min="40" max="200" value="100" step="5"></label>
+  <div class="sp-scale-actions"><button data-play type="button">Play scale</button><button data-stop type="button">Stop</button></div>
+  <p data-status role="status" aria-live="polite"></p>
+  <strong>Related diatonic triads</strong><div class="sp-scale-chords" data-chords></div>
+  <p><small>Gold keys are scale notes; darker orange marks the tonic. Tap any key to hear it. Piano audio: <a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano V3</a>, Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Samples pitch-shifted; synthesized fallback.</small></p>
+  <noscript>Enable JavaScript to use the scale finder.</noscript>
+</div>
+<script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" crossorigin="anonymous" defer></script>
