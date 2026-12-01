@@ -134,21 +134,41 @@
   direction: ltr;
 }
 
-/* Studio backdrop: reuse the homepage artwork only behind the chord finder.
-   Keep the interactive controls and piano keys opaque for legibility. */
-#sp-chord-finder {
-  --panel: #182336;
-  --line: #8190a8;
-  --ink: #f4f6fb;
-  --accent: #284eb2;
-  --active: #a6c6ff;
-  background: linear-gradient(90deg, rgba(2,5,8,.82), rgba(2,5,8,.58)),
-    url('/home-hero.webp') center center / cover no-repeat;
+/* Page-level studio background, independent of the interactive widget.
+   The shortcode loads this stylesheet on every translated chord finder page. */
+body:has(#sp-chord-finder) {
+  background: #080b10 !important;
 }
-#sp-chord-finder .sp-chord__result {
-  background: rgba(15,24,39,.84);
+body:has(#sp-chord-finder) main {
+  position: relative;
+  isolation: isolate;
 }
-#sp-chord-finder .sp-chord__sample-credit,
-#sp-chord-finder .sp-chord__sample-credit a {
-  color: #e2e8f4;
+body:has(#sp-chord-finder) main::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  inset-block-start: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  height: min(1050px, max(720px, 70vw));
+  background: linear-gradient(180deg, rgba(2,5,8,.66) 0%, rgba(2,5,8,.78) 65%, #080b10 100%),
+    url('/home-hero.webp') center top / cover no-repeat;
+}
+body:has(#sp-chord-finder) main > article {
+  color: #f3efe8;
+}
+body:has(#sp-chord-finder) main > article > header h1 {
+  color: #f3efe8 !important;
+}
+body:has(#sp-chord-finder) main .prose {
+  --tw-prose-body: #e8e5e0;
+  --tw-prose-headings: #f3efe8;
+  --tw-prose-bold: #f3efe8;
+  --tw-prose-links: #e4b35a;
+  --tw-prose-invert-body: #e8e5e0;
+  --tw-prose-invert-headings: #f3efe8;
+  --tw-prose-invert-bold: #f3efe8;
+  --tw-prose-invert-links: #e4b35a;
 }
