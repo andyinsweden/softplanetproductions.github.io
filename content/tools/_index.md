@@ -21,6 +21,12 @@ Play a chord on the interactive keyboard to identify it, or enter a chord name t
 
 **[Open the free piano chord finder](/tools/chord-finder/)**
 
+### [Piano Scale Finder](/tools/scale-finder/)
+
+Explore 18 scale types, hear their notes and practise at your own tempo with an interactive keyboard.
+
+**[Open the free piano scale finder](/tools/scale-finder/)**
+
 Want to go deeper? Explore [John Montgomery's structured piano improvisation course](/courses/piano-improvisation/) for overhead demonstrations, animated scores and studio-recorded backing tracks.
 
 *More interactive music tools are in development. This page will be updated as they are released.*
