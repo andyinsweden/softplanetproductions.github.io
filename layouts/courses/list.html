@@ -7,7 +7,7 @@
     {"@context":"https://schema.org","@type":"Course","@id":"https://softplanetproductions.com/courses/piano-improvisation/#course","name":"Piano Improvisation Course: Learn to Play by Ear","alternateName":"Modern Piano Improvisation 2026","description":"Self-paced online piano improvisation course with John Montgomery. Learn to play piano by ear, improvise melodies, master chords, rhythm and blues, and practise with studio-recorded backing tracks.","url":"https://softplanetproductions.com/courses/piano-improvisation/","image":"https://softplanetproductions.com/piano-improvisation-udemy.webp","inLanguage":"en","educationalLevel":"Beginner and intermediate","provider":{"@type":"Organization","name":"Softplanet Productions","url":"https://softplanetproductions.com/"},"instructor":{"@type":"Person","name":"John Montgomery"},"hasCourseInstance":{"@type":"CourseInstance","courseMode":"online","courseWorkload":"PT4H46M"},"teaches":["Piano improvisation","Playing piano by ear","Piano chords and chord progressions","Piano scales and musical phrasing","Rhythm and piano melodies","Two-hand independence"],"sameAs":"https://www.udemy.com/course/modern-piano-improvisation-2026/"}
     </script>
   {{ end }}
-  <div class="courses-page{{ if $isEditorialCourse }} piano-landing{{ end }}">
+  <div class="courses-page{{ if $isEditorialCourse }} piano-landing{{ else if eq .Path "/courses/midi-home-studio" }} midi-landing{{ end }}">
     <section class="courses-hero" style="--courses-hero-image: url('{{ .Params.heroImage | default "/courses-hero.webp" }}');" aria-labelledby="courses-hero-title">
       <div class="courses-hero__content">
         <p class="courses-hero__eyebrow">{{ .Params.heroEyebrow }}</p>
