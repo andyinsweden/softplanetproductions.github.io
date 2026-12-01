@@ -137,7 +137,7 @@
 /* Page-level studio background, independent of the interactive widget.
    The shortcode loads this stylesheet on every translated chord finder page. */
 body:has(#sp-chord-finder) {
-  background: #080b10 !important;
+  background: #000 !important;
 }
 body:has(#sp-chord-finder) main {
   position: relative;
@@ -172,4 +172,13 @@ body:has(#sp-chord-finder) main .prose {
   --tw-prose-invert-headings: #f3efe8;
   --tw-prose-invert-bold: #f3efe8;
   --tw-prose-invert-links: #e4b35a;
+}
+
+/* Match the site's black navigation on chord finder pages. */
+body:has(#sp-chord-finder) .softplanet-header,
+body:has(#sp-chord-finder) .softplanet-header nav,
+body:has(#sp-chord-finder) .softplanet-submenu,
+body:has(#sp-chord-finder) #menu-wrapper,
+body:has(#sp-chord-finder) #mobile-menu {
+  background-color: #000 !important;
 }
