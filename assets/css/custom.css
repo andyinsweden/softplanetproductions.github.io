@@ -1685,21 +1685,7 @@ a.softplanet-nav-link {
   text-transform: uppercase;
 }
 
-/* MIDI hero: reduce the empty space below the copy without moving the title. */
-.midi-landing .courses-hero {
-  min-height: 0;
-  align-items: flex-start;
-  padding-block-end: 2rem;
-  background-size: cover;
-}
-@media (min-width: 1025px) {
-  .midi-landing .courses-hero {
-    min-height: max(360px, 30cqw);
-    padding-block-end: 2rem;
-  }
-}
-
-/* MIDI preview: the same typography as the piano course, with no sales elements.
+/* MIDI preview: the same hero geometry as the piano course, with no sales elements.
    Editorial body uses the piano course's light palette and serif headings. */
 .midi-landing .courses-content {
   box-sizing: border-box;
