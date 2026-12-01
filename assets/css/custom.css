@@ -1211,14 +1211,17 @@ main > article > footer.max-w-prose {
 
 /* Oversized ultra-light page titles for standard content and music tools. */
 main > article > header h1,
-main > article > header.max-w-prose h1 {
-  max-width: 24ch;
+main > article > header.max-w-prose h1,
+main > article > h1,
+main > header h1 {
+  max-width: 100%;
   font-family: "Roboto", "Segoe UI", Arial, sans-serif !important;
-  font-size: clamp(3.5rem, 6.5vw, 6.5rem) !important;
+  font-size: clamp(4rem, 8vw, 8rem) !important;
   font-weight: 100 !important;
   font-synthesis: none;
-  letter-spacing: -0.045em;
-  line-height: 1.02;
+  letter-spacing: -0.055em;
+  line-height: 1.04;
+  overflow-wrap: anywhere;
   text-wrap: balance;
 }
 
@@ -1269,8 +1272,10 @@ main iframe[src*="youtube-nocookie.com/embed"] {
   }
 
   main > article > header h1,
-  main > article > header.max-w-prose h1 {
-    font-size: clamp(3rem, 10.5vw, 4rem) !important;
+  main > article > header.max-w-prose h1,
+  main > article > h1,
+  main > header h1 {
+    font-size: clamp(3.25rem, 11.5vw, 4.75rem) !important;
     line-height: 1.06;
   }
 
