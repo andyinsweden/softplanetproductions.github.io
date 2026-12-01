@@ -133,3 +133,22 @@
 .sp-chord__settings [aria-label]:has([data-octave]) {
   direction: ltr;
 }
+
+/* Studio backdrop: reuse the homepage artwork only behind the chord finder.
+   Keep the interactive controls and piano keys opaque for legibility. */
+#sp-chord-finder {
+  --panel: #182336;
+  --line: #8190a8;
+  --ink: #f4f6fb;
+  --accent: #284eb2;
+  --active: #a6c6ff;
+  background: linear-gradient(90deg, rgba(2,5,8,.82), rgba(2,5,8,.58)),
+    url('/home-hero.webp') center center / cover no-repeat;
+}
+#sp-chord-finder .sp-chord__result {
+  background: rgba(15,24,39,.84);
+}
+#sp-chord-finder .sp-chord__sample-credit,
+#sp-chord-finder .sp-chord__sample-credit a {
+  color: #e2e8f4;
+}
