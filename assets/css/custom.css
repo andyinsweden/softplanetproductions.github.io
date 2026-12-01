@@ -680,7 +680,7 @@ header nav > ul a:focus-visible {
 
 .softplanet-hero {
   width: 100%;
-  min-height: 820px;
+  min-height: 560px;
   display: flex;
   align-items: center;
   padding: 2rem clamp(1rem, 4vw, 4rem) 1rem;
@@ -1068,10 +1068,15 @@ header nav > ul a:focus-visible {
   }
 
   .softplanet-hero {
-    min-height: max(820px, 66.7cqw);
+    min-height: max(560px, 43.75cqw);
     align-items: flex-start;
-    padding-top: clamp(5rem, 9.375cqw, 9.5rem);
-    background-size: auto, 100% 100%;
+    padding-block-start: clamp(1.5rem, 3.125cqw, 3.25rem);
+    padding-block-end: 4rem;
+    background-size: cover;
+  }
+
+  .softplanet-hero .hero-copy {
+    padding-top: 0;
   }
 
   .feature-row {
@@ -1664,4 +1669,10 @@ a.softplanet-nav-link {
     padding-block-end: 4rem;
     background-size: cover;
   }
+}
+
+/* Homepage eyebrow matches the piano course hero. */
+.softplanet-hero .courses-hero__eyebrow {
+  color: #e4b35a !important;
+  text-transform: uppercase;
 }
