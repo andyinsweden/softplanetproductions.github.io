@@ -1216,11 +1216,13 @@ main > article > h1,
 main > header h1 {
   max-width: 100%;
   font-family: "Roboto", "Segoe UI", Arial, sans-serif !important;
-  font-size: clamp(4rem, 8vw, 8rem) !important;
+  font-size: clamp(3.75rem, 7vw, 7rem) !important;
   font-weight: 100 !important;
   font-synthesis: none;
   letter-spacing: -0.055em;
-  line-height: 1.04;
+  line-height: 1.16 !important;
+  margin-block: 0.3em 0.35em !important;
+  white-space: normal !important;
   overflow-wrap: anywhere;
   text-wrap: balance;
 }
@@ -1276,7 +1278,7 @@ main iframe[src*="youtube-nocookie.com/embed"] {
   main > article > h1,
   main > header h1 {
     font-size: clamp(3.25rem, 11.5vw, 4.75rem) !important;
-    line-height: 1.06;
+    line-height: 1.16 !important;
   }
 
   main iframe[src*="docs.google.com/forms"] {
