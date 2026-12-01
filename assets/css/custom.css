@@ -1069,6 +1069,8 @@ header nav > ul a:focus-visible {
 
   .softplanet-hero {
     min-height: max(820px, 66.7cqw);
+    align-items: flex-start;
+    padding-top: clamp(5rem, 9.375cqw, 9.5rem);
     background-size: auto, 100% 100%;
   }
 
