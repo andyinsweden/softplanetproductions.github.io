@@ -153,8 +153,9 @@ body:has(#sp-chord-finder) main::before {
   transform: translateX(-50%);
   width: 100vw;
   height: min(1050px, max(720px, 70vw));
-  background: linear-gradient(180deg, rgba(2,5,8,.66) 0%, rgba(2,5,8,.78) 65%, #080b10 100%),
+  background: linear-gradient(180deg, rgba(2,5,10,.52) 0%, rgba(3,8,16,.68) 28%, rgba(4,10,20,.84) 62%, rgba(6,10,16,.96) 100%),
     url('/home-hero.webp') center top / cover no-repeat;
+  filter: saturate(1.22) contrast(1.08) brightness(0.68);
 }
 body:has(#sp-chord-finder) main > article {
   color: #f3efe8;
