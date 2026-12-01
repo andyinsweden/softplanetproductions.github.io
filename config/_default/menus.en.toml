@@ -79,6 +79,12 @@
   weight = 47
 
 [[main]]
+  name = "Piano Scale Finder"
+  pageRef = "tools/scale-finder"
+  parent = "tools"
+  weight = 48
+
+[[main]]
   name = "Tutorials"
   pageRef = "tutorials"
   identifier = "tutorials"
