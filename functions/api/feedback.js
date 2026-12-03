@@ -37,6 +37,7 @@ export async function onRequestPost({request,env}){
     const stored=await env.FEEDBACK_DB.prepare("INSERT INTO feedback (id, created_at, name, email, subject, message) SELECT ?, ?, ?, ?, ?, ? WHERE (SELECT COUNT(*) FROM feedback WHERE created_at >= ? AND lower(email)=lower(?)) < 3 AND (SELECT COUNT(*) FROM feedback WHERE created_at >= ?) < 100").bind(id,now.toISOString(),name,email,subject,message,hourAgo,email,dayStart).run();
     if(!stored.success)throw new Error("Storage unavailable");
     if(stored.meta.changes!==1)return reply(429);
+    let status="unconfirmed", http=null, code=null, messageId=null;
     // Store first: notification failure must never lose a valid enquiry.
     try {
       if(!env.FEEDBACK_EMAIL_TOKEN||!env.CLOUDFLARE_ACCOUNT_ID||!env.FEEDBACK_EMAIL_FROM)throw new Error("Email configuration missing");
@@ -47,12 +48,24 @@ export async function onRequestPost({request,env}){
         body:JSON.stringify({to:recipient,from:env.FEEDBACK_EMAIL_FROM,reply_to:email,subject:"Softplanet website feedback: "+subject+" ["+id+"]",text:["Reference: "+id,"Name: "+name,"Email: "+email,"Subject: "+subject,"",message].join("\n")}),
         signal:AbortSignal.timeout(8000)
       });
-      const result=await notification.json();
-      if(!notification.ok||result.result?.permanent_bounces?.includes(recipient)||result.result?.suppressed_recipients?.includes(recipient)||!result.success||![...(result.result?.delivered||[]),...(result.result?.queued||[])].includes(recipient)){console.error("Email API status",notification.status,Number(result.errors?.[0]?.code)||0,id); throw new Error("Notification not accepted");}
-    }catch{
-      // Do not log personal information or credentials.
-      console.error("Feedback notification not confirmed",id);
+      http=notification.status;
+      const payload=await notification.json();
+      code=Number(payload.errors?.[0]?.code)||null;
+      const result=payload.result;
+      messageId=result?.message_id||null;
+      if(!notification.ok||!payload.success) status="rejected";
+      else if(result?.permanent_bounces?.includes(recipient)) status="bounced";
+      else if(result?.suppressed_recipients?.includes(recipient)) status="suppressed";
+      else if(result?.delivered?.includes(recipient)) status="delivered";
+      else if(result?.queued?.includes(recipient)) status="queued";
+    }catch(error){
+      if(error.name==="TimeoutError") status="timeout";
     }
+    if(!["queued","delivered"].includes(status)) console.error("Feedback email",id,status,http,code);
+    try {
+      await env.FEEDBACK_DB.prepare("INSERT INTO feedback_notifications (id,status,http_status,error_code,message_id) VALUES (?,?,?,?,?)")
+        .bind(id,status,http,code,messageId).run();
+    }catch{console.error("Notification tracking unavailable",id);}
     return reply(201,id);
   }catch{return reply(503);}
 }
