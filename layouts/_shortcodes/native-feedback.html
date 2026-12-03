@@ -1,4 +1,4 @@
-{{ $key := getenv "HUGO_TURNSTILE_SITE_KEY" }}
+{{ $key := getenv "HUGO_TURNSTILE_SITE_KEY" | default "0x4AAAAAAGedI6jFwE7_0VDN" }}
 {{ if $key }}
 <style>
 .sp-contact{max-width:42rem;margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid #6666;border-radius:1rem}
