@@ -7,4 +7,4 @@ Use the contact form for questions about [piano courses](/courses/), [sheet musi
 
 You can also [open the contact form directly](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) or email [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?embedded=true" title="Contact Softplanet Productions enquiry form" width="640" height="823" loading="lazy" style="display:block;max-width:100%;border:0">Loading…</iframe>
+{{< native-feedback >}}
