@@ -5,6 +5,4 @@ description: "Contact Softplanet Productions about Sibelius site licences, piano
 
 Use the contact form for questions about [piano courses](/courses/), [sheet music](/piano-scores/) or musical theatre performance rights. For a school licence or installation, use the [Sibelius site licence quote form](/services/sibelius-site-licenses/#sibelius-enquiry).
 
-You can also [open the contact form directly](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) or email [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
-
 {{< native-feedback >}}

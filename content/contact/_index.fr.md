@@ -6,6 +6,4 @@ description: Contactez Softplanet Productions au sujet des licences de site Sibe
 
 Utilisez le formulaire de contact pour des questions sur [Cours de piano](/fr/courses/), [partitions musicales](/fr/piano-scores/) ou les droits de représentation de théâtre musical. Pour une licence ou une installation scolaire, utilisez le [Formulaire de soumission de licence d'exploitation de Sibelius](/fr/services/sibelius-site-licenses/#sibelius-enquiry).
 
-Vous pouvez également envoyer un courriel à [ouvrir directement le formulaire de contact](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) ou [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
-
 {{< native-feedback >}}

@@ -6,6 +6,4 @@ description: Entre em contato com Softplanet Productions sobre as licenças do s
 
 Use o formulário de contato para perguntas sobre [Cursos de piano](/pt-br/courses/), [partituras](/pt-br/piano-scores/) ou direitos de performance de teatro musical. Para uma licença escolar ou instalação, use o [Formulário de cotação do sítio Sibelius](/pt-br/services/sibelius-site-licenses/#sibelius-enquiry).
 
-Você também pode [abrir o formulário de contacto directamente](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) ou e-mail [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
-
 {{< native-feedback >}}

@@ -1,5 +1,7 @@
 {{ $key := getenv "HUGO_TURNSTILE_SITE_KEY" | default "0x4AAAAAAGedI6jFwE7_0VDN" }}
-{{ if $key }}
+{{ $lang := site.Language.Lang }}
+{{ $text := index (transform.Unmarshal (readFile "data/contactform.json")) $lang }}
+{{ if not $text }}{{ errorf "Missing feedback translations for %s" $lang }}{{ end }}
 <style>
 .sp-contact{max-width:42rem;margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid #6666;border-radius:1rem}
 .sp-contact label{display:block;font-weight:600;margin:1.1rem 0 .35rem}
@@ -8,36 +10,33 @@
 .sp-contact textarea{min-height:9rem;resize:vertical}
 .sp-contact button{border:0;border-radius:.5rem;background:#d97706;color:#111;font-weight:700;padding:.8rem 1.4rem;cursor:pointer;margin-top:1rem}
 .sp-contact :focus-visible{outline:2px solid #e8a34e;outline-offset:3px}
-.sp-contact .sp-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.sp-contact .sp-trap{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .sp-contact small{display:block;margin-top:1rem;opacity:.85}
 .sp-contact .cf-turnstile{margin-top:1rem}
 </style>
-<form class="sp-contact" action="/api/feedback" method="post">
-  <h2>Get in touch</h2>
-  <p>Have a question or suggestion? We'd love to hear from you.</p>
-  <label for="feedback-name">Your name</label>
+<form class="sp-contact" action="/api/feedback" method="post" data-success="{{ $text.success }}" data-error="{{ $text.error }}" data-limited="{{ $text.limited }}">
+  <label for="feedback-name">{{ $text.name }}</label>
   <input id="feedback-name" name="name" autocomplete="name" maxlength="100" required>
-  <label for="feedback-email">Email address</label>
-  <input id="feedback-email" name="email" type="email" autocomplete="email" maxlength="254" required>
-  <label for="feedback-subject">Subject</label>
+  <label for="feedback-email">{{ $text.email }}</label>
+  <input id="feedback-email" name="email" type="email" dir="ltr" autocomplete="email" maxlength="254" required>
+  <label for="feedback-subject">{{ $text.subject }}</label>
   <select id="feedback-subject" name="subject" required>
-    <option value="">Choose a subject</option>
-    <option value="piano">Piano courses</option>
-    <option value="scores">Sheet music</option>
-    <option value="theatre">Musical theatre</option>
+    <option value="">—</option>
+    <option value="piano">{{ $text.piano }}</option>
+    <option value="scores">{{ $text.scores }}</option>
+    <option value="theatre">{{ $text.theatre }}</option>
     <option value="sibelius">Sibelius</option>
-    <option value="feedback">Website feedback</option>
-    <option value="other">Other enquiry</option>
+    <option value="feedback">{{ $text.feedback }}</option>
+    <option value="other">{{ $text.other }}</option>
   </select>
-  <label for="feedback-message">Message</label>
+  <label for="feedback-message">{{ $text.message }}</label>
   <textarea id="feedback-message" name="message" minlength="5" maxlength="3000" rows="6" required></textarea>
-  <div class="sp-trap" aria-hidden="true"><label for="feedback-website">Leave empty</label><input id="feedback-website" name="website" tabindex="-1" autocomplete="off"></div>
-  <div class="cf-turnstile" data-sitekey="{{ $key }}" data-action="feedback" data-theme="auto" data-size="flexible" data-appearance="interaction-only"></div>
-  <button type="submit">Send message</button>
-  <small>We use your details to respond to your enquiry. Cloudflare Turnstile helps protect this form from spam.</small>
-  <noscript><p>JavaScript is required for the security check. Please email us directly instead.</p></noscript>
+  <div class="sp-trap" aria-hidden="true"><label for="feedback-website">URL</label><input id="feedback-website" name="website" tabindex="-1" autocomplete="off"></div>
+  <div class="cf-turnstile" data-sitekey="{{ $key }}" data-action="feedback" data-theme="auto" data-size="compact" data-appearance="interaction-only"></div>
+  <button type="submit" disabled>{{ $text.send }}</button>
+  <small>{{ $text.privacy }}</small>
+  <p role="status" aria-live="polite"></p>
+  <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?hl={{ $lang }}">{{ $text.fallback }}</a> · <a dir="ltr" style="overflow-wrap:anywhere" href="mailto:info@softplanetproductions.co.uk">info@softplanetproductions.co.uk</a></p>
 </form>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
-{{ else }}
-<p>The new contact form is not yet configured. Please <a href="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform">open the existing contact form</a> or email <a href="mailto:info@softplanetproductions.co.uk">info@softplanetproductions.co.uk</a>.</p>
-{{ end }}
+<script src="/contact-feedback.js" defer></script>
