@@ -30,6 +30,22 @@ export async function onRequestPost({request,env}){
     if(!v.success||v.hostname!==new URL(request.url).hostname||v.action!=="feedback")return reply(403,"Security check unsuccessful","Please return to the form and try again.");
     const id=crypto.randomUUID();
     await env.FEEDBACK_DB.prepare("INSERT INTO feedback (id, created_at, name, email, subject, message) VALUES (?, ?, ?, ?, ?, ?)").bind(id,new Date().toISOString(),name,email,subject,message).run();
+    // Store first: notification failure must never lose a valid enquiry.
+    try {
+      if(!env.FEEDBACK_EMAIL_TOKEN||!env.CLOUDFLARE_ACCOUNT_ID||!env.FEEDBACK_EMAIL_FROM)throw new Error("Email configuration missing");
+      const recipient="info@montgomerygroup.se";
+      const notification=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(env.CLOUDFLARE_ACCOUNT_ID)+"/email/sending/send",{
+        method:"POST",
+        headers:{"Authorization":"Bearer "+env.FEEDBACK_EMAIL_TOKEN,"Content-Type":"application/json"},
+        body:JSON.stringify({to:[recipient],from:env.FEEDBACK_EMAIL_FROM,reply_to:email,subject:"Softplanet website feedback: "+subject,text:["Reference: "+id,"Name: "+name,"Email: "+email,"Subject: "+subject,"",message].join("\n")}),
+        signal:AbortSignal.timeout(8000)
+      });
+      const result=await notification.json();
+      if(!notification.ok||!result.success||![...(result.result?.delivered||[]),...(result.result?.queued||[])].includes(recipient))throw new Error("Notification not accepted");
+    }catch{
+      // Do not log personal information or credentials.
+      console.error("Feedback notification not confirmed",id);
+    }
     return reply(201,"Thank you for your message","Your message has been received.",id);
   }catch{return reply(503,"Form temporarily unavailable","Your submission could not be confirmed. Please try again or email us directly.");}
 }
