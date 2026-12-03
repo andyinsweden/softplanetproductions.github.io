@@ -7,3 +7,4 @@ CREATE TABLE IF NOT EXISTS feedback (
  message TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS feedback_created_at ON feedback(created_at);
+CREATE TABLE IF NOT EXISTS feedback_notifications (id TEXT PRIMARY KEY, status TEXT NOT NULL, http_status INTEGER, error_code INTEGER, message_id TEXT);
