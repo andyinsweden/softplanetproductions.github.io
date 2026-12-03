@@ -1,22 +1,24 @@
+{{- $ui := .Page.Params.scaleui | default (slice "Piano Scale Finder" "Interactive piano scale finder" "Root note" "Scale" "Octaves" "One octave" "Two octaves" "Playback" "Ascending" "Descending" "Up and down" "Notes" "Interval pattern" "W = whole step, H = half step" "Playable piano keyboard" "Tempo" "Play scale" "Stop" "Related diatonic triads" "Gold keys are scale notes; darker orange marks the tonic. Tap any key to hear it." "Piano audio" "Samples pitch-shifted; synthesized fallback." "Enable JavaScript to use the scale finder." "Loading acoustic grand piano samples…" "Piano samples unavailable; using synthesized audio instead." "Audio unavailable in this browser." "Triad suggestions are shown for seven-note scales." "Playing scale" "Playing scale (synthesized fallback)" "Finished" "semitones" "Major (Ionian)" "Natural minor (Aeolian)" "Harmonic minor" "Melodic minor (ascending / jazz)" "Major pentatonic" "Minor pentatonic" "Blues" "Dorian" "Phrygian" "Lydian" "Mixolydian" "Locrian" "Whole tone" "Chromatic" "Diminished (whole–half)" "Diminished (half–whole)" "Phrygian dominant" "Hungarian minor") -}}
 {{- $style := resources.Get "css/scale-finder.css" | minify | fingerprint -}}
 {{- $script := resources.Get "js/scale-finder.js" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}">
-<div id="sp-scale-finder" aria-label="Interactive piano scale finder">
-  <h2 data-name>C Major</h2>
+<div id="sp-scale-finder" aria-label="{{ index $ui 1 }}">
+  <h2 data-name>C {{ index $ui 31 }}</h2>
   <div class="sp-scale-controls">
-    <label>Root note<select data-root></select></label>
-    <label>Scale<select data-scale></select></label>
-    <label>Octaves<select data-octave><option value="1">One octave</option><option value="2">Two octaves</option></select></label>
-    <label>Playback<select data-direction><option value="up">Ascending</option><option value="down">Descending</option><option value="both">Up and down</option></select></label>
+    <label>{{ index $ui 2 }}<select data-root></select></label>
+    <label>{{ index $ui 3 }}<select data-scale></select></label>
+    <label>{{ index $ui 4 }}<select data-octave><option value="1">{{ index $ui 5 }}</option><option value="2">{{ index $ui 6 }}</option></select></label>
+    <label>{{ index $ui 7 }}<select data-direction><option value="up">{{ index $ui 8 }}</option><option value="down">{{ index $ui 9 }}</option><option value="both">{{ index $ui 10 }}</option></select></label>
   </div>
-  <p><strong>Notes:</strong> <span data-notes></span></p>
-  <p><strong>Interval pattern:</strong> <span data-steps></span> (W = whole step, H = half step)</p>
-  <div class="sp-scale-scroll"><div class="sp-scale-keyboard" data-keyboard role="group" aria-label="Playable piano keyboard"></div></div>
-  <label>Tempo: <span data-bpm>100</span> BPM<input data-tempo type="range" min="40" max="200" value="100" step="5"></label>
-  <div class="sp-scale-actions"><button data-play type="button">Play scale</button><button data-stop type="button">Stop</button></div>
+  <p><strong>{{ index $ui 11 }}:</strong> <span data-notes></span></p>
+  <p><strong>{{ index $ui 12 }}:</strong> <span data-steps></span> ({{ index $ui 13 }})</p>
+  <div class="sp-scale-scroll"><div class="sp-scale-keyboard" data-keyboard role="group" aria-label="{{ index $ui 14 }}"></div></div>
+  <label>{{ index $ui 15 }}: <span data-bpm>100</span> BPM<input data-tempo type="range" min="40" max="200" value="100" step="5"></label>
+  <div class="sp-scale-actions"><button data-play type="button">{{ index $ui 16 }}</button><button data-stop type="button">{{ index $ui 17 }}</button></div>
   <p data-status role="status" aria-live="polite"></p>
-  <strong>Related diatonic triads</strong><div class="sp-scale-chords" data-chords></div>
-  <p><small>Gold keys are scale notes; darker orange marks the tonic. Tap any key to hear it. Piano audio: <a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano V3</a>, Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Samples pitch-shifted; synthesized fallback.</small></p>
-  <noscript>Enable JavaScript to use the scale finder.</noscript>
+  <strong>{{ index $ui 18 }}</strong><div class="sp-scale-chords" data-chords></div>
+  <p><small>{{ index $ui 19 }} {{ index $ui 20 }}: <a href="https://github.com/sfzinstruments/SalamanderGrandPiano">Salamander Grand Piano V3</a>, Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. {{ index $ui 21 }}</small></p>
+  <noscript>{{ index $ui 22 }}</noscript>
 </div>
+<script type="application/json" id="sp-scale-messages">{{ $ui | jsonify | safeJS }}</script>
 <script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" crossorigin="anonymous" defer></script>
