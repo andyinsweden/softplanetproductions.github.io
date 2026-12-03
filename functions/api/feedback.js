@@ -43,12 +43,13 @@ export async function onRequestPost({request,env}){
       if(!env.FEEDBACK_EMAIL_TOKEN||!env.CLOUDFLARE_ACCOUNT_ID||!env.FEEDBACK_EMAIL_FROM)throw new Error("Email configuration missing");
       const recipient="info@montgomerygroup.se";
       const notification=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(env.CLOUDFLARE_ACCOUNT_ID)+"/email/sending/send",{
-        method:"POST", redirect:"error",
-        headers:{"Authorization":"Bearer "+env.FEEDBACK_EMAIL_TOKEN,"Content-Type":"application/json"},
+        method:"POST", redirect:"manual",
+        headers:{"Authorization":"Bearer "+env.FEEDBACK_EMAIL_TOKEN.trim(),"Content-Type":"application/json"},
         body:JSON.stringify({to:recipient,from:env.FEEDBACK_EMAIL_FROM,reply_to:email,subject:"Softplanet website feedback: "+subject+" ["+id+"]",text:["Reference: "+id,"Name: "+name,"Email: "+email,"Subject: "+subject,"",message].join("\n")}),
         signal:AbortSignal.timeout(8000)
       });
       http=notification.status;
+      if(http>=300 && http<400) { status="redirect-blocked"; throw new Error(); }
       const payload=await notification.json();
       code=Number(payload.errors?.[0]?.code)||null;
       const result=payload.result;
