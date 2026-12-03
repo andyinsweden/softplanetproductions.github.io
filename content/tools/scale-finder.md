@@ -10,6 +10,10 @@ Learn piano scales with a free interactive keyboard. Select a root note and scal
 
 {{< scale-finder >}}
 
+<figure style="margin:2rem 0 1.5rem;">
+  <img src="/piano-scale-finder-illustration.webp" alt="Piano keyboard with flowing golden musical ribbons and the notes C, E and G" width="1400" height="788" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:0.5rem;">
+</figure>
+
 ## How to use the piano scale finder
 
 Choose a root note, then select a scale. Gold highlights its notes and darker orange marks the tonic. Play one or two octaves, adjust the tempo, or click individual piano keys to hear them.
