@@ -6,7 +6,7 @@ function reply(status,title,detail,ref=""){
 export async function onRequestPost({request,env}){
   const origin=request.headers.get("Origin");
   if(origin!==new URL(request.url).origin)return reply(403,"Request rejected","Please submit the form from our website.");
-  if(!env.FEEDBACK_DB||!env.TURNSTILE_SECRET)return reply(503,"Form temporarily unavailable","Please email us directly.");
+  if(!env.FEEDBACK_DB||!env.TURNSTILE_SECRET||!env.FEEDBACK_EMAIL_TOKEN||!env.CLOUDFLARE_ACCOUNT_ID||!env.FEEDBACK_EMAIL_FROM)return reply(503,"Form temporarily unavailable","Please email us directly.");
   if(!(request.headers.get("content-type")||"").startsWith("application/x-www-form-urlencoded"))return reply(415,"Unsupported request","Please use the website form.");
   const limit=24000;
   if(Number(request.headers.get("content-length"))>limit)return reply(413,"Message too large","Please shorten your message.");
@@ -29,7 +29,13 @@ export async function onRequestPost({request,env}){
     const v=await result.json();
     if(!v.success||v.hostname!==new URL(request.url).hostname||v.action!=="feedback")return reply(403,"Security check unsuccessful","Please return to the form and try again.");
     const id=crypto.randomUUID();
-    await env.FEEDBACK_DB.prepare("INSERT INTO feedback (id, created_at, name, email, subject, message) VALUES (?, ?, ?, ?, ?, ?)").bind(id,new Date().toISOString(),name,email,subject,message).run();
+    // Atomic admission: at most 3 messages per email per hour and 100 total per UTC day.
+    const now=new Date();
+    const hourAgo=new Date(now.getTime()-3600000).toISOString();
+    const dayStart=now.toISOString().slice(0,10)+"T00:00:00.000Z";
+    const stored=await env.FEEDBACK_DB.prepare("INSERT INTO feedback (id, created_at, name, email, subject, message) SELECT ?, ?, ?, ?, ?, ? WHERE (SELECT COUNT(*) FROM feedback WHERE created_at >= ? AND lower(email)=lower(?)) < 3 AND (SELECT COUNT(*) FROM feedback WHERE created_at >= ?) < 100").bind(id,now.toISOString(),name,email,subject,message,hourAgo,email,dayStart).run();
+    if(!stored.success)throw new Error("Storage unavailable");
+    if(stored.meta.changes!==1)return reply(429,"Too many messages","Please try again later or email us directly.");
     // Store first: notification failure must never lose a valid enquiry.
     try {
       if(!env.FEEDBACK_EMAIL_TOKEN||!env.CLOUDFLARE_ACCOUNT_ID||!env.FEEDBACK_EMAIL_FROM)throw new Error("Email configuration missing");
@@ -37,7 +43,7 @@ export async function onRequestPost({request,env}){
       const notification=await fetch("https://api.cloudflare.com/client/v4/accounts/"+encodeURIComponent(env.CLOUDFLARE_ACCOUNT_ID)+"/email/sending/send",{
         method:"POST",
         headers:{"Authorization":"Bearer "+env.FEEDBACK_EMAIL_TOKEN,"Content-Type":"application/json"},
-        body:JSON.stringify({to:[recipient],from:env.FEEDBACK_EMAIL_FROM,reply_to:email,subject:"Softplanet website feedback: "+subject,text:["Reference: "+id,"Name: "+name,"Email: "+email,"Subject: "+subject,"",message].join("\n")}),
+        body:JSON.stringify({to:recipient,from:env.FEEDBACK_EMAIL_FROM,reply_to:email,subject:"Softplanet website feedback: "+subject,text:["Reference: "+id,"Name: "+name,"Email: "+email,"Subject: "+subject,"",message].join("\n")}),
         signal:AbortSignal.timeout(8000)
       });
       const result=await notification.json();
