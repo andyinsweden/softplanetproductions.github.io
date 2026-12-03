@@ -8,4 +8,4 @@ Utilisez le formulaire de contact pour des questions sur [Cours de piano](/fr/co
 
 Vous pouvez également envoyer un courriel à [ouvrir directement le formulaire de contact](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) ou [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?embedded=true&amp;hl=fr" title="Formulaire de demande de contact Softplanet Productions" width="640" height="823" loading="lazy" style="display:block;max-width:100%;border:0">Chargement...</iframe>
+{{< native-feedback >}}

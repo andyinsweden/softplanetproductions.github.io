@@ -8,4 +8,4 @@ Użyj formularza kontaktowego na pytania dotyczące [Kursy fortepianu](/pl/cours
 
 Możesz również [bezpośrednio otworzyć formularz kontaktowy](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) lub e-mail [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?embedded=true&amp;hl=pl" title="Skontaktuj się z formularzem zapytania Softplanet Productions" width="640" height="823" loading="lazy" style="display:block;max-width:100%;border:0">Ładowanie...</iframe>
+{{< native-feedback >}}

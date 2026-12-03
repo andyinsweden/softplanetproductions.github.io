@@ -8,4 +8,4 @@ Brug kontaktformularen til spørgsmål om [Klaverkurser](/da/courses/), [plademu
 
 Du kan også [Åbn kontaktformularen direkte](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) eller email [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?embedded=true&amp;hl=da" title="Kontakt Softplanet Productions forespørgselsformular" width="640" height="823" loading="lazy" style="display:block;max-width:100%;border:0">Indlæser...</iframe>
+{{< native-feedback >}}

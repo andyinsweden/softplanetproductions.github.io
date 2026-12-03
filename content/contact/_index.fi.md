@@ -7,4 +7,4 @@ Käytä yhteydenottolomaketta [pianokurssit](/fi/courses/), [nuotit](/fi/piano-s
 
 Voit myös lähettää [Avaa yhteydenottolomake suoraan](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) tai sähköpostia [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?embedded=true&amp;hl=fi" title="Yhteydenottolomake Softplanet Productions" width="640" height="823" loading="lazy" style="display:block;max-width:100%;border:0">Ladataan.</iframe>
+{{< native-feedback >}}

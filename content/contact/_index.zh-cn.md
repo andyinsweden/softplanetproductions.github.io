@@ -7,4 +7,4 @@ description: 联系人 Softplanet Productions 有关西贝利乌斯的场地许�
 
 你也可以这样 [直接打开联系人表单](https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform) 或电子邮件 [info@softplanetproductions.co.uk](mailto:info@softplanetproductions.co.uk).
 
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?embedded=true&amp;hl=zh-CN" title="联系人 Softplanet Productions 调查表" width="640" height="823" loading="lazy" style="display:block;max-width:100%;border:0">正在装入...</iframe>
+{{< native-feedback >}}
