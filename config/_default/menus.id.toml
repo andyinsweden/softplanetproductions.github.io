@@ -20,3 +20,8 @@
   pageRef = "tools/piano-chords"
   parent = "tools"
   weight = 42
+
+[[main]]
+  name = "Kontak"
+  pageRef = "contact"
+  weight = 90

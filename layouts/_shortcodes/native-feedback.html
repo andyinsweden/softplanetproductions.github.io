@@ -1,4 +1,8 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Softplanet form test</title><h1>Softplanet form test</h1><style>
+{{ $key := getenv "HUGO_TURNSTILE_SITE_KEY" | default "0x4AAAAAAGedI6jFwE7_0VDN" }}
+{{ $lang := site.Language.Lang }}
+{{ $text := index (transform.Unmarshal (readFile "data/contactform.json")) $lang }}
+{{ if not $text }}{{ errorf "Missing feedback translations for %s" $lang }}{{ end }}
+<style>
 .sp-contact{max-width:42rem;margin:2rem 0;padding:clamp(1rem,3vw,2rem);border:1px solid #6666;border-radius:1rem}
 .sp-contact label{display:block;font-weight:600;margin:1.1rem 0 .35rem}
 .sp-contact input,.sp-contact select,.sp-contact textarea{display:block;box-sizing:border-box;width:100%;padding:.75rem;border:1px solid #8889;border-radius:.5rem;background:transparent;color:inherit;font:inherit}
@@ -10,30 +14,29 @@
 .sp-contact small{display:block;margin-top:1rem;opacity:.85}
 .sp-contact .cf-turnstile{margin-top:1rem}
 </style>
-<form class="sp-contact" action="/api/feedback" method="post" data-success="Message received. Thank you!" data-error="Check your details and the security check, or email us." data-limited="Too many messages. Try again later.">
-  <label for="feedback-name">Name</label>
+<form class="sp-contact" action="/api/feedback" method="post" data-success="{{ $text.success }}" data-error="{{ $text.error }}" data-limited="{{ $text.limited }}">
+  <label for="feedback-name">{{ $text.name }}</label>
   <input id="feedback-name" name="name" autocomplete="name" maxlength="100" required>
-  <label for="feedback-email">Email address</label>
+  <label for="feedback-email">{{ $text.email }}</label>
   <input id="feedback-email" name="email" type="email" dir="ltr" autocomplete="email" maxlength="254" required>
-  <label for="feedback-subject">Subject</label>
+  <label for="feedback-subject">{{ $text.subject }}</label>
   <select id="feedback-subject" name="subject" required>
     <option value="">—</option>
-    <option value="piano">Piano courses</option>
-    <option value="scores">Sheet music</option>
-    <option value="theatre">Musical theatre</option>
+    <option value="piano">{{ $text.piano }}</option>
+    <option value="scores">{{ $text.scores }}</option>
+    <option value="theatre">{{ $text.theatre }}</option>
     <option value="sibelius">Sibelius</option>
-    <option value="feedback">Website feedback</option>
-    <option value="other">Other</option>
+    <option value="feedback">{{ $text.feedback }}</option>
+    <option value="other">{{ $text.other }}</option>
   </select>
-  <label for="feedback-message">Message</label>
+  <label for="feedback-message">{{ $text.message }}</label>
   <textarea id="feedback-message" name="message" minlength="5" maxlength="3000" rows="6" required></textarea>
   <div class="sp-trap" aria-hidden="true"><label for="feedback-website">URL</label><input id="feedback-website" name="website" tabindex="-1" autocomplete="off"></div>
-  <div class="cf-turnstile" data-sitekey="0x4AAAAAAGedI6jFwE7_0VDN" data-action="feedback" data-theme="auto" data-size="compact" data-appearance="interaction-only"></div>
-  <button type="submit" disabled>Send message</button>
-  <small>We store your message and contact details to reply. Cloudflare Turnstile checks for spam.</small>
+  <div class="cf-turnstile" data-sitekey="{{ $key }}" data-action="feedback" data-theme="auto" data-size="compact" data-appearance="interaction-only"></div>
+  <button type="submit" disabled>{{ $text.send }}</button>
+  <small>{{ $text.privacy }}</small>
   <p role="status" aria-live="polite"></p>
-  <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?hl=en">Alternative form</a> · <a dir="ltr" style="overflow-wrap:anywhere" href="mailto:info@softplanetproductions.co.uk">info@softplanetproductions.co.uk</a></p>
+  <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf6jPwd2ErLRF_trnKnOv-hWT78ZanTXAFhm-jeKQ6mETi3MQ/viewform?hl={{ $lang }}">{{ $text.fallback }}</a> · <a dir="ltr" style="overflow-wrap:anywhere" href="mailto:info@softplanetproductions.co.uk">info@softplanetproductions.co.uk</a></p>
 </form>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script src="/contact-feedback.js" defer></script>
-</html>
