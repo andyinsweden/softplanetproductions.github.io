@@ -1,4 +1,4 @@
-const subjects = new Set(["piano","scores","theatre","sibelius","feedback","other"]);
+const subjects = new Set(["piano","midi","scores","theatre","sibelius","feedback","other"]);
 function reply(status, id) {
   return Response.json(id ? {id} : {status}, {status, headers:{
     "Cache-Control":"no-store", "X-Robots-Tag":"noindex", "X-Content-Type-Options":"nosniff"
