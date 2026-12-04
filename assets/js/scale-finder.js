@@ -61,17 +61,18 @@
     source.onended=()=>{playing=playing.filter(x=>x!==source);source.disconnect();envelope.disconnect();};
     source.stop(end+.01);
   }
-  function sound(midi,time){
+  function sound(midi,time,gate=null){
     if(samples.size){
       const nearest=[...samples.keys()].sort((a,b)=>Math.abs(a-midi)-Math.abs(b-midi))[0];
       const source=ctx.createBufferSource(),envelope=ctx.createGain();
       source.buffer=samples.get(nearest);
       source.playbackRate.value=2**((midi-nearest)/12);
       const duration=Math.min(source.buffer.duration/source.playbackRate.value,4);
-      const end=time+Math.max(.05,duration),volume=.56;
+      const release=gate===null?.2:.035;
+      const end=time+Math.max(.05,Math.min(duration,gate===null?duration:gate+release)),volume=.56;
       envelope.gain.setValueAtTime(.0001,time);
       envelope.gain.exponentialRampToValueAtTime(volume,time+.012);
-      envelope.gain.setValueAtTime(volume,Math.max(time+.013,end-.2));
+      envelope.gain.setValueAtTime(volume,Math.max(time+.013,end-release));
       envelope.gain.exponentialRampToValueAtTime(.0001,end);
       source.connect(envelope).connect(ctx.destination);
       source.start(time);track(source,envelope,end);
@@ -84,9 +85,15 @@
       oscillator.frequency.value=frequency*harmonic;
       envelope.gain.setValueAtTime(.0001,time);
       envelope.gain.exponentialRampToValueAtTime(.19*strength,time+.009);
-      envelope.gain.exponentialRampToValueAtTime(.0001,time+decay);
+      const end=time+Math.min(decay,gate===null?decay:gate+.035);
+      if(gate!==null&&end<time+decay){
+        const releaseStart=Math.max(time+.01,end-.035);
+        const level=(.19*strength)*Math.pow(.0001/(.19*strength),(releaseStart-time-.009)/(decay-.009));
+        envelope.gain.exponentialRampToValueAtTime(level,releaseStart);
+      }
+      envelope.gain.exponentialRampToValueAtTime(.0001,end);
       oscillator.connect(envelope).connect(ctx.destination);
-      oscillator.start(time);track(oscillator,envelope,time+decay);
+      oscillator.start(time);track(oscillator,envelope,end);
     }
   }
   async function preparePiano(id){
@@ -104,7 +111,7 @@
   let count=0;for(let n=60;n<=last;n++){const b=document.createElement('button'),isBlack=black.has(pc(n)),note=current.find(x=>x.n===n);b.type='button';b.className='sp-scale-key '+(isBlack?'black':'white')+(note?' selected':'')+(note&&pc(n)===p?' tonic':'');b.textContent=note?note.label:(!isBlack?names[pc(n)]:'');b.setAttribute('aria-label',(note?.label||names[pc(n)])+(Math.floor(n/12)-1));if(isBlack)b.style.left=(count/whites*100)+'%';else count++;b.addEventListener('click',async()=>{stop();const id=run;try{if(!await preparePiano(id))return;sound(n,ctx.currentTime+.015);$('[data-status]').textContent=samples.size?'':'Piano samples unavailable; using synthesized audio instead.'}catch{if(id===run)$('[data-status]').textContent='Audio unavailable in this browser.'}});keys.set(n,b);keyboard.append(b);}
   const chords=$('[data-chords]');chords.replaceChildren();if(s[1].length===7){s[1].forEach((v,i)=>{const third=(s[1][(i+2)%7]-v+12)%12,fifth=(s[1][(i+4)%7]-v+12)%12;const suffix=third===4&&fifth===7?'':third===3&&fifth===7?'m':third===3&&fifth===6?'dim':third===4&&fifth===8?'aug':null;const span=document.createElement('span');span.textContent=spell(p+v,s[2]?.[i],r)+(suffix===null?' ('+third+','+fifth+')':suffix);chords.append(span);});}else chords.textContent='Triad suggestions are shown for seven-note scales.';
   }
-  async function play(){stop();const id=run;try{if(!await preparePiano(id))return;let notes=current.map(x=>x.n);const dir=$('[data-direction]').value;if(dir==='down')notes.reverse();if(dir==='both')notes=notes.concat(notes.slice(0,-1).reverse());const step=60/(+$('[data-tempo]').value),start=ctx.currentTime+.08;notes.forEach((n,i)=>sound(n,start+i*step));$('[data-status]').textContent=samples.size?'Playing scale':'Playing scale (synthesized fallback)';timer=setInterval(()=>{const i=Math.floor((ctx.currentTime-start)/step);keys.forEach(k=>k.classList.remove('playing'));if(i>=notes.length){clearInterval(timer);$('[data-status]').textContent='Finished';}else if(i>=0)keys.get(notes[i])?.classList.add('playing');},30);}catch{if(id===run)$('[data-status]').textContent='Audio unavailable in this browser.'}}
+  async function play(){stop();const id=run;try{if(!await preparePiano(id))return;let notes=current.map(x=>x.n);const dir=$('[data-direction]').value;if(dir==='down')notes.reverse();if(dir==='both')notes=notes.concat(notes.slice(0,-1).reverse());const step=60/(+$('[data-tempo]').value),start=ctx.currentTime+.08;notes.forEach((n,i)=>sound(n,start+i*step,step));$('[data-status]').textContent=samples.size?'Playing scale':'Playing scale (synthesized fallback)';timer=setInterval(()=>{const i=Math.floor((ctx.currentTime-start)/step);keys.forEach(k=>k.classList.remove('playing'));if(i>=notes.length){clearInterval(timer);$('[data-status]').textContent='Finished';}else if(i>=0)keys.get(notes[i])?.classList.add('playing');},30);}catch{if(id===run)$('[data-status]').textContent='Audio unavailable in this browser.'}}
   ['root','scale','octave'].forEach(x=>$('[data-'+x+']').addEventListener('change',render));
   $('[data-tempo]').addEventListener('input',e=>{$('[data-bpm]').textContent=e.target.value;stop()});
   $('[data-play]').addEventListener('click',play);$('[data-stop]').addEventListener('click',stop);
