@@ -30,12 +30,14 @@ body:has(#sp-scale-finder) main>article>header h1{color:#f3efe8!important}
 /* Separate hand selection from the live blue note/finger indicator. */
 .sp-scale-hands{display:flex;justify-content:center;gap:1rem;margin:1rem auto;max-width:26rem;direction:ltr}
 #sp-scale-finder .sp-scale-hands button{border:1px solid #e99b48;background:transparent;color:#ffb66b;min-width:0;display:flex;flex-direction:column;align-items:center;gap:.3rem;font-weight:700}
-.sp-scale-hands svg{width:100%;max-width:150px;height:auto;overflow:visible}
-.sp-scale-hands path{fill:transparent;stroke:#ff9e43;stroke-width:2;stroke-linejoin:round}
-.sp-scale-hands text{fill:#ffd4a8;font-size:12px;font-weight:bold;text-anchor:middle}
+ .sp-scale-hands svg{width:100%;max-width:150px;height:auto;overflow:visible}
+.sp-scale-hands .sp-hand-fill{fill:transparent;stroke:none}
+.sp-scale-hands .sp-hand-outline{fill:none;stroke:#ff9e43;stroke-width:2.8;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.sp-scale-hands text{fill:#ffd4a8;font-size:23px;font-weight:700;text-anchor:middle}
 #sp-scale-finder .sp-scale-hands button[aria-pressed=true]{background:#56341e;border-color:#ff9e43}
-.sp-scale-hands [aria-pressed=true] path{fill:#f59a40;stroke:#ffbd7a}
-.sp-scale-hands [aria-pressed=true] path.active{fill:#42a5ff;stroke:#cbe7ff;stroke-width:2.5}
+.sp-scale-hands [aria-pressed=true] .sp-hand-fill{fill:#f59a40}
+.sp-scale-hands [data-finger]{fill:transparent;stroke:none}
+.sp-scale-hands [aria-pressed=true] [data-finger].active{fill:#42a5ff;stroke:none}
 #sp-scale-finder .sp-scale-key{position:relative}
 #sp-scale-finder .sp-scale-key.black{position:absolute}
 #sp-scale-finder .sp-scale-key.playing{background:#42a5ff;color:#081b2e}
