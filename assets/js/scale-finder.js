@@ -103,16 +103,110 @@
     await loadPianoSamples();
     return id===run;
   }
-  function stop(){run++;clearInterval(timer);playing.forEach(s=>{try{s.stop()}catch{}});playing=[];keys.forEach(k=>k.classList.remove('playing'));$('[data-status]').textContent='';}
-  function render(){stop();const r=$('[data-root]').value,s=scales[+$('[data-scale]').value],p=rootPC(r),oct=+$('[data-octave]').value,base=60+p;current=[];for(let i=0;i<oct;i++)s[1].forEach((v,j)=>current.push({n:base+12*i+v,label:spell(p+v,s[2]?.[j],r)}));current.push({n:base+12*oct,label:r});
+  // Ascending two-octave patterns: Arkansas Tech University piano proficiency chart.
+  // Each row is lower octave + upper octave. See source in the hand selector.
+  const majorRH=['1231234','2312341','1231234','3123412','1231234','1234123','2341231','1231234','3412312','1231234','4123123','1231234'];
+  const majorLH=['5432132','3214321','5432132','3214321','5432132','5432132','4321321','5432132','3214321','5432132','3214321','4321432'];
+  const minorRH={1:'3412312',6:'3412312'};
+  const minorLH={3:'2143213',10:'2132143'};
+  let hand='right';
+  const isBlack=n=>[1,3,6,8,10].includes(pc(n));
+  function fingers(notes,scale,p,side){
+    const right=side==='right', oct=(notes.length-1)/7;
+    if(scale===0||scale===1||scale===2){
+      const pattern=(right?(scale!==0?minorRH[p]:null)||majorRH[p]:(scale===1&&p===8?'3213214':scale!==0?minorLH[p]:null)||majorLH[p]);
+      const cycle=(!right&&pattern[0]==='5'?'1'+pattern.slice(1):!right&&p===11?'1'+pattern.slice(1):pattern);
+      const end=right?(pattern[0]==='1'?(p===5?'4':'5'):pattern[0]):cycle[0];
+      return [...pattern+(oct===2?cycle:'')+end].map(Number);
+    }
+    if(scale===13){
+      // Traditional chromatic technique: 3 on black keys, 1 on whites,
+      // 2 on the adjacent white key in each E–F / B–C pair.
+      return notes.map(n=>isBlack(n)?3:right?([5,0].includes(pc(n))?2:1):([4,11].includes(pc(n))?2:1));
+    }
+    // Suggested ergonomic fingering for scales without a single prescribed pattern.
+    // Dynamic programming prefers consecutive fingers, white-key thumb crossings,
+    // modest stretches and avoids fifth fingers in the middle of a run.
+    let states=[{cost:0,seq:[]}];
+    notes.forEach((n,i)=>{
+      const next=[];
+      for(let f=1;f<=5;f++){
+        let best=null;
+        for(const state of states){
+          const prev=state.seq.at(-1), delta=i?n-notes[i-1]:0;
+          const a=right?prev:6-prev,b=right?f:6-f;
+          let cost=state.cost+(isBlack(n)&&f===1?24:0)+(i>0&&i<notes.length-1&&f===5?3:0);
+          if(i){
+            if(f===prev)cost+=35;
+            else if(b>a)cost+=Math.abs(b-a-1)*1.3+Math.max(0,delta-(b-a)*2)*2;
+            else if((right&&f===1)||(!right&&prev===1))cost+=2+Math.max(0,delta-2)*4;
+            else cost+=14;
+          }else cost+=right?Math.abs(f-(isBlack(n)?3:1)):Math.abs(f-(isBlack(n)?3:5));
+          if(!best||cost<best.cost)best={cost,seq:[...state.seq,f]};
+        }
+        next.push(best);
+      }
+      states=next;
+    });
+    return states.sort((a,b)=>a.cost-b.cost)[0].seq;
+  }
+  // Traced from the supplied hands.webp reference, ending at the wrists.
+  // The complete silhouette has one continuous outline; colored finger
+  // regions are clipped to it so no artificial seams appear on the hand.
+  const handArt={
+    left:{
+      view:'17 12 283 412',
+      outline:'M101 416 L101 399 Q101 385 91 358 Q74 317 74 277 Q74 250 70 235 Q62 214 49 185 L36 151 Q28 130 39 123 Q48 116 57 130 L96 211 L105 205 Q95 167 89 135 Q79 92 84 77 Q88 64 99 67 Q109 69 114 91 L135 188 L143 188 Q142 147 137 104 Q132 67 136 56 Q142 40 154 46 Q167 50 170 82 L177 187 L185 186 Q190 154 192 104 Q192 68 200 62 Q213 56 219 70 Q224 84 222 122 L219 204 Q215 235 223 257 Q231 254 238 228 Q249 195 269 187 Q279 181 287 188 Q293 192 284 211 Q268 247 261 278 Q257 298 239 320 L207 367 Q197 381 198 397 L199 416 Z',
+      regions:['M223 257 L219 220 L244 178 L301 176 L301 230 L266 272 Z','M177 187 L176 48 L231 48 L231 187 Z','M135 188 L126 35 L176 35 L177 188 Z','M96 211 L75 62 L119 62 L135 188 Z','M20 111 L65 111 L96 211 L64 222 L20 159 Z'],
+      labels:[[280,173],[207,49],[150,32],[96,54],[40,109]]
+    },
+    right:{
+      view:'283 12 283 412',
+      outline:'M381 416 L382 398 Q383 382 373 369 L339 322 Q325 304 320 279 Q308 242 292 207 Q286 191 296 187 Q308 181 320 192 Q340 206 349 234 Q355 258 357 257 Q365 234 361 205 L357 122 Q355 83 362 68 Q369 57 380 62 Q390 69 390 106 L394 186 L402 188 L410 82 Q413 51 426 46 Q439 40 445 56 Q449 67 445 104 Q440 148 437 189 L445 189 L468 91 Q473 69 483 67 Q495 64 497 77 Q501 93 491 135 Q484 168 474 205 L483 211 L522 130 Q531 116 540 123 Q551 130 546 145 L530 185 Q517 214 509 235 Q505 250 505 277 Q505 317 488 358 Q478 385 478 399 L478 416 Z',
+      regions:['M357 257 L363 220 L336 178 L279 176 L279 230 L314 272 Z','M402 188 L404 48 L349 48 L349 188 Z','M445 189 L454 35 L404 35 L402 189 Z','M483 211 L505 62 L461 62 L445 189 Z','M560 111 L515 111 L483 211 L516 222 L560 159 Z'],
+      labels:[[300,173],[373,49],[430,32],[485,54],[540,109]]
+    }
+  };
+  for(const side of ['left','right']){
+    const button=root.querySelector('[data-hand="'+side+'"]');
+    const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+    const make=(tag,attrs={})=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e;};
+    const art=handArt[side], clipId='sp-scale-hand-clip-'+side;
+    svg.setAttribute('viewBox',art.view);svg.setAttribute('aria-hidden','true');
+    const defs=make('defs'), clip=make('clipPath',{id:clipId});
+    clip.append(make('path',{d:art.outline}));defs.append(clip);svg.append(defs);
+    svg.append(make('path',{d:art.outline,class:'sp-hand-fill'}));
+    const region=make('g',{'clip-path':'url(#'+clipId+')'});
+    art.regions.forEach((d,i)=>region.append(make('path',{d,'data-finger':i+1})));
+    svg.append(region);
+    svg.append(make('path',{d:art.outline,class:'sp-hand-outline'}));
+    art.labels.forEach(([x,y],i)=>{const t=make('text',{x,y});t.textContent=i+1;svg.append(t);});
+    button.prepend(svg);button.addEventListener('click',()=>{stop();hand=side;updateHand();});
+  }
+  function updateHand(){
+    root.querySelectorAll('[data-hand]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.hand===hand)));
+    const standard=[0,1,2,13].includes(+$('[data-scale]').value);
+    $('[data-fingering-note]').hidden=standard;
+  }
+  function clearHighlight(){
+    keys.forEach(k=>{k.classList.remove('playing');k.querySelector('.sp-finger-number')?.remove();});
+    root.querySelectorAll('[data-finger]').forEach(f=>f.classList.remove('active'));
+  }
+  function highlight(n,f){
+    clearHighlight();const key=keys.get(n);
+    if(key){key.classList.add('playing');const number=document.createElement('span');number.className='sp-finger-number';number.textContent=f;key.append(number);}
+    root.querySelector('[data-hand="'+hand+'"] [data-finger="'+f+'"]')?.classList.add('active');
+  }
+  function stop(){run++;clearInterval(timer);playing.forEach(s=>{try{s.stop()}catch{}});playing=[];clearHighlight();$('[data-status]').textContent='';}
+  function render(){stop();updateHand();const r=$('[data-root]').value,s=scales[+$('[data-scale]').value],p=rootPC(r),oct=+$('[data-octave]').value,base=60+p;current=[];for(let i=0;i<oct;i++)s[1].forEach((v,j)=>current.push({n:base+12*i+v,label:spell(p+v,s[2]?.[j],r)}));current.push({n:base+12*oct,label:r});
   $('[data-name]').textContent=r+' '+s[0];$('[data-notes]').textContent=[...current.slice(0,s[1].length).map(x=>x.label),r].join(' · ');
   const intervals=s[1].concat(12).slice(1).map((v,i)=>v-s[1][i]);$('[data-steps]').textContent=intervals.map(v=>v===1?'H':v===2?'W':v===3?'W+H':v+' semitones').join(' – ');
   const keyboard=$('[data-keyboard]');keyboard.replaceChildren();keys.clear();const last=Math.ceil((base+12*oct-60)/12)*12+60;const black=new Set([1,3,6,8,10]);let whites=0;for(let n=60;n<=last;n++)if(!black.has(pc(n)))whites++;keyboard.style.setProperty('--white-count',whites);
   let count=0;for(let n=60;n<=last;n++){const b=document.createElement('button'),isBlack=black.has(pc(n)),note=current.find(x=>x.n===n);b.type='button';b.className='sp-scale-key '+(isBlack?'black':'white')+(note?' selected':'')+(note&&pc(n)===p?' tonic':'');b.textContent=note?note.label:(!isBlack?names[pc(n)]:'');b.setAttribute('aria-label',(note?.label||names[pc(n)])+(Math.floor(n/12)-1));if(isBlack)b.style.left=(count/whites*100)+'%';else count++;b.addEventListener('click',async()=>{stop();const id=run;try{if(!await preparePiano(id))return;sound(n,ctx.currentTime+.015);$('[data-status]').textContent=samples.size?'':'Piano samples unavailable; using synthesized audio instead.'}catch{if(id===run)$('[data-status]').textContent='Audio unavailable in this browser.'}});keys.set(n,b);keyboard.append(b);}
   const chords=$('[data-chords]');chords.replaceChildren();if(s[1].length===7){s[1].forEach((v,i)=>{const third=(s[1][(i+2)%7]-v+12)%12,fifth=(s[1][(i+4)%7]-v+12)%12;const suffix=third===4&&fifth===7?'':third===3&&fifth===7?'m':third===3&&fifth===6?'dim':third===4&&fifth===8?'aug':null;const span=document.createElement('span');span.textContent=spell(p+v,s[2]?.[i],r)+(suffix===null?' ('+third+','+fifth+')':suffix);chords.append(span);});}else chords.textContent='Triad suggestions are shown for seven-note scales.';
   }
-  async function play(){stop();const id=run;try{if(!await preparePiano(id))return;let notes=current.map(x=>x.n);const dir=$('[data-direction]').value;if(dir==='down')notes.reverse();if(dir==='both')notes=notes.concat(notes.slice(0,-1).reverse());const step=60/(+$('[data-tempo]').value),start=ctx.currentTime+.08;notes.forEach((n,i)=>sound(n,start+i*step,step));$('[data-status]').textContent=samples.size?'Playing scale':'Playing scale (synthesized fallback)';timer=setInterval(()=>{const i=Math.floor((ctx.currentTime-start)/step);keys.forEach(k=>k.classList.remove('playing'));if(i>=notes.length){clearInterval(timer);$('[data-status]').textContent='Finished';}else if(i>=0)keys.get(notes[i])?.classList.add('playing');},30);}catch{if(id===run)$('[data-status]').textContent='Audio unavailable in this browser.'}}
-  ['root','scale','octave'].forEach(x=>$('[data-'+x+']').addEventListener('change',render));
+  async function play(){stop();const id=run;try{if(!await preparePiano(id))return;let notes=current.map(x=>x.n), fingerings=fingers(notes,+$('[data-scale]').value,rootPC($('[data-root]').value),hand);const dir=$('[data-direction]').value;if(dir==='down'){notes.reverse();fingerings.reverse();}if(dir==='both'){notes=notes.concat(notes.slice(0,-1).reverse());fingerings=fingerings.concat(fingerings.slice(0,-1).reverse());}const step=60/(+$('[data-tempo]').value),start=ctx.currentTime+.08;notes.forEach((n,i)=>sound(n,start+i*step,step));$('[data-status]').textContent=samples.size?'Playing scale':'Playing scale (synthesized fallback)';let lastIndex=-1;timer=setInterval(()=>{const i=Math.floor((ctx.currentTime-start)/step);if(i>=notes.length){clearInterval(timer);clearHighlight();$('[data-status]').textContent='Finished';}else if(i>=0&&i!==lastIndex){lastIndex=i;highlight(notes[i],fingerings[i]);}},30);}catch{if(id===run)$('[data-status]').textContent='Audio unavailable in this browser.'}}
+  ['root','scale','octave','direction'].forEach(x=>$('[data-'+x+']').addEventListener('change',render));
   $('[data-tempo]').addEventListener('input',e=>{$('[data-bpm]').textContent=e.target.value;stop()});
   $('[data-play]').addEventListener('click',play);$('[data-stop]').addEventListener('click',stop);
   render();

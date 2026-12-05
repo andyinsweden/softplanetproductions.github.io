@@ -175,3 +175,9 @@ softplanet:
   home_daily_practice: improvizujte s každodenním doprovodem
   home_practice_or: nebo začněte s tématem
   home_five_exercises: pět cvičení pro začátečníky
+
+scale_hand_choose: "Vyberte ruku"
+scale_hand_left: "Levá ruka"
+scale_hand_right: "Pravá ruka"
+scale_hand_suggested: "Doporučený prstoklad; jiné varianty mohou lépe vyhovovat vaší ruce."
+scale_hand_reference: "Pramen klasického prstokladu:"

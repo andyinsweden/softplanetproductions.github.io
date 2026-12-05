@@ -211,3 +211,9 @@ softplanet:
   home_daily_practice: improvisar com a pista de apoio diária
   home_practice_or: ou começar com
   home_five_exercises: cinco exercícios de improvisação para iniciantes
+
+scale_hand_choose: "Escolha uma mão"
+scale_hand_left: "Mão esquerda"
+scale_hand_right: "Mão direita"
+scale_hand_suggested: "Dedilhado sugerido; outras opções podem se adaptar melhor à sua mão."
+scale_hand_reference: "Referência de dedilhado clássico:"

@@ -201,3 +201,9 @@ softplanet:
   home_daily_practice: 即兴播放每日辅助音轨
   home_practice_or: 或从
   home_five_exercises: 5次初学者即兴演练
+
+scale_hand_choose: "选择手"
+scale_hand_left: "左手"
+scale_hand_right: "右手"
+scale_hand_suggested: "建议指法；其他指法可能更适合您的手。"
+scale_hand_reference: "古典指法参考："

@@ -179,3 +179,9 @@ softplanet:
   home_daily_practice: improvvisare con la pista di supporto quotidiana
   home_practice_or: o iniziare con
   home_five_exercises: cinque esercizi di improvvisazione per principianti
+
+scale_hand_choose: "Scegli una mano"
+scale_hand_left: "Mano sinistra"
+scale_hand_right: "Mano destra"
+scale_hand_suggested: "Diteggiatura suggerita; altre opzioni possono adattarsi meglio alla tua mano."
+scale_hand_reference: "Riferimento per la diteggiatura classica:"

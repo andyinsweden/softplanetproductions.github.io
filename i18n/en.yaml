@@ -169,3 +169,9 @@ softplanet:
   toggle_navigation_menu: Toggle navigation menu
   close_menu: Close menu
   language: Language
+
+scale_hand_choose: "Choose a hand"
+scale_hand_left: "Left hand"
+scale_hand_right: "Right hand"
+scale_hand_suggested: "Suggested fingering; alternatives may suit your hand or musical context."
+scale_hand_reference: "Classical fingering reference:"

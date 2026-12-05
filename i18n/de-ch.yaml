@@ -174,3 +174,9 @@ softplanet:
   home_daily_practice: improvisiere mit der täglichen Klavierbegleitung
   home_practice_or: oder starte mit
   home_five_exercises: fünf Improvisationsübungen für Anfänger
+
+scale_hand_choose: "Hand wählen"
+scale_hand_left: "Linke Hand"
+scale_hand_right: "Rechte Hand"
+scale_hand_suggested: "Empfohlener Fingersatz; Alternativen können besser zu Ihrer Hand passen."
+scale_hand_reference: "Quelle für klassische Fingersätze:"

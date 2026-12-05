@@ -174,3 +174,9 @@ softplanet:
   language: Idioma
 list:
   no_articles: ''
+
+scale_hand_choose: "Elige una mano"
+scale_hand_left: "Mano izquierda"
+scale_hand_right: "Mano derecha"
+scale_hand_suggested: "Digitación sugerida; otras opciones pueden adaptarse mejor a tu mano."
+scale_hand_reference: "Referencia de digitación clásica:"

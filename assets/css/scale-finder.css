@@ -26,3 +26,20 @@ body:has(#sp-scale-finder) main{position:relative;isolation:isolate}
 body:has(#sp-scale-finder) main::before{content:"";position:absolute;z-index:-1;pointer-events:none;top:0;left:50%;transform:translateX(-50%);width:100vw;height:min(1050px,max(720px,70vw));background:linear-gradient(180deg,rgba(2,5,10,.52),rgba(4,10,20,.84) 62%,#000),url('/home-hero.webp') center top/cover no-repeat;filter:saturate(1.22) contrast(1.08) brightness(.68)}
 body:has(#sp-scale-finder) .softplanet-header,body:has(#sp-scale-finder) .softplanet-header nav,body:has(#sp-scale-finder) .softplanet-submenu{background:#000!important}
 body:has(#sp-scale-finder) main>article>header h1{color:#f3efe8!important}
+
+/* Separate hand selection from the live blue note/finger indicator. */
+.sp-scale-hands{display:flex;justify-content:center;gap:1rem;margin:1rem auto;max-width:26rem;direction:ltr}
+#sp-scale-finder .sp-scale-hands button{border:1px solid #e99b48;background:transparent;color:#ffb66b;min-width:0;display:flex;flex-direction:column;align-items:center;gap:.3rem;font-weight:700}
+ .sp-scale-hands svg{width:100%;max-width:150px;height:auto;overflow:visible}
+.sp-scale-hands .sp-hand-fill{fill:transparent;stroke:none}
+.sp-scale-hands .sp-hand-outline{fill:none;stroke:#ff9e43;stroke-width:2.8;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.sp-scale-hands text{fill:#ffd4a8;font-size:23px;font-weight:700;text-anchor:middle}
+#sp-scale-finder .sp-scale-hands button[aria-pressed=true]{background:#56341e;border-color:#ff9e43}
+.sp-scale-hands [aria-pressed=true] .sp-hand-fill{fill:#f59a40}
+.sp-scale-hands [data-finger]{fill:transparent;stroke:none}
+.sp-scale-hands [aria-pressed=true] [data-finger].active{fill:#42a5ff;stroke:none}
+#sp-scale-finder .sp-scale-key{position:relative}
+#sp-scale-finder .sp-scale-key.black{position:absolute}
+#sp-scale-finder .sp-scale-key.playing{background:#42a5ff;color:#081b2e}
+.sp-finger-number{position:absolute;top:64%;left:50%;transform:translate(-50%,-50%);font-size:clamp(.8rem,2vw,1.2rem);font-weight:800;background:#eaf6ff;color:#09243e;border-radius:50%;min-width:1.15em;line-height:1.15em;text-align:center}
+#sp-scale-finder .black .sp-finger-number{top:45%}

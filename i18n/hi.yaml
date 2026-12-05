@@ -177,3 +177,9 @@ softplanet:
   home_daily_practice: दैनिक समर्थन ट्रैक के साथ सुधार
   home_practice_or: या शुरू करना
   home_five_exercises: शुरुआती के लिए पांच सुधार अभ्यास
+
+scale_hand_choose: "हाथ चुनें"
+scale_hand_left: "बायाँ हाथ"
+scale_hand_right: "दायाँ हाथ"
+scale_hand_suggested: "सुझाया गया अंगुली क्रम; अन्य विकल्प आपके हाथ के लिए बेहतर हो सकते हैं।"
+scale_hand_reference: "शास्त्रीय अंगुली क्रम का संदर्भ:"

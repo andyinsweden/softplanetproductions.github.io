@@ -185,3 +185,9 @@ softplanet:
   home_daily_practice: improviser avec la piste d'appui quotidienne
   home_practice_or: ou commencer par
   home_five_exercises: cinq exercices d'improvisation pour les débutants
+
+scale_hand_choose: "Choisissez une main"
+scale_hand_left: "Main gauche"
+scale_hand_right: "Main droite"
+scale_hand_suggested: "Doigté suggéré ; d’autres options peuvent mieux convenir à votre main."
+scale_hand_reference: "Référence de doigté classique :"
