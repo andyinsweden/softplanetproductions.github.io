@@ -174,3 +174,9 @@ softplanet:
   home_daily_practice: improvizálj a napi kísérettel
   home_practice_or: 'vagy kezdd el itt:'
   home_five_exercises: öt gyakorlat kezdőknek
+
+scale_hand_choose: "Válasszon kezet"
+scale_hand_left: "Bal kéz"
+scale_hand_right: "Jobb kéz"
+scale_hand_suggested: "Javasolt ujjrend; más megoldások jobban illeszkedhetnek a kezéhez."
+scale_hand_reference: "Klasszikus ujjrend forrása:"

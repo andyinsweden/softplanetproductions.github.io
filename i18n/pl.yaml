@@ -176,3 +176,9 @@ softplanet:
   home_daily_practice: improwizuj z dzienną ścieżką podparcia
   home_practice_or: lub rozpocząć od
   home_five_exercises: pięć ćwiczeń improwizacji dla początkujących
+
+scale_hand_choose: "Wybierz rękę"
+scale_hand_left: "Lewa ręka"
+scale_hand_right: "Prawa ręka"
+scale_hand_suggested: "Sugerowane palcowanie; inne warianty mogą lepiej pasować do dłoni."
+scale_hand_reference: "Źródło klasycznego palcowania:"

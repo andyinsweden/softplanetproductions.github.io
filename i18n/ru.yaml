@@ -178,3 +178,9 @@ softplanet:
   home_daily_practice: Импровизировать с ежедневным треком
   home_practice_or: или начать с
   home_five_exercises: Пять импровизирующих упражнений для начинающих
+
+scale_hand_choose: "Выберите руку"
+scale_hand_left: "Левая рука"
+scale_hand_right: "Правая рука"
+scale_hand_suggested: "Рекомендуемая аппликатура; другие варианты могут лучше подходить вашей руке."
+scale_hand_reference: "Источник классической аппликатуры:"

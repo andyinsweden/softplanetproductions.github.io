@@ -173,3 +173,9 @@ softplanet:
   home_daily_practice: Günlük arka yolda doğaçlama
   home_practice_or: veya başlamak
   home_five_exercises: Yeni başlayanlar için beş improvizasyon egzersizi
+
+scale_hand_choose: "El seçin"
+scale_hand_left: "Sol el"
+scale_hand_right: "Sağ el"
+scale_hand_suggested: "Önerilen parmak düzeni; başka seçenekler elinize daha uygun olabilir."
+scale_hand_reference: "Klasik parmak düzeni kaynağı:"

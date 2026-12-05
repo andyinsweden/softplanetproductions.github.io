@@ -153,3 +153,9 @@ softplanet:
   home_daily_practice: 매일 새로운 반주로 즉흥 연주하기
   home_practice_or: 또는
   home_five_exercises: 초보자용 즉흥 연주 연습 다섯 가지
+
+scale_hand_choose: "손 선택"
+scale_hand_left: "왼손"
+scale_hand_right: "오른손"
+scale_hand_suggested: "추천 운지법이며 손에 맞는 다른 방법도 있습니다."
+scale_hand_reference: "클래식 운지법 참고 자료:"

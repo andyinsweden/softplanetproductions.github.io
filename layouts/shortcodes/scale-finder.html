@@ -11,6 +11,12 @@
   </div>
   <p><strong>Notes:</strong> <span data-notes></span></p>
   <p><strong>Interval pattern:</strong> <span data-steps></span> (W = whole step, H = half step)</p>
+  <div class="sp-scale-hands" role="group" aria-label="{{ i18n "scale_hand_choose" }}">
+    <button data-hand="left" type="button" aria-pressed="false">{{ i18n "scale_hand_left" }}</button>
+    <button data-hand="right" type="button" aria-pressed="true">{{ i18n "scale_hand_right" }}</button>
+  </div>
+  <p data-fingering-note hidden><small>{{ i18n "scale_hand_suggested" }}</small></p>
+  <p><small>{{ i18n "scale_hand_reference" }} <a href="https://www.atu.edu/humanities/music/docs/ATU%20Piano%20Proficiency%20Packet%20-%20updated%207-2025.pdf">Arkansas Tech University</a></small></p>
   <div class="sp-scale-scroll"><div class="sp-scale-keyboard" data-keyboard role="group" aria-label="Playable piano keyboard"></div></div>
   <label>Tempo: <span data-bpm>100</span> BPM<input data-tempo type="range" min="40" max="200" value="100" step="5"></label>
   <div class="sp-scale-actions"><button data-play type="button">Play scale</button><button data-stop type="button">Stop</button></div>

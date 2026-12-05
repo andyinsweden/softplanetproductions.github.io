@@ -161,3 +161,9 @@ softplanet:
   toggle_navigation_menu: Buka atau tutup menu navigasi
   close_menu: Tutup menu
   language: Bahasa
+
+scale_hand_choose: "Pilih tangan"
+scale_hand_left: "Tangan kiri"
+scale_hand_right: "Tangan kanan"
+scale_hand_suggested: "Penjarian yang disarankan; alternatif mungkin lebih sesuai dengan tangan Anda."
+scale_hand_reference: "Referensi penjarian klasik:"

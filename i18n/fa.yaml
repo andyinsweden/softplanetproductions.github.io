@@ -205,3 +205,9 @@ softplanet:
   home_daily_practice: با تمرین روزانه بداهه بنوازید
   home_practice_or: یا با این‌ها شروع کنید
   home_five_exercises: پنج تمرین برای مبتدیان
+
+scale_hand_choose: "دست را انتخاب کنید"
+scale_hand_left: "دست چپ"
+scale_hand_right: "دست راست"
+scale_hand_suggested: "انگشت‌گذاری پیشنهادی؛ گزینه‌های دیگر ممکن است مناسب‌تر باشند."
+scale_hand_reference: "مرجع انگشت‌گذاری کلاسیک:"

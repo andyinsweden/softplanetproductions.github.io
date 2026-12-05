@@ -175,3 +175,9 @@ softplanet:
   home_daily_practice: improvisoi päivittäisellä taustaraidalla
   home_practice_or: tai aloittaa
   home_five_exercises: viisi improvisaatiota aloittelijoille
+
+scale_hand_choose: "Valitse käsi"
+scale_hand_left: "Vasen käsi"
+scale_hand_right: "Oikea käsi"
+scale_hand_suggested: "Ehdotettu sormitus; muut vaihtoehdot voivat sopia kädellesi paremmin."
+scale_hand_reference: "Klassisen sormituksen lähde:"

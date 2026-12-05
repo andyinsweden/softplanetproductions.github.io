@@ -171,3 +171,9 @@ softplanet:
   home_daily_practice: "improvizează cu acompaniamentul zilnic"
   home_practice_or: "sau începe cu"
   home_five_exercises: "cinci exerciții pentru începători"
+
+scale_hand_choose: "Alege mâna"
+scale_hand_left: "Mâna stângă"
+scale_hand_right: "Mâna dreaptă"
+scale_hand_suggested: "Digitație sugerată; alte variante pot fi mai potrivite pentru mâna ta."
+scale_hand_reference: "Referință pentru digitația clasică:"

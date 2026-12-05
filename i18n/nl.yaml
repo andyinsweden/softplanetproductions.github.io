@@ -178,3 +178,9 @@ softplanet:
   home_daily_practice: speel mee met de dagelijkse piano-oefening
   home_practice_or: of begin met
   home_five_exercises: vijf improvisatieoefeningen voor beginners
+
+scale_hand_choose: "Kies een hand"
+scale_hand_left: "Linkerhand"
+scale_hand_right: "Rechterhand"
+scale_hand_suggested: "Voorgestelde vingerzetting; alternatieven kunnen beter bij je hand passen."
+scale_hand_reference: "Bron voor klassieke vingerzetting:"

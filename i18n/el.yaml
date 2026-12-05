@@ -177,3 +177,9 @@ softplanet:
   home_daily_practice: "αυτοσχεδίασε με την καθημερινή συνοδεία"
   home_practice_or: ή ξεκίνα με
   home_five_exercises: πέντε ασκήσεις για αρχάριους
+
+scale_hand_choose: "Επιλέξτε χέρι"
+scale_hand_left: "Αριστερό χέρι"
+scale_hand_right: "Δεξί χέρι"
+scale_hand_suggested: "Προτεινόμενος δακτυλισμός· υπάρχουν και άλλες επιλογές."
+scale_hand_reference: "Πηγή κλασικού δακτυλισμού:"

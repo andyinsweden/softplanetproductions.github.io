@@ -175,3 +175,9 @@ softplanet:
   home_daily_practice: improvisera med det dagliga backningsspåret
   home_practice_or: eller börja med
   home_five_exercises: 5 improvisationsövningar för nybörjare
+
+scale_hand_choose: "Välj hand"
+scale_hand_left: "Vänster hand"
+scale_hand_right: "Höger hand"
+scale_hand_suggested: "Föreslagen fingersättning; andra alternativ kan passa din hand bättre."
+scale_hand_reference: "Källa till klassisk fingersättning:"

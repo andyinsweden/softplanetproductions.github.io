@@ -202,3 +202,9 @@ softplanet:
   home_daily_practice: 日々のバックトラックに即興
   home_practice_or: または開始します
   home_five_exercises: 初心者のための5つの即興演習
+
+scale_hand_choose: "手を選択"
+scale_hand_left: "左手"
+scale_hand_right: "右手"
+scale_hand_suggested: "推奨の指使いです。手に合う別の運指もあります。"
+scale_hand_reference: "クラシックの運指資料："
