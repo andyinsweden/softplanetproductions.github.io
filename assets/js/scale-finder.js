@@ -150,22 +150,37 @@
     });
     return states.sort((a,b)=>a.cost-b.cost)[0].seq;
   }
-  const handPaths=[
-    'M77 99 Q66 90 55 76 L38 57 Q31 48 38 43 Q45 39 52 47 L69 62 Q74 67 77 63 L77 99Z',
-    'M78 66 L72 25 Q71 15 79 14 Q87 13 89 24 L95 63Z',
-    'M96 63 L95 12 Q95 3 104 3 Q112 3 112 13 L113 62Z',
-    'M114 63 L118 19 Q119 9 127 10 Q135 11 134 21 L132 65Z',
-    'M133 66 L142 36 Q145 27 152 30 Q159 33 156 42 L149 82Z'
-  ];
+  // Traced from the supplied hands.webp reference, ending at the wrists.
+  // The complete silhouette has one continuous outline; colored finger
+  // regions are clipped to it so no artificial seams appear on the hand.
+  const handArt={
+    left:{
+      view:'17 12 283 412',
+      outline:'M101 416 L101 399 Q101 385 91 358 Q74 317 74 277 Q74 250 70 235 Q62 214 49 185 L36 151 Q28 130 39 123 Q48 116 57 130 L96 211 L105 205 Q95 167 89 135 Q79 92 84 77 Q88 64 99 67 Q109 69 114 91 L135 188 L143 188 Q142 147 137 104 Q132 67 136 56 Q142 40 154 46 Q167 50 170 82 L177 187 L185 186 Q190 154 192 104 Q192 68 200 62 Q213 56 219 70 Q224 84 222 122 L219 204 Q215 235 223 257 Q231 254 238 228 Q249 195 269 187 Q279 181 287 188 Q293 192 284 211 Q268 247 261 278 Q257 298 239 320 L207 367 Q197 381 198 397 L199 416 Z',
+      regions:['M223 257 Q231 254 238 228 Q249 195 269 187 Q279 181 287 188 Q293 192 284 211 Q268 247 261 278 L223 297 Z','M177 187 L185 186 L192 104 L192 57 L229 56 L225 203 L223 257 L196 235 Z','M135 188 L143 188 L131 51 L172 37 L177 187 L176 221 L148 222 Z','M96 211 L105 205 L78 79 L84 61 L115 62 L135 188 L137 224 L112 235 Z','M22 114 L61 111 L96 211 L112 235 L83 257 L70 235 L25 159 Z'],
+      labels:[[280,173],[207,49],[150,32],[96,54],[40,109]]
+    },
+    right:{
+      view:'283 12 283 412',
+      outline:'M381 416 L382 398 Q383 382 373 369 L339 322 Q325 304 320 279 Q308 242 292 207 Q286 191 296 187 Q308 181 320 192 Q340 206 349 234 Q355 258 357 257 Q365 234 361 205 L357 122 Q355 83 362 68 Q369 57 380 62 Q390 69 390 106 L394 186 L402 188 L410 82 Q413 51 426 46 Q439 40 445 56 Q449 67 445 104 Q440 148 437 189 L445 189 L468 91 Q473 69 483 67 Q495 64 497 77 Q501 93 491 135 Q484 168 474 205 L483 211 L522 130 Q531 116 540 123 Q551 130 546 145 L530 185 Q517 214 509 235 Q505 250 505 277 Q505 317 488 358 Q478 385 478 399 L478 416 Z',
+      regions:['M357 257 Q355 258 349 234 Q340 206 320 192 Q308 181 296 187 Q286 191 292 207 Q308 242 320 279 L357 297 Z','M402 188 L394 186 L390 106 L390 57 L353 56 L357 205 L357 257 L384 235 Z','M445 189 L437 189 L451 51 L410 37 L402 188 L405 221 L433 222 Z','M483 211 L474 205 L503 79 L497 61 L468 62 L445 189 L443 224 L468 235 Z','M559 114 L519 111 L483 211 L468 235 L496 257 L509 235 L555 159 Z'],
+      labels:[[300,173],[373,49],[430,32],[485,54],[540,109]]
+    }
+  };
   for(const side of ['left','right']){
     const button=root.querySelector('[data-hand="'+side+'"]');
     const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
-    svg.setAttribute('viewBox','0 -22 195 160');svg.setAttribute('aria-hidden','true');
-    const g=document.createElementNS(ns,'g');if(side==='left')g.setAttribute('transform','translate(195 0) scale(-1 1)');
-    const palm=document.createElementNS(ns,'path');palm.setAttribute('d','M77 63 Q107 55 133 65 L149 80 Q147 108 133 119 L133 133 L91 133 L91 118 Q77 110 77 99Z');palm.setAttribute('class','sp-palm');g.append(palm);
-    handPaths.forEach((d,i)=>{const path=document.createElementNS(ns,'path');path.setAttribute('d',d);path.setAttribute('data-finger',i+1);g.append(path);});
-    svg.append(g);
-    [[40,35],[80,6],[104,-6],[127,2],[154,22]].forEach(([x,y],i)=>{const t=document.createElementNS(ns,'text');t.setAttribute('x',side==='left'?195-x:x);t.setAttribute('y',y);t.textContent=i+1;svg.append(t);});
+    const make=(tag,attrs={})=>{const e=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);return e;};
+    const art=handArt[side], clipId='sp-scale-hand-clip-'+side;
+    svg.setAttribute('viewBox',art.view);svg.setAttribute('aria-hidden','true');
+    const defs=make('defs'), clip=make('clipPath',{id:clipId});
+    clip.append(make('path',{d:art.outline}));defs.append(clip);svg.append(defs);
+    svg.append(make('path',{d:art.outline,class:'sp-hand-fill'}));
+    const region=make('g',{'clip-path':'url(#'+clipId+')'});
+    art.regions.forEach((d,i)=>region.append(make('path',{d,'data-finger':i+1})));
+    svg.append(region);
+    svg.append(make('path',{d:art.outline,class:'sp-hand-outline'}));
+    art.labels.forEach(([x,y],i)=>{const t=make('text',{x,y});t.textContent=i+1;svg.append(t);});
     button.prepend(svg);button.addEventListener('click',()=>{stop();hand=side;updateHand();});
   }
   function updateHand(){
