@@ -236,6 +236,17 @@
               </section>
             {{ end }}
 
+            {{ if and $isEditorialCourse (eq .Language.Lang "en") }}
+            <section class="piano-selling-section" id="soaring" aria-labelledby="soaring-title">
+              <h2 id="soaring-title">What can you play with four chords?</h2>
+              <p>In <em>Soaring</em>, we improvise a melody over four chords in A minor. Try humming a tune of your own as you listen. In the course, you’ll learn how to find that tune on the piano and play the chords underneath it.</p>
+              <div style="max-width:48rem;margin:1rem auto;">
+                <iframe src="https://www.youtube-nocookie.com/embed/Nvst-_ciddE" title="Soaring – piano improvisation over four chords in A minor" loading="lazy" width="560" height="315" style="width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:0.5rem;display:block;" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+              <a href="https://www.youtube.com/watch?v=Nvst-_ciddE">Watch Soaring on YouTube</a>
+            </section>
+            {{ end }}
+
             <section class="course-editorial__bio-wrap">
               <div class="course-editorial__bio">
                 <div class="course-editorial__portrait">
