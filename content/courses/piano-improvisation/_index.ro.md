@@ -50,7 +50,7 @@ bioTitle: Învață improvizația pianului cu John Montgomery
 bioText: John Montgomery de Softplanet Productions aduce 30 de ani de experienţă cântând, compunând, aranjând şi învăţând
   muzică. Abordarea sa practică ajută studenţii la pian să-şi dezvolte încrederea muzicală, să înţeleagă tastatura şi
   să descopere libertatea improvizaţiei.
-ctaText: Vezi cursul complet & Enrol pe Udemy
+ctaText: "Înscrie-te la cursul de improvizație la pian"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Descoperiţi abilităţile practice predate în Improvizaţia Modernă a Piano 2026. Începeţi cu câteva
   note, dezvoltaţi-vă sincronizarea şi fluenţa tastaturii şi progresaţi spre melodii expresive, progresări ale corzilor

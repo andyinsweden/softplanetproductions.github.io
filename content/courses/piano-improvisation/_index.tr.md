@@ -48,7 +48,7 @@ bioTitle: John Montgomery ile Piano Improvizasyonunu öğrenin
 bioText: John Montgomery of Softplanet Productions, 30 yıllık tecrübe oyunu, hesaplama, düzenleme ve müzik öğretme. Pratik
   yaklaşımı piyano öğrencilerinin müzikal güven geliştirmesine yardımcı olur, klavyeyi anlayın ve improvizasyon özgürlüğünü
   keşfedin.
-ctaText: Full Course & Enrol on Udemy
+ctaText: "Piyano doğaçlama kursuna kaydolun"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Modern Piano Improvisation 2026'de öğretilen pratik becerileri keşfedin. Birkaç notla başlayın, zamanlamanızı
   ve klavye akıcılığınızı geliştirin ve ifade edici melodileri, koordinasyon ilerlemelerini ve bağımsız olarak el hareket

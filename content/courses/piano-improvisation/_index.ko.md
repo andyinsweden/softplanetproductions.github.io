@@ -38,7 +38,7 @@ teachingCards:
 bioKicker: 피아노 즉흥 연주 강사 소개
 bioTitle: John Montgomery와 함께 피아노 즉흥 연주 배우기
 bioText: Softplanet Productions의 John Montgomery는 30년간 음악을 연주하고 작곡·편곡하며 가르쳐 왔습니다. 시범과 실습으로 건반에 익숙해지고, 자신만의 가락을 자유롭게 만들 수 있도록 돕습니다.
-ctaText: Udemy에서 전체 강좌 및 수강 신청 보기
+ctaText: "피아노 즉흥 연주 강좌 수강 신청하기"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Modern Piano Improvisation 2026에서는 몇 가지 음으로 시작해 리듬과 건반 조작을 익히고, 멜로디와 코드 진행, 양손을 독립적으로 쓰는 법을 배웁니다. 강좌는 15개 섹션, 110개 강의, 약 4시간 46분으로 구성됩니다. 아래는 Udemy 미리보기에 공개된 섹션입니다. 전체 목록은 Udemy에서 확인하세요.
 curriculum:

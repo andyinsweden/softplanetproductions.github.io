@@ -38,7 +38,7 @@ teachingCards:
 bioKicker: "مدرس دوره"
 bioTitle: "جان مونتگومری"
 bioText: "جان مونتگومری سی سال تجربهٔ نوازندگی، آهنگ‌سازی، تنظیم و آموزش موسیقی دارد. در این دوره، تکنیک‌ها را روی کلاویه نشان می‌دهد تا بتوانید آن‌ها را در نوازندگی خود به کار ببرید."
-ctaText: "مشاهدهٔ دورهٔ کامل و ثبت‌نام در یودمی"
+ctaText: "در دورهٔ بداهه‌نوازی پیانو ثبت‌نام کنید"
 ctaUrl: "https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6"
 courseStats:
   - {value: "۵۰۰+", label: "هنرجو در یودمی"}

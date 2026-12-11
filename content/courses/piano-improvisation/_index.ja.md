@@ -38,7 +38,7 @@ teachingCards:
 bioKicker: ピアノの即興教師に会いましょう
 bioTitle: John Montgomeryでピアノ改良を学ぶ
 bioText: Softplanet ProductionsのJohn Montgomeryは、音楽を演奏し、作曲し、アレンジして教えることの30年の経験を持って来ます。 彼の実践的なアプローチは、ピアノの学生が音楽自信を開発し、キーボードを理解し、即興の自由を発見するのに役立ちます。
-ctaText: Udemyのフルコース&エンロールを見る
+ctaText: "ピアノ即興演奏講座に申し込む"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Modern Piano Improvisation 2026で教えられた実践的なスキルを発見してください。 いくつかのメモから始めて、タイミングとキーボードの流暢さを開発し、表現力のあるメロディー、コード進行状況を表現し、独立して手を移動させます。
   現在、コースには15のセクション、110の講義と約4時間46分が含まれています。 Udemyのパブリックプレビューで表示されるセクションを詳細に示すモジュール。最新の講義リストについては、Udemyに相談してください。

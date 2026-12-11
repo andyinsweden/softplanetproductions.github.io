@@ -48,7 +48,7 @@ bioTitle: Ucz się improwizacji fortepianu za pomocą John Montgomery
 bioText: John Montgomery z Softplanet Productions przynosi trzydzieści lat doświadczenia w graniu, komponowaniu, układaniu
   i nauczaniu muzyki. Jego praktyczne podejście pomaga studentom fortepianu rozwinąć zaufanie muzyczne, zrozumieć klawiaturę
   i odkryć swobodę improwizacji.
-ctaText: Zobacz pełny kurs & Enrol na Udemy
+ctaText: "Zapisz się na kurs improwizacji na pianinie"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Odkryj praktyczne umiejętności nauczane w Modern Piano Improvisation 2026. Zacznij od kilku nut,
   rozwijaj swój czas i płynność klawiatury, i postęp do ekspresji melodii, akordów postępu i niezależnie poruszających

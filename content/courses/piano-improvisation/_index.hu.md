@@ -50,7 +50,7 @@ bioTitle: Ismerje meg a zongora improvizációt John Montgomery-vel
 bioText: John Montgomery a Softplanet Productions hozza harminc év tapasztalat játék, komponálás, szervezés és tanítás
   zene. Gyakorlati megközelítése segít zongora diákok fejleszteni a zenei bizalmat, megérteni a billentyűzetet, és fedezze
   fel a szabadság improvizáció.
-ctaText: Lásd a teljes tanfolyam & Enrol on Udemy
+ctaText: "Jelentkezz a zongoraimprovizációs tanfolyamra"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Fedezze fel a gyakorlati készségek tanított Modern Piano Improvizáció 2026. Kezdje néhány jegyzet,
   fejleszti az időzítést és a billentyűzet folyékonyságát, és haladjon a kifejező dallamok, akkord progressziók és független

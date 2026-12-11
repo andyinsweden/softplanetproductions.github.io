@@ -49,7 +49,7 @@ bioTitle: Naučte se vylepšování piano s Johnem Montgomerym
 bioText: John Montgomery z Softplanet Productions přináší třicet let zkušeností s hraním, skládáním, uspořádáním a vyučováním
   hudby. Jeho praktický přístup pomáhá studentům klavíru rozvíjet hudební důvěru, pochopit klávesnici a objevit svobodu
   improvizace.
-ctaText: Zobrazit celý kurz & enrol na Udemy
+ctaText: "Přihlaste se do kurzu klavírní improvizace"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Objevte praktické dovednosti vyučené v Modern Piano Improvizace 2026. Začněte s několika poznámkami,
   rozvíjet načasování a plynulost klávesnice, a pokrok na expresivní melodie, akord pokroky a samostatně pohybující

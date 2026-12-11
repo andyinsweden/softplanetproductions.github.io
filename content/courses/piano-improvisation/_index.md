@@ -48,7 +48,7 @@ bioKicker: "Meet your piano improvisation teacher"
 bioTitle: "Learn Piano Improvisation with John Montgomery"
 bioText: "John Montgomery of Softplanet Productions brings thirty years of experience playing, composing, arranging and teaching music. His practical approach helps piano students develop musical confidence, understand the keyboard and discover the freedom of improvisation."
 
-ctaText: "See the Full Course & Enrol on Udemy"
+ctaText: "Sign Up for the Piano Improvisation Course"
 ctaUrl: "https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6"
 courseOutlineIntro: "Discover the practical skills taught in Modern Piano Improvisation 2026. Start with a few notes, develop your timing and keyboard fluency, and progress to expressive melodies, chord progressions and independently moving hands. The course currently contains 15 sections, 110 lectures and approximately 4 hours 46 minutes of instruction. The modules below detail the sections visible in Udemy's public preview; consult Udemy for the full up-to-date lecture list."
 curriculum:

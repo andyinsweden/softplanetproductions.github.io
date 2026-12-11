@@ -38,7 +38,7 @@ teachingCards:
 bioKicker: 见见你的钢琴即兴演奏老师
 bioTitle: 与 John Montgomery 学习钢琴即兴演奏
 bioText: John Montgomery 页:1 Softplanet Productions 带来30年的音乐演奏、创作、安排和教学经验。 他的实用方法帮助钢琴学生培养音乐自信,理解键盘,发现即兴自由.
-ctaText: 请参看Udemy上的全程 & Enrol
+ctaText: "报名参加钢琴即兴演奏课程"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: 发现所传授的实际技能 Modern Piano Improvisation 2026. 从几条音符开始,发展你的时机和键盘流畅度,并逐步发展出表达旋律,和弦进化以及独立移动的手. 该课程目前包括15个科、110个讲座和约4小时46分钟的教学。
   以下模块详细列出在Udemy公开预览中可见的段落;查阅Udemy的完整最新讲座列表.

@@ -43,7 +43,7 @@ bioKicker: Dein Kursleiter
 bioTitle: Klavierimprovisation mit John Montgomery
 bioText: John Montgomery von Softplanet Productions spielt, komponiert, arrangiert und unterrichtet seit dreißig Jahren.
   Seine Übungen helfen dir, dich auf der Klaviatur zu orientieren und mit eigenen Ideen zu improvisieren.
-ctaText: Kurs ansehen und auf Udemy anmelden
+ctaText: "Zum Klavierimprovisationskurs anmelden"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Entdecken Sie die praktischen Fertigkeiten, die in Modern Piano Improvisation 2026 vermittelt werden.
   Beginnen Sie mit ein paar Notizen, entwickeln Sie Timing und Keyboard-Streichung und gehen Sie zu ausdrucksstarken

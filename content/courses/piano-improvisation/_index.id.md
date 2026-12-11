@@ -33,7 +33,7 @@ bioKicker: Kenali pengajarmu
 bioTitle: Belajar Improvisasi Piano dengan John Montgomery
 bioText: John Montgomery dari Softplanet Productions berpengalaman 30 tahun sebagai pemain, komponis, pengaransemen, dan pengajar.
   Latihannya membantu kamu mengenal keyboard, bermain dengan percaya diri, dan membuat musik secara spontan.
-ctaText: Lihat Kursus Lengkap dan Daftar di Udemy
+ctaText: "Daftar kursus improvisasi piano"
 audience:
 - Dewasa yang baru belajar atau kembali bermain dan ingin belajar secara fleksibel dari rumah.
 - Pemula yang ingin segera mulai membuat musik.

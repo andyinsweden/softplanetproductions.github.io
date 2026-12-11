@@ -49,7 +49,7 @@ bioTitle: Aprenda improvisação de piano com John Montgomery
 bioText: John Montgomery do Softplanet Productions traz trinta anos de experiência tocando, compondo, organizando e ensinando
   música. Sua abordagem prática ajuda alunos de piano a desenvolver confiança musical, entender o teclado e descobrir
   a liberdade de improvisação.
-ctaText: Veja o curso completo e inscrição no Udemy
+ctaText: "Inscreva-se no curso de improvisação no piano"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Descubra as habilidades práticas ensinadas no Modern Piano Improvisation 2026. Comece com algumas
   notas, desenvolva seu timing e fluência do teclado, e progrida para melodias expressivas, progressões de acordes e

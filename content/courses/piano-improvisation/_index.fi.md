@@ -49,7 +49,7 @@ bioTitle: Opi pianoimprovisaatio John Montgomery:llä
 bioText: John Montgomery Softplanet Productions tuo mukanaan kolmenkymmenen vuoden kokemuksen musiikin soittamisesta,
   säveltämisestä, järjestämisestä ja opettamisesta. Hänen käytännöllinen lähestymistapa auttaa piano-opiskelijoita kehittämään
   musiikillista itseluottamusta, ymmärtämään näppäimistöä ja löytämään improvisoinnin vapauden.
-ctaText: Katso koko kurssi ja ilmoittaudu Udemyssä
+ctaText: "Ilmoittaudu pianoimprovisaatiokurssille"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Tutustu Modern Piano Improvisation 2026:ssä opetettuihin käytännön taitoihin. Aloita muutamalla muistiinpanolla,
   kehitä ajoitusta ja näppäimistön sujuvuutta ja edistyä ilmentävä melodioita, sointukiertoa ja itsenäisesti liikkuvia

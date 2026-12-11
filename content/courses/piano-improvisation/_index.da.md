@@ -49,7 +49,7 @@ bioTitle: Lær Piano Improvisation med John Montgomery
 bioText: John Montgomery af Softplanet Productions bringer tredive års erfaring med at spille, komponere, arrangere og
   undervise musik. Hans praktiske tilgang hjælper klaverstuderende udvikle musikalsk tillid, forstå tastaturet og opdage
   friheden til improvisation.
-ctaText: Se hele kurset, og tilmeld dig på Udemy
+ctaText: "Tilmeld dig kurset i klaverimprovisation"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Oplev de praktiske færdigheder undervises i Modern Piano Improvisation 2026. Start med et par noter,
   udvikle din timing og tastatur fluency, og fremskridt til ekspressive melodier, akkord progressioner og uafhængigt

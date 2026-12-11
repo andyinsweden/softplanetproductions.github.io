@@ -47,7 +47,7 @@ bioKicker: Conoce a tu profesor de improvisación al piano
 bioTitle: Aprende a improvisar al piano con John Montgomery
 bioText: John Montgomery, de Softplanet Productions, lleva treinta años tocando, componiendo, haciendo arreglos y enseñando
   música. Su enfoque práctico te ayudará a familiarizarte con el teclado y a improvisar con confianza.
-ctaText: Ver el curso completo e inscribirme en Udemy
+ctaText: "Inscríbete en el curso de improvisación al piano"
 ctaUrl: https://www.udemy.com/course/modern-piano-improvisation-2026/?referralCode=E278D68B938351D04AD6
 courseOutlineIntro: Descubre las habilidades que aprenderás en Modern Piano Improvisation 2026. Empieza con unas pocas
   notas y practica el pulso hasta que puedas crear melodías, progresiones de acordes y patrones con manos independientes.
