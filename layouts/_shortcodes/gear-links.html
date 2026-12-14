@@ -3,8 +3,8 @@
 {{ range slice "/equipment" "/tutorials/yamaha-p45-p225-p525-compared" "/tools/chord-finder" "/about" "/partnerships" "/editorial-policy" "/contact" }}
   {{ with $p.Site.GetPage . }}
     {{ if ne .RelPermalink $p.RelPermalink }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
-  {{ else if and (eq $p.Lang "id") (in (slice "/about" "/tutorials/yamaha-p45-p225-p525-compared") .) }}
+  {{ else }}{{ if and (eq $p.Lang "id") (in (slice "/about" "/tutorials/yamaha-p45-p225-p525-compared") .) }}
     {{ $target := . }}{{ with (index $p.Site.Sites 0).GetPage $target }}<a hreflang="en" href="{{ .RelPermalink }}">{{ .Title }} (English)</a>{{ else }}{{ errorf "Missing English target %s" $target }}{{ end }}
-  {{ else }}{{ errorf "Missing equipment link %s (%s)" . $p.Lang }}{{ end }}
+  {{ else }}{{ errorf "Missing equipment link %s (%s)" . $p.Lang }}{{ end }}{{ end }}
 {{ end }}
 </div>
