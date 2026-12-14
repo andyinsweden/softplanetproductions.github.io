@@ -11,7 +11,13 @@
     "width": "宽度",
     "weight": "重量",
     "poly": "最大复音数",
-    "spec": "产品规格"
+    "spec": "产品规格",
+    "height": "高度",
+    "depth": "深度",
+    "voices": "预设音色",
+    "amps": "功放",
+    "speakers": "扬声器",
+    "phones": "耳机接口"
   }
 }
 

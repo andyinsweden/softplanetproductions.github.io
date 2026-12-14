@@ -11,7 +11,13 @@
     "width": "Bredde",
     "weight": "Vekt",
     "poly": "Maks. polyfoni",
-    "spec": "Spesifikasjoner"
+    "spec": "Spesifikasjoner",
+    "height": "Høyde",
+    "depth": "Dybde",
+    "voices": "Forhåndsinnstilte lyder",
+    "amps": "Forsterkere",
+    "speakers": "Høyttalere",
+    "phones": "Hodetelefonutganger"
   }
 }
 

@@ -11,7 +11,13 @@
     "width": "Breite",
     "weight": "Gewicht",
     "poly": "Max. Polyphonie",
-    "spec": "Technische Daten"
+    "spec": "Technische Daten",
+    "height": "Höhe",
+    "depth": "Tiefe",
+    "voices": "Preset-Klangfarben",
+    "amps": "Verstärker",
+    "speakers": "Lautsprecher",
+    "phones": "Kopfhörerausgänge"
   }
 }
 

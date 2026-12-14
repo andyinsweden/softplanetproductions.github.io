@@ -11,7 +11,13 @@
     "width": "Leveys",
     "weight": "Paino",
     "poly": "Polyfonia enintään",
-    "spec": "Tekniset tiedot"
+    "spec": "Tekniset tiedot",
+    "height": "Korkeus",
+    "depth": "Syvyys",
+    "voices": "Esiasetetut äänet",
+    "amps": "Vahvistimet",
+    "speakers": "Kaiuttimet",
+    "phones": "Kuulokelähdöt"
   }
 }
 

@@ -11,7 +11,13 @@
     "width": "Bredd",
     "weight": "Vikt",
     "poly": "Maximal polyfoni",
-    "spec": "Specifikationer"
+    "spec": "Specifikationer",
+    "height": "Höjd",
+    "depth": "Djup",
+    "voices": "Förinställda ljud",
+    "amps": "Förstärkare",
+    "speakers": "Högtalare",
+    "phones": "Hörlursutgångar"
   }
 }
 

@@ -11,7 +11,13 @@
     "width": "Szerokość",
     "weight": "Masa",
     "poly": "Maks. polifonia",
-    "spec": "Dane techniczne"
+    "spec": "Dane techniczne",
+    "height": "Wysokość",
+    "depth": "Głębokość",
+    "voices": "Fabryczne brzmienia",
+    "amps": "Wzmacniacze",
+    "speakers": "Głośniki",
+    "phones": "Wyjścia słuchawkowe"
   }
 }
 

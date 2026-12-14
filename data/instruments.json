@@ -13,7 +13,13 @@
       "https://europe.yamaha.com/en/files/P-45_119_H_P-45_540_540_tcm113-1712597.jpg",
       "https://europe.yamaha.com/en/files/388C268FAF7544598BD05921313DA257_12075_tcm113-1726634.jpg",
       "https://europe.yamaha.com/en/files/351BEC147BB642ACBC302A9D51515F37_12075_tcm113-1695230.jpg"
-    ]
+    ],
+    "height": 154,
+    "depth": 295,
+    "voices": "10",
+    "amps": "2 × 6 W",
+    "speakers": "2 × 12 cm",
+    "phones": 1
   },
   {
     "model": "P-225",
@@ -29,7 +35,13 @@
       "https://europe.yamaha.com/en/files/P-225B_p_0001_tcm113-2016756.jpg",
       "https://europe.yamaha.com/en/files/P-225B_b_0001_tcm113-2016766.jpg",
       "https://europe.yamaha.com/en/files/P-225B_a_0002_tcm113-2013244.jpg"
-    ]
+    ],
+    "height": 129,
+    "depth": 272,
+    "voices": "24",
+    "amps": "2 × 7 W",
+    "speakers": "2 × (12 × 8 cm + 5 cm)",
+    "phones": 2
   },
   {
     "model": "P-525",
@@ -45,6 +57,12 @@
       "https://europe.yamaha.com/en/files/P-525BK_p_0101_tcm113-2158613.jpg",
       "https://europe.yamaha.com/en/files/P-525BK_b_0001__tcm113-2158044.jpg",
       "https://europe.yamaha.com/en/files/P-525BK_o_0001_tcm113-2158452.jpg"
-    ]
+    ],
+    "height": 145,
+    "depth": 376,
+    "voices": "44 + 18 Drum/SFX + 480 XG",
+    "amps": "2 × (20 W + 6 W)",
+    "speakers": "2 × (12 × 6 cm + 2.5 cm)",
+    "phones": 2
   }
 ]

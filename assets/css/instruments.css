@@ -21,3 +21,8 @@
 .sp-gear dialog button{width:44px;height:44px;border-radius:50%;background:#162338;color:#fff;font-size:23px}
 .sp-gear .sp-close{position:absolute;top:10px;right:10px}
 @media(max-width:620px){.sp-gear .sp-piano{grid-template-columns:1fr}.sp-gallery a:first-child{aspect-ratio:1.9}}
+.sp-gear .sp-tech{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));margin:0;background:#e1e6ed;gap:1px;border-top:1px solid #e1e6ed}
+.sp-tech div{background:#fff;padding:.85rem 1.15rem;overflow-wrap:anywhere}
+.sp-gear .sp-tech :is(dt,dd){margin:0;padding:0;line-height:1.45;color:#182538}
+.sp-gear .sp-tech dt{font-size:.87rem;color:#506078}
+.sp-gear .sp-tech dd{font-weight:650;font-size:1rem}

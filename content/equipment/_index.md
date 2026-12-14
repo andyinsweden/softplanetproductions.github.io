@@ -11,7 +11,13 @@
     "width": "Width",
     "weight": "Weight",
     "poly": "Max. polyphony",
-    "spec": "Specifications"
+    "spec": "Specifications",
+    "height": "Height",
+    "depth": "Depth",
+    "voices": "Preset voices",
+    "amps": "Amplifiers",
+    "speakers": "Speakers",
+    "phones": "Headphone outputs"
   }
 }
 

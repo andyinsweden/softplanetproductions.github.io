@@ -24,7 +24,15 @@
 <dt>{{ $t.poly }}</dt><dd>{{ .poly }}</dd>
 </dl>
 <a class="sp-spec" data-instrument="{{ .model }}" href="{{ .url }}">{{ $t.spec }} ↗</a>
-</div></article>
+</div>
+<dl class="sp-tech">
+<div><dt>{{ $t.height }}</dt><dd dir="ltr">{{ .height }} mm</dd></div>
+<div><dt>{{ $t.depth }}</dt><dd dir="ltr">{{ .depth }} mm</dd></div>
+<div><dt>{{ $t.voices }}</dt><dd dir="ltr">{{ .voices }}</dd></div>
+<div><dt>{{ $t.amps }}</dt><dd dir="ltr">{{ .amps }}</dd></div>
+<div><dt>{{ $t.speakers }}</dt><dd dir="ltr">{{ .speakers }}</dd></div>
+<div><dt>{{ $t.phones }}</dt><dd dir="ltr">{{ .phones }}</dd></div>
+</dl></article>
 {{ end }}
 <dialog aria-label="{{ .Page.Title }}" dir="ltr"><button type="button" class="sp-close" aria-label="Esc">×</button><img alt=""><div><button type="button" aria-label="←">←</button><output aria-live="polite"></output><button type="button" aria-label="→">→</button></div></dialog>
 </div>

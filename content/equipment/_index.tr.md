@@ -11,7 +11,13 @@
     "width": "Genişlik",
     "weight": "Ağırlık",
     "poly": "Maks. polifoni",
-    "spec": "Teknik özellikler"
+    "spec": "Teknik özellikler",
+    "height": "Yükseklik",
+    "depth": "Derinlik",
+    "voices": "Hazır sesler",
+    "amps": "Amplifikatörler",
+    "speakers": "Hoparlörler",
+    "phones": "Kulaklık çıkışları"
   }
 }
 
