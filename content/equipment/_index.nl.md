@@ -11,7 +11,13 @@
     "width": "Breedte",
     "weight": "Gewicht",
     "poly": "Max. polyfonie",
-    "spec": "Specificaties"
+    "spec": "Specificaties",
+    "height": "Hoogte",
+    "depth": "Diepte",
+    "voices": "Voorgeprogrammeerde klanken",
+    "amps": "Versterkers",
+    "speakers": "Luidsprekers",
+    "phones": "Hoofdtelefoonuitgangen"
   }
 }
 

@@ -11,7 +11,13 @@
     "width": "Largura",
     "weight": "Peso",
     "poly": "Polifonia máxima",
-    "spec": "Ficha técnica"
+    "spec": "Ficha técnica",
+    "height": "Altura",
+    "depth": "Profundidade",
+    "voices": "Vozes predefinidas",
+    "amps": "Amplificadores",
+    "speakers": "Alto-falantes",
+    "phones": "Saídas para fones"
   }
 }
 

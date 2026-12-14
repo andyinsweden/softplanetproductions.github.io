@@ -11,7 +11,13 @@
     "width": "Šířka",
     "weight": "Hmotnost",
     "poly": "Max. polyfonie",
-    "spec": "Parametry"
+    "spec": "Parametry",
+    "height": "Výška",
+    "depth": "Hloubka",
+    "voices": "Přednastavené zvuky",
+    "amps": "Zesilovače",
+    "speakers": "Reproduktory",
+    "phones": "Sluchátkové výstupy"
   }
 }
 

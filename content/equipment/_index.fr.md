@@ -11,7 +11,13 @@
     "width": "Largeur",
     "weight": "Poids",
     "poly": "Polyphonie max.",
-    "spec": "Fiche technique"
+    "spec": "Fiche technique",
+    "height": "Hauteur",
+    "depth": "Profondeur",
+    "voices": "Sonorités préréglées",
+    "amps": "Amplificateurs",
+    "speakers": "Haut-parleurs",
+    "phones": "Sorties casque"
   }
 }
 

@@ -11,7 +11,13 @@
     "width": "Lățime",
     "weight": "Greutate",
     "poly": "Polifonie maximă",
-    "spec": "Specificații"
+    "spec": "Specificații",
+    "height": "Înălțime",
+    "depth": "Adâncime",
+    "voices": "Sunete presetate",
+    "amps": "Amplificatoare",
+    "speakers": "Difuzoare",
+    "phones": "Ieșiri pentru căști"
   }
 }
 

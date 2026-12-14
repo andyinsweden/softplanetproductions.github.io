@@ -11,7 +11,13 @@
     "width": "Lebar",
     "weight": "Berat",
     "poly": "Polifoni maks.",
-    "spec": "Spesifikasi"
+    "spec": "Spesifikasi",
+    "height": "Tinggi",
+    "depth": "Kedalaman",
+    "voices": "Suara preset",
+    "amps": "Amplifier",
+    "speakers": "Speaker",
+    "phones": "Keluaran headphone"
   }
 }
 

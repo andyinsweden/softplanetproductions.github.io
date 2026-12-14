@@ -11,7 +11,13 @@
     "width": "幅",
     "weight": "重量",
     "poly": "最大同時発音数",
-    "spec": "仕様"
+    "spec": "仕様",
+    "height": "高さ",
+    "depth": "奥行き",
+    "voices": "プリセット音色数",
+    "amps": "アンプ出力",
+    "speakers": "スピーカー",
+    "phones": "ヘッドホン端子"
   }
 }
 

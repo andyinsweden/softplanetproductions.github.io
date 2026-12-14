@@ -11,7 +11,13 @@
     "width": "너비",
     "weight": "무게",
     "poly": "최대 동시 발음 수",
-    "spec": "제품 사양"
+    "spec": "제품 사양",
+    "height": "높이",
+    "depth": "깊이",
+    "voices": "내장 음색",
+    "amps": "앰프 출력",
+    "speakers": "스피커",
+    "phones": "헤드폰 단자"
   }
 }
 

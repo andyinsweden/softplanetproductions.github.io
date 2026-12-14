@@ -11,7 +11,13 @@
     "width": "Szélesség",
     "weight": "Tömeg",
     "poly": "Max. polifónia",
-    "spec": "Műszaki adatok"
+    "spec": "Műszaki adatok",
+    "height": "Magasság",
+    "depth": "Mélység",
+    "voices": "Gyári hangszínek",
+    "amps": "Erősítők",
+    "speakers": "Hangszórók",
+    "phones": "Fejhallgató-kimenetek"
   }
 }
 
