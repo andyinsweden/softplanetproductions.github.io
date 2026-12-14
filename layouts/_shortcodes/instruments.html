@@ -7,7 +7,12 @@
 <article class="sp-piano">
 <div class="sp-gallery">
 {{ range $i, $photo := .photos }}
-<a href="{{ $photo }}" data-photo="{{ $i }}" aria-label="{{ $p.brand }} {{ $p.model }} · {{ add $i 1 }}/4"><img src="{{ $photo }}?impolicy=resize&amp;imwid={{ if eq $i 0 }}800{{ else }}280{{ end }}" alt="{{ $p.brand }} {{ $p.model }} · {{ add $i 1 }}/4" decoding="async" referrerpolicy="no-referrer" {{ if ne $i 0 }}loading="lazy"{{ end }}></a>
+{{ $asset := resources.GetRemote $photo }}
+{{ if not $asset }}{{ errorf "Missing Yamaha image %s" $photo }}{{ end }}
+{{ $full := $asset.Fit "1600x1200 webp q88" }}
+{{ $size := cond (eq $i 0) "800x600 webp q85" "280x210 webp q80" }}
+{{ $preview := $asset.Fit $size }}
+<a href="{{ $full.RelPermalink }}" data-photo="{{ $i }}" aria-label="{{ $p.brand }} {{ $p.model }} · {{ add $i 1 }}/4"><img src="{{ $preview.RelPermalink }}" alt="{{ $p.brand }} {{ $p.model }} · {{ add $i 1 }}/4" decoding="async" referrerpolicy="no-referrer" {{ if ne $i 0 }}loading="lazy"{{ end }}></a>
 {{ end }}
 </div>
 <div class="sp-facts">
