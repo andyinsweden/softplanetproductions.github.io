@@ -160,3 +160,8 @@
   name = "Επικοινωνία"
   pageRef = "contact"
   weight = 70
+
+[[main]]
+  name = "Εξοπλισμός"
+  pageRef = "equipment"
+  weight = 55

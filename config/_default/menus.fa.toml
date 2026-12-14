@@ -51,3 +51,8 @@
   name = "تماس"
   pageRef = "contact"
   weight = 70
+
+[[main]]
+  name = "تجهیزات"
+  pageRef = "equipment"
+  weight = 55

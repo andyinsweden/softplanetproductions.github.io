@@ -1,0 +1,8 @@
+<div class="sp-gear-links" style="display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;margin:2rem 0;padding-top:1rem;border-top:1px solid #8886">
+{{ $p := .Page }}
+{{ range slice "/equipment" "/tutorials/yamaha-p45-p225-p525-compared" "/tools/chord-finder" "/about" "/partnerships" "/editorial-policy" "/contact" }}
+  {{ with $p.Site.GetPage . }}
+    {{ if ne .RelPermalink $p.RelPermalink }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+  {{ else }}{{ errorf "Missing equipment link %s (%s)" . $p.Lang }}{{ end }}
+{{ end }}
+</div>

@@ -1,0 +1,23 @@
+.sp-gear{display:grid;gap:1.25rem;color:#172131}
+.sp-gear .sp-piano{display:grid;grid-template-columns:1.3fr 1fr;background:#fff;border-radius:18px;overflow:hidden;border:1px solid #8994a355}
+.sp-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;padding:12px;align-content:center}
+.sp-gallery a{position:relative;display:grid;place-items:center;cursor:zoom-in;border:1px solid #dfe4ea;border-radius:10px;overflow:hidden;aspect-ratio:1.65}
+.sp-gallery a:first-child{grid-column:1/-1;aspect-ratio:1.45;border-color:transparent}
+.sp-gallery a:first-child:after{content:"＋";position:absolute;bottom:5px;right:5px;background:#192030;color:white;font:22px/32px sans-serif;text-align:center;width:32px;border-radius:50%}
+.sp-gallery img,.sp-gear dialog img{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;margin:0!important;box-shadow:none;border:0;border-radius:0}
+.sp-gallery a:hover,.sp-gallery a:focus-visible{outline:2px solid #d97706}
+.sp-facts{background:#f3f5f8;padding:1.2rem;align-self:stretch;display:flex;flex-direction:column;justify-content:center;overflow-wrap:anywhere}
+.sp-facts small{color:#78500a;font-weight:750;letter-spacing:.075em}
+.sp-gear .sp-facts h2{margin:.25rem 0;color:#101827;font-size:1.85rem}
+.sp-gear .sp-facts dl{margin:.5rem 0 1rem;display:grid;grid-template-columns:1fr auto;gap:.25rem .6rem;font-size:.95rem}
+.sp-gear .sp-facts :is(dt,dd){margin:0;padding:0;color:#202b3d}
+.sp-gear .sp-facts dd{font-weight:bold;text-align:end}
+.sp-gear a.sp-spec{background:#ffbb35;color:#171c28;text-align:center;text-decoration:none;padding:.62rem;border-radius:9px;font-weight:750}
+.sp-gear a.sp-spec:hover{background:#ffcf74}
+.sp-gear dialog{width:min(92vw,1050px);padding:0;border:none;border-radius:15px;background:white;color:#162338;margin:auto}
+.sp-gear dialog::backdrop{background:#040916dc}
+.sp-gear dialog img{position:static;height:65vh;display:block}
+.sp-gear dialog div{display:flex;align-items:center;justify-content:space-between;padding:10px;background:#edf1f6}
+.sp-gear dialog button{width:44px;height:44px;border-radius:50%;background:#162338;color:#fff;font-size:23px}
+.sp-gear .sp-close{position:absolute;top:10px;right:10px}
+@media(max-width:620px){.sp-gear .sp-piano{grid-template-columns:1fr}.sp-gallery a:first-child{aspect-ratio:1.9}}

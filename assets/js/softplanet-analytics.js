@@ -21,6 +21,9 @@
       if (!link) return;
       try {
         const url = new URL(link.href);
+        if (link.dataset.instrument && url.hostname === "europe.yamaha.com") {
+          window.dataLayer.push({event:"equipment_click",product_model:link.dataset.instrument,link_type:"manufacturer",link_url:url.origin+url.pathname,page_path:location.pathname,page_language:document.documentElement.lang});
+        }
         if (url.hostname === "www.udemy.com" && url.pathname.startsWith("/course/modern-piano-improvisation-2026/")) {
           window.dataLayer.push({event:"udemy_click",link_url:url.origin+url.pathname,page_path:location.pathname});
         }
