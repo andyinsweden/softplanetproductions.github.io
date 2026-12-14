@@ -19,7 +19,8 @@
     "voices": "10",
     "amps": "2 × 6 W",
     "speakers": "2 × 12 cm",
-    "phones": 1
+    "phones": 1,
+    "shop": "https://www.thomann.de/gb/yamaha_p_45_b.htm"
   },
   {
     "model": "P-225",
@@ -41,7 +42,8 @@
     "voices": "24",
     "amps": "2 × 7 W",
     "speakers": "2 × (12 × 8 cm + 5 cm)",
-    "phones": 2
+    "phones": 2,
+    "shop": "https://www.thomann.de/gb/yamaha_p_225_b.htm"
   },
   {
     "model": "P-525",
@@ -63,6 +65,7 @@
     "voices": "44 + 18 Drum/SFX + 480 XG",
     "amps": "2 × (20 W + 6 W)",
     "speakers": "2 × (12 × 6 cm + 2.5 cm)",
-    "phones": 2
+    "phones": 2,
+    "shop": "https://www.thomann.de/gb/yamaha_p_525_b.htm"
   }
 ]

@@ -18,6 +18,30 @@
     "amps": "Erősítők",
     "speakers": "Hangszórók",
     "phones": "Fejhallgató-kimenetek"
+  },
+  "guide": {
+    "best": "Ideális",
+    "plus": "Előny",
+    "minus": "Hátrány",
+    "use": [
+      "Egyéni gyakorláshoz",
+      "Közös órákhoz",
+      "Haladó repertoárhoz"
+    ],
+    "one": "Csak egy fejhallgató-kimenet",
+    "heavy": "Közel kétszer olyan nehéz, mint a P-225",
+    "private": "Saját privát értékelés",
+    "criteria": [
+      "Hangzás",
+      "Billentés",
+      "Kezdőbarát használat",
+      "Hordozhatóság",
+      "Ár-érték arány"
+    ],
+    "avg": "Átlag",
+    "reset": "Törlés",
+    "shop": "Termék és vélemények",
+    "store": "Bolti értékelések"
   }
 }
 

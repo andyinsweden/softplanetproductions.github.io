@@ -18,6 +18,30 @@
     "amps": "Amplificatori",
     "speakers": "Altoparlanti",
     "phones": "Uscite cuffie"
+  },
+  "guide": {
+    "best": "Ideale per",
+    "plus": "Vantaggio",
+    "minus": "Limite",
+    "use": [
+      "Studio individuale",
+      "Lezioni a due",
+      "Repertorio avanzato"
+    ],
+    "one": "Una sola uscita cuffie",
+    "heavy": "Quasi il doppio del peso del P-225",
+    "private": "La tua valutazione privata",
+    "criteria": [
+      "Suono",
+      "Meccanica",
+      "Facilità per principianti",
+      "Portabilità",
+      "Qualità-prezzo"
+    ],
+    "avg": "Media",
+    "reset": "Azzera",
+    "shop": "Prodotto e recensioni",
+    "store": "Recensioni del negozio"
   }
 }
 

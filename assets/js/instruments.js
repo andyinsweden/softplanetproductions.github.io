@@ -24,3 +24,20 @@ document.querySelectorAll('.sp-gear').forEach(root=>{
     if(e.key==='ArrowLeft')prev.click();
   });
 });
+document.querySelectorAll('.sp-score').forEach(panel=>{
+ const form=panel.querySelector('form'), out=panel.querySelector('output');
+ const initial=out.textContent,groups=[...form.querySelectorAll('[role=radiogroup]')];
+ function update(){
+  let total=0,count=0;
+  groups.forEach(group=>{
+   const value=Number(group.querySelector(':checked')?.value||0);
+   if(value){total+=value;count++}
+   group.querySelectorAll('label span').forEach((star,i)=>star.textContent=i<value?'★':'☆');
+  });
+  out.textContent=initial.replace('—',count===groups.length?(total/count).toFixed(1):'—')+(count&&count<groups.length?' ('+count+'/'+groups.length+')':'');
+ }
+ form.addEventListener('change',update);
+ form.addEventListener('reset',()=>queueMicrotask(update));
+ form.addEventListener('submit',e=>e.preventDefault());
+ panel.hidden=false;update();
+});

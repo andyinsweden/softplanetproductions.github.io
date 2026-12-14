@@ -18,6 +18,30 @@
     "amps": "Amplifier",
     "speakers": "Speaker",
     "phones": "Keluaran headphone"
+  },
+  "guide": {
+    "best": "Cocok untuk",
+    "plus": "Kelebihan",
+    "minus": "Kekurangan",
+    "use": [
+      "Latihan mandiri",
+      "Belajar berdua",
+      "Repertoar tingkat lanjut"
+    ],
+    "one": "Hanya satu keluaran headphone",
+    "heavy": "Hampir dua kali berat P-225",
+    "private": "Penilaian pribadi Anda",
+    "criteria": [
+      "Suara",
+      "Mekanisme tuts",
+      "Kemudahan bagi pemula",
+      "Portabilitas",
+      "Nilai beli"
+    ],
+    "avg": "Rata-rata",
+    "reset": "Atur ulang",
+    "shop": "Produk dan ulasan",
+    "store": "Ulasan toko"
   }
 }
 

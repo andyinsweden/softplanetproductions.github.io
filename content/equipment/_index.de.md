@@ -18,6 +18,30 @@
     "amps": "Verstärker",
     "speakers": "Lautsprecher",
     "phones": "Kopfhörerausgänge"
+  },
+  "guide": {
+    "best": "Ideal für",
+    "plus": "Vorteil",
+    "minus": "Nachteil",
+    "use": [
+      "Allein üben",
+      "Gemeinsamen Unterricht",
+      "Anspruchsvolles Repertoire"
+    ],
+    "one": "Nur ein Kopfhöreranschluss",
+    "heavy": "Fast doppelt so schwer wie das P-225",
+    "private": "Deine private Bewertung",
+    "criteria": [
+      "Klang",
+      "Tastaturmechanik",
+      "Einsteigerfreundlichkeit",
+      "Tragbarkeit",
+      "Preis-Leistung"
+    ],
+    "avg": "Mittelwert",
+    "reset": "Zurücksetzen",
+    "shop": "Produkt und Kundenbewertungen",
+    "store": "Händlerbewertungen"
   }
 }
 

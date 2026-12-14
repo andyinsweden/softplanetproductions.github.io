@@ -18,6 +18,30 @@
     "amps": "Forsterkere",
     "speakers": "Høyttalere",
     "phones": "Hodetelefonutganger"
+  },
+  "guide": {
+    "best": "Best til",
+    "plus": "Fordel",
+    "minus": "Ulempe",
+    "use": [
+      "Egenøving",
+      "Felles undervisning",
+      "Avansert repertoar"
+    ],
+    "one": "Bare én hodetelefonutgang",
+    "heavy": "Nesten dobbelt så tungt som P-225",
+    "private": "Din private vurdering",
+    "criteria": [
+      "Lyd",
+      "Anslag",
+      "Nybegynnervennlighet",
+      "Bærbarhet",
+      "Verdi for pengene"
+    ],
+    "avg": "Gjennomsnitt",
+    "reset": "Nullstill",
+    "shop": "Produkt og kundeomtaler",
+    "store": "Butikkomtaler"
   }
 }
 

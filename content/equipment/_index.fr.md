@@ -18,6 +18,30 @@
     "amps": "Amplificateurs",
     "speakers": "Haut-parleurs",
     "phones": "Sorties casque"
+  },
+  "guide": {
+    "best": "Idéal pour",
+    "plus": "Atout",
+    "minus": "Limite",
+    "use": [
+      "Le travail individuel",
+      "Les cours à deux",
+      "Le répertoire avancé"
+    ],
+    "one": "Une seule sortie casque",
+    "heavy": "Presque deux fois le poids du P-225",
+    "private": "Votre évaluation privée",
+    "criteria": [
+      "Son",
+      "Toucher",
+      "Adaptation aux débutants",
+      "Portabilité",
+      "Rapport qualité-prix"
+    ],
+    "avg": "Moyenne",
+    "reset": "Réinitialiser",
+    "shop": "Produit et avis clients",
+    "store": "Avis sur le vendeur"
   }
 }
 

@@ -2,7 +2,8 @@
 {{ $css := resources.Get "css/instruments.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 <div class="sp-gear">
-{{ range hugo.Data.instruments }}
+{{ $g := .Page.Params.guide }}
+{{ range $n, $instrument := hugo.Data.instruments }}
 {{ $p := . }}
 <article class="sp-piano">
 <div class="sp-gallery">
@@ -32,7 +33,21 @@
 <div><dt>{{ $t.amps }}</dt><dd dir="ltr">{{ .amps }}</dd></div>
 <div><dt>{{ $t.speakers }}</dt><dd dir="ltr">{{ .speakers }}</dd></div>
 <div><dt>{{ $t.phones }}</dt><dd dir="ltr">{{ .phones }}</dd></div>
-</dl></article>
+</dl>
+<section class="sp-choice">
+<strong>{{ $g.best }}</strong> · {{ index $g.use $n }}
+<div class="sp-trade"><div><b>＋ {{ $g.plus }}</b><br>{{ if eq $n 0 }}{{ .keys }} {{ $t.keys }} · GHS · {{ .kg }} kg{{ else if eq $n 1 }}{{ $t.phones }} × 2 · {{ $t.depth }} 272 mm{{ else }}GrandTouch-S · Yamaha CFX &amp; Bösendorfer Imperial{{ end }}</div>
+<div><b>− {{ $g.minus }}</b><br>{{ if eq $n 0 }}{{ $g.one }}{{ else if eq $n 1 }}{{ $t.poly }} · <bdi>P-225 (192) &lt; P-525 (256)</bdi>{{ else }}{{ $g.heavy }}{{ end }}</div></div>
+<details class="sp-score" hidden>
+<summary>{{ $g.private }} <output aria-live="polite">{{ $g.avg }} — / 5</output></summary>
+<form autocomplete="off">
+{{ range $j,$label := $g.criteria }}
+<div role="radiogroup" aria-label="{{ $label }}"><span>{{ $label }}</span><div dir="ltr">
+{{ range seq 5 }}<label><input type="radio" name="score-{{ $n }}-{{ $j }}" value="{{ . }}" aria-label="{{ . }} / 5"><span aria-hidden="true">☆</span></label>{{ end }}
+</div></div>{{ end }}
+<button type="reset">{{ $g.reset }}</button></form></details>
+<div class="sp-retail"><a href="{{ .shop }}">Thomann UK · {{ $g.shop }} ↗</a><a href="https://www.trustpilot.com/review/www.thomann.de">Trustpilot · {{ $g.store }} (Thomann) ↗</a></div>
+</section></article>
 {{ end }}
 <dialog aria-label="{{ .Page.Title }}" dir="ltr"><button type="button" class="sp-close" aria-label="Esc">×</button><img alt=""><div><button type="button" aria-label="←">←</button><output aria-live="polite"></output><button type="button" aria-label="→">→</button></div></dialog>
 </div>
