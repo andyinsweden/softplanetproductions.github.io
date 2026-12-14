@@ -37,7 +37,7 @@ document.querySelectorAll('.sp-score').forEach(panel=>{
   out.textContent=initial.replace('—',count===groups.length?(total/count).toFixed(1):'—')+(count&&count<groups.length?' ('+count+'/'+groups.length+')':'');
  }
  form.addEventListener('change',update);
- form.addEventListener('reset',()=>queueMicrotask(update));
+ form.addEventListener('reset',()=>requestAnimationFrame(update));
  form.addEventListener('submit',e=>e.preventDefault());
  panel.hidden=false;update();
 });
