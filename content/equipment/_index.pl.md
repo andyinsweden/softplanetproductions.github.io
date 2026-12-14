@@ -18,6 +18,30 @@
     "amps": "Wzmacniacze",
     "speakers": "Głośniki",
     "phones": "Wyjścia słuchawkowe"
+  },
+  "guide": {
+    "best": "Najlepszy do",
+    "plus": "Zaleta",
+    "minus": "Wada",
+    "use": [
+      "Samodzielnych ćwiczeń",
+      "Wspólnych lekcji",
+      "Trudnego repertuaru"
+    ],
+    "one": "Tylko jedno wyjście słuchawkowe",
+    "heavy": "Prawie dwa razy cięższy niż P-225",
+    "private": "Twoja prywatna ocena",
+    "criteria": [
+      "Brzmienie",
+      "Mechanika klawiatury",
+      "Łatwość dla początkujących",
+      "Mobilność",
+      "Stosunek jakości do ceny"
+    ],
+    "avg": "Średnia",
+    "reset": "Wyczyść",
+    "shop": "Produkt i opinie",
+    "store": "Opinie o sklepie"
   }
 }
 

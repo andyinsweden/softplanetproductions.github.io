@@ -18,6 +18,30 @@
     "amps": "Amplifikatörler",
     "speakers": "Hoparlörler",
     "phones": "Kulaklık çıkışları"
+  },
+  "guide": {
+    "best": "İdeal kullanım",
+    "plus": "Avantaj",
+    "minus": "Dezavantaj",
+    "use": [
+      "Bireysel çalışma",
+      "Birlikte ders",
+      "İleri repertuvar"
+    ],
+    "one": "Tek kulaklık çıkışı",
+    "heavy": "P-225’in neredeyse iki katı ağırlıkta",
+    "private": "Özel değerlendirmeniz",
+    "criteria": [
+      "Ses",
+      "Tuş mekanizması",
+      "Yeni başlayanlara uygunluk",
+      "Taşınabilirlik",
+      "Fiyat performans"
+    ],
+    "avg": "Ortalama",
+    "reset": "Sıfırla",
+    "shop": "Ürün ve yorumlar",
+    "store": "Mağaza yorumları"
   }
 }
 

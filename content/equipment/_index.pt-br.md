@@ -18,6 +18,30 @@
     "amps": "Amplificadores",
     "speakers": "Alto-falantes",
     "phones": "Saídas para fones"
+  },
+  "guide": {
+    "best": "Ideal para",
+    "plus": "Vantagem",
+    "minus": "Limitação",
+    "use": [
+      "Estudo individual",
+      "Aulas em dupla",
+      "Repertório avançado"
+    ],
+    "one": "Só uma saída para fones",
+    "heavy": "Quase o dobro do peso do P-225",
+    "private": "Sua avaliação privada",
+    "criteria": [
+      "Som",
+      "Ação das teclas",
+      "Facilidade para iniciantes",
+      "Portabilidade",
+      "Custo-benefício"
+    ],
+    "avg": "Média",
+    "reset": "Limpar",
+    "shop": "Produto e avaliações",
+    "store": "Avaliações da loja"
   }
 }
 

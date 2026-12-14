@@ -18,6 +18,30 @@
     "amps": "Forstærkere",
     "speakers": "Højttalere",
     "phones": "Hovedtelefonudgange"
+  },
+  "guide": {
+    "best": "Bedst til",
+    "plus": "Fordel",
+    "minus": "Ulempe",
+    "use": [
+      "Soloøvelse",
+      "Fælles undervisning",
+      "Avanceret repertoire"
+    ],
+    "one": "Kun ét hovedtelefonstik",
+    "heavy": "Næsten dobbelt så tungt som P-225",
+    "private": "Din private vurdering",
+    "criteria": [
+      "Lyd",
+      "Anslag",
+      "Begyndervenlighed",
+      "Transportvenlighed",
+      "Værdi for pengene"
+    ],
+    "avg": "Gennemsnit",
+    "reset": "Nulstil",
+    "shop": "Produkt og kundeanmeldelser",
+    "store": "Butiksanmeldelser"
   }
 }
 

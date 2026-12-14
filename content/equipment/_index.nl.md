@@ -18,6 +18,30 @@
     "amps": "Versterkers",
     "speakers": "Luidsprekers",
     "phones": "Hoofdtelefoonuitgangen"
+  },
+  "guide": {
+    "best": "Ideaal voor",
+    "plus": "Voordeel",
+    "minus": "Nadeel",
+    "use": [
+      "Zelfstandig oefenen",
+      "Samen les volgen",
+      "Gevorderd repertoire"
+    ],
+    "one": "Eén hoofdtelefoonaansluiting",
+    "heavy": "Bijna twee keer zo zwaar als de P-225",
+    "private": "Je privébeoordeling",
+    "criteria": [
+      "Klank",
+      "Aanslag",
+      "Beginnersgemak",
+      "Draagbaarheid",
+      "Prijs-kwaliteit"
+    ],
+    "avg": "Gemiddelde",
+    "reset": "Wissen",
+    "shop": "Product en klantrecensies",
+    "store": "Winkelbeoordelingen"
   }
 }
 

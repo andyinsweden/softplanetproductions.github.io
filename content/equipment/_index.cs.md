@@ -18,6 +18,30 @@
     "amps": "Zesilovače",
     "speakers": "Reproduktory",
     "phones": "Sluchátkové výstupy"
+  },
+  "guide": {
+    "best": "Nejlepší pro",
+    "plus": "Výhoda",
+    "minus": "Nevýhoda",
+    "use": [
+      "Samostatné cvičení",
+      "Společné lekce",
+      "Náročný repertoár"
+    ],
+    "one": "Jen jeden sluchátkový výstup",
+    "heavy": "Téměř dvojnásobná hmotnost oproti P-225",
+    "private": "Vaše soukromé hodnocení",
+    "criteria": [
+      "Zvuk",
+      "Mechanika",
+      "Vhodnost pro začátečníky",
+      "Přenosnost",
+      "Poměr ceny a výkonu"
+    ],
+    "avg": "Průměr",
+    "reset": "Vymazat",
+    "shop": "Produkt a recenze",
+    "store": "Recenze obchodu"
   }
 }
 

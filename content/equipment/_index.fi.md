@@ -18,6 +18,30 @@
     "amps": "Vahvistimet",
     "speakers": "Kaiuttimet",
     "phones": "Kuulokelähdöt"
+  },
+  "guide": {
+    "best": "Sopii parhaiten",
+    "plus": "Etu",
+    "minus": "Haitta",
+    "use": [
+      "Itsenäiseen harjoitteluun",
+      "Yhteisille tunneille",
+      "Vaativaan ohjelmistoon"
+    ],
+    "one": "Vain yksi kuulokeliitäntä",
+    "heavy": "Lähes kaksi kertaa P-225:n painoinen",
+    "private": "Oma yksityinen arviosi",
+    "criteria": [
+      "Ääni",
+      "Kosketus",
+      "Sopivuus aloittelijalle",
+      "Kannettavuus",
+      "Hinta-laatusuhde"
+    ],
+    "avg": "Keskiarvo",
+    "reset": "Nollaa",
+    "shop": "Tuote ja asiakasarviot",
+    "store": "Myyjän arvostelut"
   }
 }
 
