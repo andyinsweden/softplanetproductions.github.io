@@ -1,0 +1,27 @@
+{{ $t := .Page.Params.labels }}
+{{ $css := resources.Get "css/instruments.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<div class="sp-gear">
+{{ range hugo.Data.instruments }}
+{{ $p := . }}
+<article class="sp-piano">
+<div class="sp-gallery">
+{{ range $i, $photo := .photos }}
+<a href="{{ $photo }}" data-photo="{{ $i }}" aria-label="{{ $p.brand }} {{ $p.model }} · {{ add $i 1 }}/4"><img src="{{ $photo }}?impolicy=resize&amp;imwid={{ if eq $i 0 }}800{{ else }}280{{ end }}" alt="{{ $p.brand }} {{ $p.model }} · {{ add $i 1 }}/4" decoding="async" referrerpolicy="no-referrer" {{ if ne $i 0 }}loading="lazy"{{ end }}></a>
+{{ end }}
+</div>
+<div class="sp-facts">
+<small>YAMAHA · {{ .action }}</small><h2 dir="ltr">{{ .model }}</h2>
+<dl>
+<dt>{{ $t.keys }}</dt><dd>{{ .keys }}</dd>
+<dt>{{ $t.width }}</dt><dd dir="ltr">{{ .width }} mm</dd>
+<dt>{{ $t.weight }}</dt><dd dir="ltr">{{ .kg }} kg</dd>
+<dt>{{ $t.poly }}</dt><dd>{{ .poly }}</dd>
+</dl>
+<a class="sp-spec" data-instrument="{{ .model }}" href="{{ .url }}">{{ $t.spec }} ↗</a>
+</div></article>
+{{ end }}
+<dialog aria-label="{{ .Page.Title }}" dir="ltr"><button type="button" class="sp-close" aria-label="Esc">×</button><img alt=""><div><button type="button" aria-label="←">←</button><output aria-live="polite"></output><button type="button" aria-label="→">→</button></div></dialog>
+</div>
+{{ $js := resources.Get "js/instruments.js" | minify | fingerprint }}
+<script defer src="{{ $js.RelPermalink }}"></script>

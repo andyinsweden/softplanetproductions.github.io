@@ -162,3 +162,8 @@
   name = "Kontakt"
   pageRef = "contact"
   weight = 70
+
+[[main]]
+  name = "Ausrüstung"
+  pageRef = "equipment"
+  weight = 55

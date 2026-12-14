@@ -160,3 +160,8 @@
   name = "문의"
   pageRef = "contact"
   weight = 70
+
+[[main]]
+  name = "장비"
+  pageRef = "equipment"
+  weight = 55

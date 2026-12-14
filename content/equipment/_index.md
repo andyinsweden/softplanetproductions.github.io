@@ -1,0 +1,22 @@
+{
+  "title": "Digital piano comparison",
+  "description": "Yamaha P-45, P-225, P-525 · Play the same passage softly on each piano. For a small room, measure the space for the stand and bench as well.",
+  "translationKey": "equipment",
+  "showTableOfContents": false,
+  "showAuthor": false,
+  "showPagination": false,
+  "showReadingTime": false,
+  "labels": {
+    "keys": "Keys",
+    "width": "Width",
+    "weight": "Weight",
+    "poly": "Max. polyphony",
+    "spec": "Specifications"
+  }
+}
+
+Play the same passage softly on each piano. For a small room, measure the space for the stand and bench as well.
+
+{{< instruments >}}
+
+{{< gear-links >}}

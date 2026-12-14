@@ -162,3 +162,8 @@
   name = "お問い合わせ"
   pageRef = "contact"
   weight = 70
+
+[[main]]
+  name = "機材"
+  pageRef = "equipment"
+  weight = 55

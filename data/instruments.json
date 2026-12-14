@@ -1,0 +1,50 @@
+[
+  {
+    "model": "P-45",
+    "brand": "Yamaha",
+    "keys": 88,
+    "action": "GHS",
+    "width": 1326,
+    "kg": 11.5,
+    "poly": 64,
+    "url": "https://europe.yamaha.com/en/musical-instruments/pianos/products/p-series/p-45/specs.html",
+    "photos": [
+      "https://europe.yamaha.com/en/files/00E1B896FB5D43E1AF0672769068E852_12075_tcm113-1701919.jpg",
+      "https://europe.yamaha.com/en/files/P-45_119_H_P-45_540_540_tcm113-1712597.jpg",
+      "https://europe.yamaha.com/en/files/388C268FAF7544598BD05921313DA257_12075_tcm113-1726634.jpg",
+      "https://europe.yamaha.com/en/files/351BEC147BB642ACBC302A9D51515F37_12075_tcm113-1695230.jpg"
+    ]
+  },
+  {
+    "model": "P-225",
+    "brand": "Yamaha",
+    "keys": 88,
+    "action": "GHC",
+    "width": 1326,
+    "kg": 11.5,
+    "poly": 192,
+    "url": "https://europe.yamaha.com/en/musical-instruments/pianos/products/p-series/p-225/specs.html",
+    "photos": [
+      "https://europe.yamaha.com/en/files/P-225B_a_0003_tcm113-2016767.jpg",
+      "https://europe.yamaha.com/en/files/P-225B_p_0001_tcm113-2016756.jpg",
+      "https://europe.yamaha.com/en/files/P-225B_b_0001_tcm113-2016766.jpg",
+      "https://europe.yamaha.com/en/files/P-225B_a_0002_tcm113-2013244.jpg"
+    ]
+  },
+  {
+    "model": "P-525",
+    "brand": "Yamaha",
+    "keys": 88,
+    "action": "GrandTouch-S",
+    "width": 1336,
+    "kg": 22,
+    "poly": 256,
+    "url": "https://europe.yamaha.com/en/musical-instruments/pianos/products/p-series/p-525/specs.html",
+    "photos": [
+      "https://europe.yamaha.com/en/files/P-525BK_a_0102_tcm113-2158696.jpg",
+      "https://europe.yamaha.com/en/files/P-525BK_p_0101_tcm113-2158613.jpg",
+      "https://europe.yamaha.com/en/files/P-525BK_b_0001__tcm113-2158044.jpg",
+      "https://europe.yamaha.com/en/files/P-525BK_o_0001_tcm113-2158452.jpg"
+    ]
+  }
+]

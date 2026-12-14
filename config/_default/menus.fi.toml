@@ -162,3 +162,8 @@
   name = "Yhteystiedot"
   pageRef = "contact"
   weight = 70
+
+[[main]]
+  name = "Laitteet"
+  pageRef = "equipment"
+  weight = 55
