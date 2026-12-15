@@ -1,4 +1,6 @@
 {{ $key := getenv "HUGO_TURNSTILE_SITE_KEY" | default "0x4AAAAAAGedI6jFwE7_0VDN" }}
+{{ $sibelius := false }}
+{{ if .Params }}{{ $sibelius = eq (.Get 0) "sibelius" }}{{ end }}
 {{ $lang := site.Language.Lang }}
 {{ $text := index (transform.Unmarshal (readFile "data/contactform.json")) $lang }}
 {{ if not $text }}{{ errorf "Missing feedback translations for %s" $lang }}{{ end }}
@@ -14,11 +16,23 @@
 .sp-contact small{display:block;margin-top:1rem;opacity:.85}
 .sp-contact .cf-turnstile{margin-top:1rem}
 </style>
-<form class="sp-contact" action="/api/feedback" method="post" data-success="{{ $text.success }}" data-error="{{ $text.error }}" data-limited="{{ $text.limited }}">
+<form class="sp-contact" action="/api/feedback" method="post" data-success="{{ if $sibelius }}Your quote enquiry has been received. Thank you!{{ else }}{{ $text.success }}{{ end }}" data-error="{{ if $sibelius }}Please check your details and the security check, then try again. Alternatively, call 07800 754428.{{ else }}{{ $text.error }}{{ end }}" data-limited="{{ $text.limited }}">
   <label for="feedback-name">{{ $text.name }}</label>
   <input id="feedback-name" name="name" autocomplete="name" maxlength="100" required>
   <label for="feedback-email">{{ $text.email }}</label>
   <input id="feedback-email" name="email" type="email" dir="ltr" autocomplete="email" maxlength="254" required>
+  {{ if $sibelius }}
+  <input type="hidden" name="subject" value="sibelius">
+  <input type="hidden" name="enquiry_type" value="site-licence">
+  <label for="feedback-school">School or college name</label>
+  <input id="feedback-school" name="school" autocomplete="organization" maxlength="180" required>
+  <label for="feedback-seats">Number of seats (if known)</label>
+  <input id="feedback-seats" name="seats" type="number" min="1" max="99999" step="1" inputmode="numeric">
+  <label for="feedback-platform">Computer platform</label>
+  <select id="feedback-platform" name="platform"><option value="">Select if known</option><option>Windows</option><option>Mac</option><option>Both</option><option>Not sure</option></select>
+  <label for="feedback-requirement">What do you need?</label>
+  <select id="feedback-requirement" name="requirement"><option value="">Select if known</option><option>New licence</option><option>Additional seats</option><option>Upgrade or renewal</option><option>Installation support</option><option>Not sure</option></select>
+  {{ else }}
   <label for="feedback-subject">{{ $text.subject }}</label>
   <select id="feedback-subject" name="subject" required>
     <option value="">—</option>
@@ -30,11 +44,12 @@
     <option value="feedback">{{ $text.feedback }}</option>
     <option value="other">{{ $text.other }}</option>
   </select>
-  <label for="feedback-message">{{ $text.message }}</label>
-  <textarea id="feedback-message" name="message" minlength="5" maxlength="3000" rows="6" required></textarea>
+  {{ end }}
+  <label for="feedback-message">{{ if $sibelius }}Tell us about your requirements{{ else }}{{ $text.message }}{{ end }}</label>
+  <textarea id="feedback-message" name="message" minlength="5" maxlength="{{ if $sibelius }}2400{{ else }}3000{{ end }}" rows="6" {{ if $sibelius }}placeholder="Existing Sibelius version, licence type, network setup or other details…"{{ end }} required></textarea>
   <div class="sp-trap" aria-hidden="true"><label for="feedback-website">URL</label><input id="feedback-website" name="website" tabindex="-1" autocomplete="off"></div>
   <div class="cf-turnstile" data-sitekey="{{ $key }}" data-action="feedback" data-theme="auto" data-size="compact" data-appearance="interaction-only"></div>
-  <button type="submit" disabled>{{ $text.send }}</button>
+  <button type="submit" disabled>{{ if $sibelius }}Request a quote{{ else }}{{ $text.send }}{{ end }}</button>
   <small>{{ $text.privacy }}</small>
   <p role="status" aria-live="polite"></p>
 </form>

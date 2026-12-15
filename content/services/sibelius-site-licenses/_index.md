@@ -93,6 +93,9 @@ showTableOfContents: false
 
 <section class="sibelius-section" id="sibelius-enquiry">
   <h2>Request a Sibelius site licence quote</h2>
-  <p>Tell us what your music department needs and we’ll review your licensing and installation options. You can also <a class="sibelius-text-link" href="https://docs.google.com/forms/d/e/1FAIpQLSet80y3qktK3Kx-vdTzeHHoMSnD7-uHmNCg_EKTvHphk7t1Bg/viewform" target="_blank" rel="noopener noreferrer">open the Sibelius enquiry form directly</a>.</p>
-  <iframe loading="lazy" style="display:block;max-width:100%;border:0" src="https://docs.google.com/forms/d/e/1FAIpQLSet80y3qktK3Kx-vdTzeHHoMSnD7-uHmNCg_EKTvHphk7t1Bg/viewform?embedded=true" title="Sibelius site licence enquiry form" width="640" height="1279">Loading…</iframe>
+  <p>Tell us what your music department needs and we’ll review your licensing and installation options. You can also call <a class="sibelius-text-link" href="tel:07800754428">07800 754428</a> if you need assistance.</p>
+
+{{< native-feedback sibelius >}}
+
+
 </section>
