@@ -21,7 +21,13 @@ export async function onRequestPost({request,env}){
   }catch{return reply(400);}
   const fields=new URLSearchParams(raw);
   if(fields.get("website"))return reply(400);
-  const name=(fields.get("name")||"").trim(),email=(fields.get("email")||"").trim(),subject=fields.get("subject")||"",message=(fields.get("message")||"").trim(),token=fields.get("cf-turnstile-response")||"";
+  const name=(fields.get("name")||"").trim(),email=(fields.get("email")||"").trim(),subject=fields.get("subject")||"",token=fields.get("cf-turnstile-response")||"";
+  let message=(fields.get("message")||"").trim();
+  if(subject==="sibelius" && fields.get("enquiry_type")==="site-licence"){
+    const school=(fields.get("school")||"").trim(), seats=(fields.get("seats")||"").trim(), platform=(fields.get("platform")||"").trim(), requirement=(fields.get("requirement")||"").trim();
+    if(!school||school.length>180||/[\x00-\x1f\x7f]/.test(school)|| (seats && !/^[1-9]\d{0,4}$/.test(seats)) || !["","Windows","Mac","Both","Not sure"].includes(platform)||!["","New licence","Additional seats","Upgrade or renewal","Installation support","Not sure"].includes(requirement)||message.length<5||message.length>2400)return reply(400);
+    message=["School or college: "+school,"Seats: "+(seats||"Not sure"),"Platform: "+(platform||"Not specified"),"Requirement: "+(requirement||"Not specified"),"",message].join("\n");
+  }
   if(!name||/[\x00-\x1f\x7f]/.test(name)||/[\x00-\x1f\x7f,;<>"]/.test(email)||name.length>100||email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)||!subjects.has(subject)||message.length<5||message.length>3000||!token||token.length>2048)return reply(400);
   try{
     const verify=new URLSearchParams({secret:env.TURNSTILE_SECRET,response:token});
