@@ -1,10 +1,10 @@
 ---
 title: "Online-Klavierkurs | Improvisieren und nach Gehör spielen"
-description: "Lerne Klavierimprovisation, Akkorde und Spielen nach Gehör. Über 500 Teilnehmende. Englische Videolektionen im eigenen Tempo."
+description: "Lerne Klavierimprovisation, Akkorde und Spielen nach Gehör. Über 500 Teilnehmende. Videos auf Englisch mit deutschen und französischen Untertiteln."
 images:
 - /piano-improvisation-udemy.webp
 heroImage: /courses-hero.webp
-heroEyebrow: "ONLINE-KLAVIERKURS FÜR ANFÄNGER UND WIEDEREINSTEIGER"
+heroEyebrow: "MIT DEUTSCHEN UND FRANZÖSISCHEN UNTERTITELN"
 heroTitle: "Klavierimprovisation lernen und nach Gehör spielen"
 heroIntro: "Lerne Klavierakkorde und entwickle eigene Melodien. Über 500 Teilnehmende lernen mit John Montgomerys englischen Videolektionen und professionellen Begleittracks."
 kicker: Von den ersten Ideen zur freien Improvisation
@@ -392,6 +392,6 @@ courseFAQ:
 - question: Kann ich mit Begleittracks üben?
   answer: Ja. Die im Studio aufgenommenen Begleittracks helfen dir, im Takt zu bleiben und musikalische Ideen auszuprobieren.
 - question: Wo finde ich den Kurs und in welcher Sprache ist er?
-  answer: Die Videos und das Kursmaterial findest du auf Udemy. Die Videolektionen sind auf Englisch. Über die Anmeldelinks
+  answer: Die Videos und das Kursmaterial findest du auf Udemy. Die Videos sind auf Englisch. Über das CC-Menü kannst du deutsche oder französische Untertitel auswählen. Über die Anmeldelinks
     findest du Preis, Vorschau und Lehrplan.
 ---
