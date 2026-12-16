@@ -1,7 +1,7 @@
 ---
 title: 'Yamaha P-45, P-225 a P-525: srovnání digitálních klavírů'
 date: 2026-10-26
-lastmod: 2026-11-23
+lastmod: 2026-12-16
 description: Porovnejte klaviaturu, zvuk, polyfonii a hmotnost modelů Yamaha P-45, P-225 a P-525 a vyberte si podle
   svého stylu a rozpočtu.
 summary: Jaké digitální klavír Yamaha byste si měli vybrat? Porovnejte P-45, P-225 a P-525 pro začátečníky, domácí trénink
@@ -25,6 +25,12 @@ Pokud srovnáváte **Yamaha P-45 vs P-225 vs P-525**, Největší rozdíly jsou 
 
 To jsou... **přenosná digitální piana** To je srovnání založené na publikovaných specifikacích Yamahy, spíše než hands- na testování tří přístrojů.
 
+## Yamaha P-45 vs. P-225: vyplatí se přechod? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
+
+**Potenciálně ano - pokud chcete P-225 's CFX zvuk, vyšší 192note polyfonie, kompaktní skříň a širší výběr hlasu.** P-45 's 64- note polyfonie a jednodušší zvukový motor nejsou nutně omezení pro základní klavírní praxi, takže upgrade jen pro větší číslo specifikace může být zbytečné.
+
+Pokud jste nespokojeni s **pocit** Vyzkoušejte GHC akci na P-225 před nákupem. Jedná se o jiný design, ne všeobecněji lepší klávesnici. Pokud je vaší prioritou výrazně odlišná akce a bohatší klavírní funkce, konkurz na P-525 také.
+
 ## Které digitální piano Yamaha si vyberete?
 
 **Rychlá odpověď:** Př **Yamaha P-45** je přímočará volba, pokud ji najdete za atraktivní cenu a hlavně se chcete naučit klavírní základy. **Yamaha P-225** je nejsilnější řešení pro mnoho domácích klavíristů, kteří chtějí kompaktní nástroj s více vyvinutým zvukovým motorem. Vyberte si **Yamaha P-525** pokud jeho GrandTouch-S akce, bohatší zvukové možnosti a pokročilejší kontroly jsou natolik důležité, aby ospravedlnily extra váhu a náklady.
@@ -34,8 +40,6 @@ To jsou... **doporučení založená na zveřejněných specifikacích**, Není 
 - **Nejlepší pro jednoduché, budget- vědomé nastavení:** Yamaha P-45 - zejména v případě, že použitý nebo diskontovaný příklad je dobrá hodnota.
 - **Nejlepší vyváženost přenositelnosti a vlastností:** Yamaha P-225 - praktický krok vpřed bez nosnosti P-525.
 - **Nejlepší pro touch- soustředěné hráče:** Yamaha P-525 - stojí za to vyzkoušet osobně, pokud expresivní akce a zvuková odrůda mají přednost.
-
-**Už vlastníš P-45?** Přejít na [Je P-225 hodnotný upgrade?](#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45) před utrácením peněz.
 
 ## Yamaha P-45 vs P-225 vs P-525 ve srovnání
 
@@ -121,12 +125,6 @@ Praktický odpal je hmotnost. Při 22 kg před případem nebo stojanem, je to j
 
 **Náš záběr:** Zvažte to, pokud detailní hraní na klavír je vaše priorita a pocit ospravedlňuje extra náklady a váhu pro vás. Žádná specifikace nemůže slíbit, že akce bude cítit přesně jako vaše oblíbené akustické grand.
 
-## Stojí Yamaha P-225 za upgrade na P-45? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
-
-**Potenciálně ano - pokud chcete P-225 's CFX zvuk, vyšší 192note polyfonie, kompaktní skříň a širší výběr hlasu.** P-45 's 64- note polyfonie a jednodušší zvukový motor nejsou nutně omezení pro základní klavírní praxi, takže upgrade jen pro větší číslo specifikace může být zbytečné.
-
-Pokud jste nespokojeni s **pocit** Vyzkoušejte GHC akci na P-225 před nákupem. Jedná se o jiný design, ne všeobecněji lepší klávesnici. Pokud je vaší prioritou výrazně odlišná akce a bohatší klavírní funkce, konkurz na P-525 také.
-
 ## Který klavír Yamaha je nejlepší pro začátečníky?
 
 Pro někoho, kdo začíná hodiny klavíru, mají všichni tři klíčové základy: **88 vážených klíčů**. P-45 může být efektivní, ekonomický praktický nástroj, když za ceny vhodně. P-225 nabízí více prostoru pro zkoumání různých zvuků, zatímco zůstávají přenosné. P-525 může mít smysl pro odevzdávající hráče s větším rozpočtem, ale jeho další vlastnosti nejsou vyžadovány k učení stupnice, akordy, čtení nebo ruční nezávislost.
@@ -149,6 +147,14 @@ Zeptej se sám sebe:
 - Mohu spravovat nástroj, stojan a případ při cestování?
 
 Zkontrolujte také plné nákupní náklady: vhodný stojan, lavička, pedál a ochrana dopravy může změnit srovnání. Ceny a dostupnost se liší podle země a maloobchodníka, tak potvrďte aktuální nabídku a co je zahrnuto.
+
+## Další krok bude hudební.
+
+Nový klavír je vzrušující, ale jasný důvod, proč hrát je ještě lepší. Vyberte si krátkou melodii, naučte se akordy a udělat malou variaci na vlastní. To je uspokojující první zasedání na jakémkoli nástroji.
+
+Pokud byste rádi pomohli přeměnit váhy a akordy na expresivní hraní, prozkoumejte naše [Modern Piano Improvizační kurz](/cs/courses/piano-improvisation/). Můžete také vyzkoušet zdarma [Daily Piano Implication Challenge](/cs/tools/daily-piano-improvisation/) na klavír, který vlastníte, nebo si prohlížet naše [sólo klavírní noty hudba](/cs/piano-scores/) na něco nového, co se dá cvičit.
+
+**Žádné nové piáno nemusí začít:** Tato cvičení fungují stejně dobře na klávesnici již ve vašem domě.
 
 ## Často kladené otázky o klavíru Yamaha P-Series
 
@@ -175,14 +181,6 @@ P-225 se zaměřuje na kompaktní přenositelnost s GHC akcí a zvukem na klaví
 ### Můžu ty klavíry spojit s počítačem?
 
 Všichni tři mají **USB- to- hostitel** konektivita, užitečné pro připojení k kompatibilnímu hudebnímu softwaru. Před nákupem zkontrolujte potřebné kabely, ovladače a podporu softwaru pro svůj vlastní počítač.
-
-## Další krok bude hudební.
-
-Nový klavír je vzrušující, ale jasný důvod, proč hrát je ještě lepší. Vyberte si krátkou melodii, naučte se akordy a udělat malou variaci na vlastní. To je uspokojující první zasedání na jakémkoli nástroji.
-
-Pokud byste rádi pomohli přeměnit váhy a akordy na expresivní hraní, prozkoumejte naše [Modern Piano Improvizační kurz](/cs/courses/piano-improvisation/). Můžete také vyzkoušet zdarma [Daily Piano Implication Challenge](/cs/tools/daily-piano-improvisation/) na klavír, který vlastníte, nebo si prohlížet naše [sólo klavírní noty hudba](/cs/piano-scores/) na něco nového, co se dá cvičit.
-
-**Žádné nové piáno nemusí začít:** Tato cvičení fungují stejně dobře na klávesnici již ve vašem domě.
 
 ### Odkaz na výrobce
 

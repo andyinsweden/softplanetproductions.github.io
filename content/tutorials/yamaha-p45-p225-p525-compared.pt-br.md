@@ -1,7 +1,7 @@
 ---
 title: 'Yamaha P-45, P-225 e P-525: comparação'
 date: 2026-10-26
-lastmod: 2026-11-23
+lastmod: 2026-12-16
 description: 'Yamaha P-45 vs P-225 vs P-525: comparar teclas ponderadas, som de piano, polifonia e portabilidade. Encontre
   o melhor piano digital para o seu nível e orçamento.'
 summary: Qual piano digital Yamaha você deve escolher? Compare o P-45, P-225 e P-525 para iniciantes, prática em casa
@@ -25,6 +25,12 @@ Se você está comparando o **Yamaha P- 45 vs P- 225 vs P- 525**, as maiores dif
 
 Estes são **pianos digitais portáteis** que também podem ser usados para performances. Esta é uma comparação baseada nas especificações publicadas pela Yamaha, em vez de um teste prático dos três instrumentos.
 
+## Yamaha P-45 ou P-225: vale a pena trocar? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
+
+**Potencialmente, sim — se você quiser o som CFX do P-225, polifonia de 192 notas mais alta, gabinete compacto e seleção de voz mais ampla.** A polifonia de 64 notas da P-45 e o motor sonoro mais simples não são necessariamente limitações para a prática básica do piano, então uma atualização apenas para um número maior de especificação pode ser desnecessária.
+
+Se você não estiver satisfeito com o **sentir** do seu P-45, experimente a ação GHC no P-225 antes de comprar. É um design diferente, não um teclado universalmente melhor. Se sua prioridade é uma ação marcadamente diferente e características de piano mais ricas, teste o P-525 também.
+
 ## Qual piano digital Yamaha você deve escolher?
 
 **Resposta rápida:** O **Yamaha P-45** é uma escolha simples se você encontrar um a um preço atraente e principalmente quer aprender fundamentos de piano. O **Yamaha P-225** é a opção de meio-termo mais forte para muitos pianistas domésticos que querem um instrumento compacto com um motor de som mais desenvolvido. Escolha o **Yamaha P-525** se a sua ação GrandTouch-S, opções de som mais ricas e controles mais avançados importam o suficiente para justificar o peso extra e despesa.
@@ -34,8 +40,6 @@ Estes são **recomendações baseadas em especificações publicadas**, não uma
 - **Melhor para uma configuração simples, consciente do orçamento:** Yamaha P-45 — especialmente quando um exemplo usado ou descontado é bom valor.
 - **Melhor equilíbrio de portabilidade e características:** Yamaha P-225 — um passo prático sem o peso do P-525.
 - **Melhor para os jogadores com foco no toque:** Yamaha P-525 — vale a pena tentar pessoalmente se ação expressiva e variedade de som têm prioridade.
-
-**Já tens um P-45?** Pular para [O P-225 é uma atualização que vale a pena?](#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45) antes de gastar dinheiro.
 
 ## Especificações Yamaha P-45 vs P-225 vs P-525 comparadas
 
@@ -121,12 +125,6 @@ O trade-off prático é peso. A 22 kg antes de um caso ou stand, esta é uma pro
 
 **A nossa opinião:** considere se tocar piano detalhado é sua prioridade e o sentimento justifica o custo extra e peso para você. Nenhuma especificação pode prometer que uma ação vai se sentir exatamente como seu grande acústico favorito.
 
-## Vale a pena atualizar o Yamaha P-225 para o P-45? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
-
-**Potencialmente, sim — se você quiser o som CFX do P-225, polifonia de 192 notas mais alta, gabinete compacto e seleção de voz mais ampla.** A polifonia de 64 notas da P-45 e o motor sonoro mais simples não são necessariamente limitações para a prática básica do piano, então uma atualização apenas para um número maior de especificação pode ser desnecessária.
-
-Se você não estiver satisfeito com o **sentir** do seu P-45, experimente a ação GHC no P-225 antes de comprar. É um design diferente, não um teclado universalmente melhor. Se sua prioridade é uma ação marcadamente diferente e características de piano mais ricas, teste o P-525 também.
-
 ## Qual piano Yamaha é o melhor para iniciantes?
 
 Para alguém que começa aulas de piano, todos os três têm a base chave: **88 chaves ponderadas**. O P-45 pode ser um instrumento de prática eficaz e econômico quando avaliado adequadamente. O P-225 oferece mais espaço para explorar sons diferentes enquanto permanece portátil. O P-525 pode fazer sentido para um jogador comprometido com um orçamento maior, mas suas características extras não são necessárias para aprender escalas, acordes, leitura ou independência da mão.
@@ -149,6 +147,14 @@ Pergunte a si mesmo:
 - Posso gerir o instrumento, ficar de pé e caso ao viajar?
 
 Verifique também o custo total da compra: um suporte adequado, banco, pedal e proteção de transporte podem alterar a comparação. Os preços e disponibilidade variam de país para país e varejista, então confirme a oferta atual e o que está incluído.
+
+## Faça o seu próximo passo um musical
+
+Um novo piano é emocionante, mas uma razão clara para tocá-lo é ainda melhor. Escolha uma pequena melodia, aprenda seus acordes e faça uma pequena variação de sua própria. Trata-se de uma primeira sessão satisfatória sobre qualquer instrumento.
+
+Se você quiser ajudar a transformar escalas e acordes em reprodução expressiva, explore nosso [Curso moderno de improvisação de piano](/pt-br/courses/piano-improvisation/). Você também pode experimentar o [Desafio diário de improvisação do piano](/pt-br/tools/daily-piano-improvisation/) gratuito em qualquer piano que você possui, ou navegar no nosso [piano solo partitura](/pt-br/piano-scores/) para algo novo para praticar.
+
+**Não é necessário novo piano para começar:** estes exercícios funcionam igualmente bem no teclado já em sua casa.
 
 ## Perguntas mais frequentes sobre pianos Yamaha P-Series
 
@@ -175,14 +181,6 @@ O P-225 foca na portabilidade compacta com ação GHC e o som de piano CFX. O P-
 ### Posso ligar estes pianos a um computador?
 
 Todos os três têm conectividade **USB- para- máquina**, útil para conectar-se a software de música compatível. Verifique os cabos, drivers e suporte de software necessários para o seu próprio computador antes da compra.
-
-## Faça o seu próximo passo um musical
-
-Um novo piano é emocionante, mas uma razão clara para tocá-lo é ainda melhor. Escolha uma pequena melodia, aprenda seus acordes e faça uma pequena variação de sua própria. Trata-se de uma primeira sessão satisfatória sobre qualquer instrumento.
-
-Se você quiser ajudar a transformar escalas e acordes em reprodução expressiva, explore nosso [Curso moderno de improvisação de piano](/pt-br/courses/piano-improvisation/). Você também pode experimentar o [Desafio diário de improvisação do piano](/pt-br/tools/daily-piano-improvisation/) gratuito em qualquer piano que você possui, ou navegar no nosso [piano solo partitura](/pt-br/piano-scores/) para algo novo para praticar.
-
-**Não é necessário novo piano para começar:** estes exercícios funcionam igualmente bem no teclado já em sua casa.
 
 ### Referências do fabricante
 

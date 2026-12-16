@@ -140,6 +140,27 @@
     });
   }
 
+  const quickLinks = document.createElement("ul");
+  for (const question of questions) {
+    const heading = question.querySelector("h3[id]");
+    if (!heading || !/^(1|2|4)\./.test(heading.textContent.trim())) continue;
+
+    const item = document.createElement("li");
+    const link = document.createElement("a");
+    link.href = "#" + encodeURIComponent(heading.id);
+    const label = heading.cloneNode(true);
+    label.querySelectorAll("a").forEach((anchor) => anchor.remove());
+    link.textContent = label.textContent.trim().replace(/^\d+\.\s*/, "");
+    link.addEventListener("click", () => {
+      search.value = "";
+      categoryFilter.value = "";
+      updateResults();
+    });
+    item.append(link);
+    quickLinks.append(item);
+  }
+  if (quickLinks.childElementCount > 0) controls.before(quickLinks);
+
   controls.hidden = false;
   updateResults();
 })();
