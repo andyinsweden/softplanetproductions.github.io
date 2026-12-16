@@ -1,10 +1,10 @@
 ---
 title: "Curso de piano online | Improvisación y tocar de oído"
-description: "Aprende a improvisar, tocar de oído y dominar los acordes de piano. Más de 500 alumnos. Videoclases en inglés a tu ritmo."
+description: "Aprende a improvisar, tocar de oído y dominar los acordes de piano. Más de 500 alumnos. Videoclases en inglés con subtítulos en español."
 images:
 - /piano-improvisation-udemy.webp
 heroImage: /courses-hero.webp
-heroEyebrow: "CURSO DE PIANO ONLINE PARA PRINCIPIANTES Y ADULTOS"
+heroEyebrow: "EL CURSO INCLUYE SUBTÍTULOS EN ESPAÑOL"
 heroTitle: "Aprende a improvisar al piano y a tocar de oído"
 heroIntro: "Domina los acordes de piano y crea tu propia música. Únete a más de 500 alumnos del curso de John Montgomery, con videoclases en inglés y pistas de acompañamiento."
 kicker: De tus primeras ideas a improvisar con confianza
@@ -398,6 +398,6 @@ courseFAQ:
   answer: Sí. Las pistas grabadas en estudio te permiten trabajar el ritmo y probar ideas propias sobre un acompañamiento
     musical.
 - question: ¿Dónde puedo ver las clases y en qué idioma se imparten?
-  answer: El curso y sus materiales están en Udemy. Las clases en vídeo se imparten en inglés. Sigue cualquiera de los
+  answer: El curso y sus materiales están en Udemy. Las clases en vídeo se imparten en inglés e incluyen subtítulos en español. Sigue cualquiera de los
     enlaces de inscripción para consultar el precio, ver una muestra y revisar el temario actualizado.
 ---
