@@ -1,7 +1,7 @@
 ---
 title: Yamaha P-45, P-225 ve P-525 karşılaştırması
 date: 2026-10-26
-lastmod: 2026-11-23
+lastmod: 2026-12-16
 description: Yamaha P-45, P-225 ve P-525 modellerinin tuşlarını, sesini, polifonisini ve ağırlığını karşılaştırın. Seviyenize
   ve bütçenize uygun piyanoyu seçin.
 summary: Hangi Yamaha dijital piyano seçmelisiniz? P-45, P-225 ve P-525 yeni başlayanlar için, ev uygulamaları ve gelişmiş
@@ -25,6 +25,12 @@ Doğru piyano, oturup oynamak istediğinizi yapar. Belki de bu, ilk kıvrımlar�
 
 Bunlar da performanslar için kullanılabilir **taşınabilir dijital piyanolar**. Bu, Yamaha'nın yayınlanmış özelliklerine dayanan bir karşılaştırmadır, üç enstrümanın bir el-on testi yerine.
 
+## Yamaha P-45 mi P-225 mi: yükseltmeye değer mi? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
+
+**Potansiyel olarak, evet - P-225'in CFX sesini istiyorsanız, 192-note poliphony, kompakt kabin ve daha geniş ses seçimi.** P-45'in 64-note poliphony ve daha basit ses motoru temel piyano uygulaması için zorunlu olarak sınırlamaz, bu yüzden daha büyük bir spesifikasyon numarası için bir yükseltme gereksiz olabilir.
+
+P-45'inizin **Hissetmiş hissediyorum**'i memnun ederseniz, satın almadan önce GHC eylemini deneyin. Farklı bir tasarım, evrensel olarak daha iyi bir klavye değil. önceliğiniz işaretli farklı bir eylem ve zengin piyano özellikleri ise P-525'i de tercih eder.
+
 ## Hangi Yamaha dijital piyano seçmelisiniz?
 
 **Hızlı cevap:** **Yamaha P-45** çekici bir fiyatta birini bulursanız ve özellikle piyano temellerini öğrenmek istiyorsanız basit bir seçimdir. **Yamaha P-225**, daha gelişmiş bir ses motoru ile kompakt bir enstrüman isteyen birçok ev piyanisti için en güçlü orta alan seçeneğidir. **Yamaha P-525**'ü GrandTouch-S eylemleri, zengin ses seçenekleri ve ekstra kilo ve masrafı haklı çıkarmak için yeterince gelişmiş kontroller seçin.
@@ -34,8 +40,6 @@ Bunlar **Yayınlanmış spesifikasyonlara dayanan öneriler**, bir klavyenin her
 - **Basit, bütçe bilinçli bir kurulum için en iyisi:** Yamaha P-45 - özellikle kullanılan veya indirimli bir örnek iyi bir değerdir.
 - **Portability ve özelliklerin en iyi dengesi:** Yamaha P-225 - P-525'in taşıma ağırlığı olmadan pratik bir adım.
 - **Doku odaklı oyuncular için en iyisi:** Yamaha P-525 - ifade edici eylem ve ses çeşitliliği öncelik alırsa şahsen denemeye değer.
-
-**Zaten bir P-45'e sahip misiniz?** para harcamadan önce [P-225 değerli bir yükseltme mi?](#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45)'ye atlayın.
 
 ## Yamaha P-45 vs P-225 vs P-525 özellikleri karşılaştırıldı
 
@@ -121,12 +125,6 @@ Pratik ticaret-off ağırlıktır. Bir davadan veya ayaktan 22 kg önce, bu diğ
 
 **Bizim alımız:**, ayrıntılı piyano oyunu sizin önceliğiniz olup, sizin için ekstra maliyeti ve ağırlığı haklı çıkarır. Hiçbir spesifikasyon, bir eylemin tam olarak favori akustik büyükbabanız gibi hissedeceğine söz veremez.
 
-## Yamaha P-225 P-45'den yükseltmeye değer mi? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
-
-**Potansiyel olarak, evet - P-225'in CFX sesini istiyorsanız, 192-note poliphony, kompakt kabin ve daha geniş ses seçimi.** P-45'in 64-note poliphony ve daha basit ses motoru temel piyano uygulaması için zorunlu olarak sınırlamaz, bu yüzden daha büyük bir spesifikasyon numarası için bir yükseltme gereksiz olabilir.
-
-P-45'inizin **Hissetmiş hissediyorum**'i memnun ederseniz, satın almadan önce GHC eylemini deneyin. Farklı bir tasarım, evrensel olarak daha iyi bir klavye değil. önceliğiniz işaretli farklı bir eylem ve zengin piyano özellikleri ise P-525'i de tercih eder.
-
 ## Hangi Yamaha piyano yeni başlayanlar için en iyisidir?
 
 piyano derslerine başlayan biri için, üçü temel temele sahiptir: **88 ağırlıklı anahtarlar**. P-45, uygun şekilde fiyatlandığında etkili, ekonomik bir uygulama aracı olabilir. P-225, kalan taşınabilirken farklı sesleri araştırmak için daha fazla oda sunar. P-525, daha büyük bir bütçeye sahip kararlı bir oyuncu için mantıklı olabilir, ancak ekstra özellikleri ölçekler öğrenmek için gerekli değildir, chords, okuma veya el bağımsızlığı.
@@ -149,6 +147,14 @@ Kendinize sorun:
 - Aracı yönetebilir miyim, ayakta dur ve seyahat ederken dava edebilir miyim?
 
 Tam satın alma maliyetine de göz atın: uygun bir stand, tezgah, pedal ve ulaşım koruması karşılaştırmayı değiştirebilir. Fiyatlar ve kullanılabilirlik ülke ve perakendeci tarafından değişir, bu nedenle mevcut teklifi onaylayın ve ne dahil edilir.
+
+## Bir sonraki adımını bir müzik bir müzik yapın
+
+Yeni bir piyano heyecan verici, ancak oynamak için açık bir neden daha da iyidir. Kısa bir ayar seçin, onun koordinasyonlarını öğrenin ve kendinizin küçük bir varyasyonunu yapın. Bu, herhangi bir enstrümanda tatmin edici bir ilk seanstır.
+
+Ölçekleri ve kıvrımları ifade edici bir oyuna dönüştürmeye yardımcı olmak istiyorsanız, [Modern Piano Improvisation course](/tr/courses/piano-improvisation/)'imizi keşfedin. Ayrıca, sahip olduğunuz piyanoda ücretsiz [Daily Piano Improvisation Challenge](/tr/tools/daily-piano-improvisation/) deneyebilirsiniz veya uygulamak için yeni bir şey için [Yalnız piyano sayfası müzik](/tr/piano-scores/)'ü göz önünde bulundurun.
+
+**Başlamak için yeni bir piyano gerek yok:** bu alıştırmalar, evinizde zaten klavyede de çalışır.
 
 ## Sık sık, Yamaha P serisi piyanolar hakkında sorular sordu
 
@@ -175,14 +181,6 @@ P-225, GHC aksiyonu ve CFX piyano sesi ile kompakt portability üzerinde odaklan
 ### Bu piyanoları bir bilgisayara bağlanabilir miyim?
 
 Üçü **USB-to-host** bağlantı, uyumlu müzik yazılımına bağlanmak için kullanışlıdır. Satın almadan önce kendi bilgisayarınız için gerekli kabloları, sürücüleri ve yazılım desteğini kontrol edin.
-
-## Bir sonraki adımını bir müzik bir müzik yapın
-
-Yeni bir piyano heyecan verici, ancak oynamak için açık bir neden daha da iyidir. Kısa bir ayar seçin, onun koordinasyonlarını öğrenin ve kendinizin küçük bir varyasyonunu yapın. Bu, herhangi bir enstrümanda tatmin edici bir ilk seanstır.
-
-Ölçekleri ve kıvrımları ifade edici bir oyuna dönüştürmeye yardımcı olmak istiyorsanız, [Modern Piano Improvisation course](/tr/courses/piano-improvisation/)'imizi keşfedin. Ayrıca, sahip olduğunuz piyanoda ücretsiz [Daily Piano Improvisation Challenge](/tr/tools/daily-piano-improvisation/) deneyebilirsiniz veya uygulamak için yeni bir şey için [Yalnız piyano sayfası müzik](/tr/piano-scores/)'ü göz önünde bulundurun.
-
-**Başlamak için yeni bir piyano gerek yok:** bu alıştırmalar, evinizde zaten klavyede de çalışır.
 
 ### Üretici referansları
 

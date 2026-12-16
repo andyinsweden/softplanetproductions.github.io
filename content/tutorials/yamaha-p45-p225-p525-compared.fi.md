@@ -1,7 +1,7 @@
 ---
 title: Yamaha P-45, P-225 ja P-525 vertailussa
 date: 2026-10-26
-lastmod: 2026-11-23
+lastmod: 2026-12-16
 description: Vertaile Yamaha P-45-, P-225- ja P-525-mallien koskettimia, ääntä, polyfoniaa ja painoa. Valitse tasollesi
   ja budjetillesi sopiva digipiano.
 summary: Minkä Yamaha-digitaalisen pianon sinun pitäisi valita? Vertaa P-45, P-225 ja P-525 aloittelijoille, kotiharjoituksille
@@ -25,6 +25,12 @@ Jos vertaat **Yamaha P-45 vs. P-225 vs. P-525**:tä, suurimmat erot ovat **näpp
 
 Nämä ovat **kannettavat digitaaliset pianot**, jota voidaan käyttää myös esityksissä. Tämä on vertailu perustuu Yamaha... julkaistujen eritelmien, eikä käytännön testi kolmen instrumentin.
 
+## Yamaha P-45 vai P-225: kannattaako vaihtaa? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
+
+**Mahdollisesti, kyllä ... jos haluat P-225:n CFX-äänen, korkeampi 192-noutin polyfonia, kompakti kaappi ja laajempi äänivalinta.** P-45:n 64-senttinen moniääninen ja yksinkertaisempi äänimoottori eivät välttämättä ole rajoituksia peruspianoharjoituksille, joten pelkkä päivitys suurempaan erittelynumeroon voi olla tarpeetonta.
+
+Jos olet tyytymätön P-45:n **tunne**:een, kokeile P-225:n GHC-toimintoa ennen ostamista. Se on erilainen muotoilu, ei universaalisti parempi näppäimistö. Jos prioriteettisi on huomattavasti erilainen toiminta ja rikkaampi piano ominaisuuksia, koe-esiintyminen P-525 samoin.
+
 ## Minkä Yamaha-digitaalisen pianon sinun pitäisi valita?
 
 **Nopea vastaus:** **Yamaha P-45** on yksinkertainen valinta, jos löydät sellaisen houkuttelevaan hintaan ja haluat pääasiassa oppia pianon perusasioita. **Yamaha P-225** on vahvin keskimmäinen vaihtoehto monille kotipianisteille, jotka haluavat kompaktin instrumentin, jossa on kehittyneempi äänimoottori. Valitse **Yamaha P-525**, jos sen GrandTouch-S toiminta, rikkaammat ääni vaihtoehtoja ja kehittyneempiä valvontalaitteita riittävästi oikeuttaa ylimääräistä painoa ja kustannuksia.
@@ -34,8 +40,6 @@ Nämä ovat **julkaistuihin eritelmiin perustuvat suositukset**, ei väite, ett�
 - **Paras yksinkertainen, budjettitietoinen kokoonpano:** Yamaha P-45
 - **Siirrettävyys ja ominaisuudet ovat parhaiten tasapainossa:** Yamaha P-225 ... käytännön askel ylöspäin ilman P-525:n kantopainoa.
 - **Paras kosketuskeskeisille pelaajille:** Yamaha P-525
-
-**Omistatko jo P-45:n?** Siirry [Onko P-225 hyvä päivitys?](#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45) ennen kuin käytät rahaa.
 
 ## Yamaha P-45 vs P-225 vs P-525
 
@@ -121,12 +125,6 @@ Käytännön vaihtokauppa on paino. 22 kg ennen juttua tai seistä, tämä on er
 
 **Meidän osuutemme:** pitää sitä, jos yksityiskohtainen pianonsoitto on ensisijainen asiasi ja tunne oikeuttaa ylimääräisen hinnan ja painon sinulle. Mikään erittely ei voi luvata, että toiminta tuntuu aivan suosikki akustinen grand.
 
-## Onko Yamaha P-225 päivityksen arvoinen P-45? {#is-the-yamaha-p-225-worth-upgrading-to-from-the-p-45}
-
-**Mahdollisesti, kyllä ... jos haluat P-225:n CFX-äänen, korkeampi 192-noutin polyfonia, kompakti kaappi ja laajempi äänivalinta.** P-45:n 64-senttinen moniääninen ja yksinkertaisempi äänimoottori eivät välttämättä ole rajoituksia peruspianoharjoituksille, joten pelkkä päivitys suurempaan erittelynumeroon voi olla tarpeetonta.
-
-Jos olet tyytymätön P-45:n **tunne**:een, kokeile P-225:n GHC-toimintoa ennen ostamista. Se on erilainen muotoilu, ei universaalisti parempi näppäimistö. Jos prioriteettisi on huomattavasti erilainen toiminta ja rikkaampi piano ominaisuuksia, koe-esiintyminen P-525 samoin.
-
 ## Mikä Yamaha piano on paras aloittelijoille?
 
 Pianotunteja aloittavalle kaikille kolmelle on avainperusta: **88 painotetut avaimet**. P-45 voi olla tehokas ja taloudellinen käytännön väline, kun se hinnoitellaan asianmukaisesti. P-225 tarjoaa enemmän tilaa tutkia erilaisia ääniä, kun taas jäljellä oleva kannettava. P-525 voi olla järkevää sitoutunut pelaaja suurempi budjetti, mutta sen lisäominaisuuksia ei tarvita oppia vaakoja, sointuja, lukeminen tai käsien riippumattomuus.
@@ -149,6 +147,14 @@ Kysy itseltäsi:
 - Voinko hallita instrumenttia, seistä ja juttua matkustaessa?
 
 Tarkista myös ostokustannukset: sopiva seisokki, penkki, poljin ja kuljetussuoja voivat muuttaa vertailua. Hinnat ja saatavuus vaihtelevat maittain ja vähittäismyyjittäin, joten vahvista nykyinen tarjous ja se, mitä sisältyy.
+
+## Tee seuraava askel musiikillinen
+
+Uusi piano on jännittävä, mutta selkeä syy soittaa sitä on vielä parempi. Valitse lyhyt sävel, opettele sen sointuja ja tee pieni variaatio omasta. Tämä on tyydyttävä ensimmäinen istunto kaikista välineistä.
+
+Jos haluat auttaa muuntamaan suomut ja soinnut ilmeikkääksi pelaamiseksi, tutki [Moderni pianon improvisointikurssi](/fi/courses/piano-improvisation/):tä. Voit myös kokeilla ilmainen [Päivittäinen pianon improvisointihaaste](/fi/tools/daily-piano-improvisation/) kummalla pianolla omistat, tai selata [soolopianoarkkimusiikki](/fi/piano-scores/) jotain uutta harjoitella.
+
+**Aloitettavaksi ei tarvita uutta pianoa:** nämä harjoitukset toimivat yhtä hyvin näppäimistöllä jo kotona.
 
 ## Usein kysyttyjä kysymyksiä Yamaha P-sarjan pianoista
 
@@ -175,14 +181,6 @@ P-225 keskittyy kompaktiin siirrettävyyteen GHC-toiminnolla ja CFX-pianoäänel
 ### Voinko yhdistää nämä pianot tietokoneeseen?
 
 Kaikilla kolmella on **USB-hostille**-yhteys, joka on hyödyllinen yhteensopivien musiikkiohjelmistojen yhdistämisessä. Tarkista tarvittavat kaapelit, ajurit ja ohjelmistotuki omalle tietokoneellesi ennen ostoa.
-
-## Tee seuraava askel musiikillinen
-
-Uusi piano on jännittävä, mutta selkeä syy soittaa sitä on vielä parempi. Valitse lyhyt sävel, opettele sen sointuja ja tee pieni variaatio omasta. Tämä on tyydyttävä ensimmäinen istunto kaikista välineistä.
-
-Jos haluat auttaa muuntamaan suomut ja soinnut ilmeikkääksi pelaamiseksi, tutki [Moderni pianon improvisointikurssi](/fi/courses/piano-improvisation/):tä. Voit myös kokeilla ilmainen [Päivittäinen pianon improvisointihaaste](/fi/tools/daily-piano-improvisation/) kummalla pianolla omistat, tai selata [soolopianoarkkimusiikki](/fi/piano-scores/) jotain uutta harjoitella.
-
-**Aloitettavaksi ei tarvita uutta pianoa:** nämä harjoitukset toimivat yhtä hyvin näppäimistöllä jo kotona.
 
 ### Valmistajan viitetiedot
 
