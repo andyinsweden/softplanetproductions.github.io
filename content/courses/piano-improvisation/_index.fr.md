@@ -1,10 +1,10 @@
 ---
 title: "Cours de piano en ligne | Improvisation et jeu à l’oreille"
-description: "Apprenez à improviser, jouer à l’oreille et maîtriser les accords de piano. Plus de 500 élèves. Vidéos en anglais, à votre rythme."
+description: "Apprenez à improviser, jouer à l’oreille et maîtriser les accords de piano. Plus de 500 élèves. Vidéos en anglais sous-titrées en français et en allemand."
 images:
 - /piano-improvisation-udemy.webp
 heroImage: /courses-hero.webp
-heroEyebrow: "COURS DE PIANO EN LIGNE POUR DÉBUTANTS ET ADULTES"
+heroEyebrow: "SOUS-TITRES DISPONIBLES EN FRANÇAIS ET EN ALLEMAND"
 heroTitle: "Apprenez à improviser au piano et à jouer à l’oreille"
 heroIntro: "Maîtrisez les accords de piano et créez votre propre musique. Rejoignez plus de 500 élèves de John Montgomery avec des vidéos en anglais et des pistes d’accompagnement enregistrées en studio."
 kicker: De vos premières idées musicales à l'improvisation confiante
@@ -410,6 +410,6 @@ courseFAQ:
   answer: Oui. Les pièces de support produites en studio font partie intégrante de la méthode d'enseignement, vous permettant
     de pratiquer le timing et les idées musicales originales dans un cadre musical.
 - question: Où puis-je suivre le cours et regarder les leçons?
-  answer: Les leçons et les ressources du cours sont hébergées sur Udemy. Suivez n'importe quel bouton d'inscription
+  answer: Les leçons et les ressources du cours sont hébergées sur Udemy. Les vidéos sont en anglais. Dans le menu CC, choisissez les sous-titres en français ou en allemand. Suivez n'importe quel bouton d'inscription
     sur cette page pour voir le prix actuel, prévisualiser les vidéos et le programme complet.
 ---
