@@ -297,6 +297,10 @@ To delete bars:
 
 A normal passage selection can clear musical contents while leaving the bars in place.
 
+**Video tutorial: How to Add and Delete Bars in Sibelius**
+
+{{< youtube id="6tGnaHU0XQo" title="Sibelius Tutorial: How to Add and Delete Bars" >}}
+
 ### 20. How Do I Change a Time Signature Without Unexpectedly Moving Notes?
 
 Changing meter can cause Sibelius to reorganize existing music into new bars.
